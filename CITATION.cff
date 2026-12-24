@@ -8,7 +8,8 @@ repository-code: "https://github.com/kkakkkka/awesome-code-as-x"
 url: "https://github.com/kkakkkka/awesome-code-as-x"
 abstract: >-
   A curated list of papers and projects on coding agents that use programs
-  as intermediate representations for policies, worlds, editors, and beyond.
+  as intermediate representations for robot control, memory, world building,
+  simulation, and visual content creation.
 preferred-citation:
   type: generic
   title: "Awesome Code as X"

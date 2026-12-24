@@ -19,8 +19,8 @@
     - [Robot-use agents (RUA)](#robot-use-agents-rua)
 - 🧠 [Code as Memory](#code-as-memory)
 - 🗺️ [Code as World](#code-as-world)
-- 🧮 [Programmable World Models](#programmable-world-models)
-- ✂️ [Edit Graph](#edit-graph)
+- ⚙️ [Code as Engine](#code-as-engine)
+- 🎨 [Code as Creator](#code-as-creator)
 - 📊 [Benchmark](#benchmark)
     - [Policy programs](#policy-programs)
     - [World programs](#world-programs)
@@ -39,38 +39,42 @@
 - 🔗 [Related Resources](#related-resources)
 
 ## Aim
-We collect papers where an agent writes or edits a program, a tool graph, or an explicit world state, then a simulator, renderer, robot, or editor runs it. That includes robot policies, executable scenes, programmable world models, image or video edit graphs, and benchmarks for those agents. Systems, evals, and case catalogs without a paper go under Projects, not under the paper sections.
+We collect work where agents use code as an executable intermediate representation. We group papers by what the code does. It can control a robot, preserve experience, build a world, simulate how that world changes, or create visual content. We also track benchmarks for these capabilities. Systems, evaluations and case studies without a paper appear under Projects.
 
 New papers and projects get added as they appear. PRs are welcome.
 
 ## Definitions
 
-- [Policy program](#def-policy-program)
-- [World program](#def-world-program)
-- [Programmable world model](#def-programmable-world-model)
-- [Edit graph](#def-edit-graph)
+- [Code as Policy](#def-policy-program)
+- [Code as Memory](#def-memory)
+- [Code as World](#def-world-program)
+- [Code as Engine](#def-programmable-world-model)
+- [Code as Creator](#def-edit-graph)
 - [Benchmark](#def-benchmark)
 - [Project](#def-project)
 
 <a id="def-policy-program"></a>
-**Policy program.** A Code-as-Policy agent is an LLM or VLM that writes executable robot programs, or a thin semantic action interface. That is the alternative to VLA action tokens. The name comes from Code as Policies.
+**Code as Policy.** Code specifies what the robot should do next. An agent can write a control program or call skills and issue pose commands through a robot interface. The name comes from Code as Policies.
 
 - [⭐️] **Code as Policies**: Language Model Programs for Embodied Control. [![arXiv](https://img.shields.io/badge/arXiv-2209.07753-b31b1b.svg)](https://arxiv.org/abs/2209.07753) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://code-as-policies.github.io)
 
+<a id="def-memory"></a>
+**Code as Memory.** Code determines what an agent keeps from experience and how it uses that knowledge later. An agent might turn a successful routine into a callable skill or revise the functions that store and retrieve observations.
+
 <a id="def-world-program"></a>
-**World program.** A world program is an executable scene or physics program in Blender, MuJoCo, USD, CadQuery, or a similar stack. It is not a static mesh and not a video. Generation writes the program from language or a layout. Inversion / Reconstruction writes it from images, video, or scans.
+**Code as World.** Code describes the scene a simulator or renderer loads, including objects, geometry, joints and materials. A program might build a cabinet from a text description or reconstruct its doors and hinges from video.
 
 - [⭐️] **SceneCode**: Executable World Programs for Editable Indoor Scenes with Articulated Objects. [![arXiv](https://img.shields.io/badge/arXiv-2605.19587-b31b1b.svg)](https://arxiv.org/abs/2605.19587) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://scene-code.github.io/)
 
 Physical Coding, from Self-Evolving Coding Agents: From Digital Programs to Physical-World Intelligence, also uses Code as World for symbolic robot task state: objects, relations, constraints, observations, and progress predicates. That is separate from the executable scene programs grouped below; see [Physical Coding / HexaAnything](#code-as-policy). [![arXiv](https://img.shields.io/badge/arXiv-2609.35432-b31b1b.svg)](https://arxiv.org/abs/2609.35432) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/HexaFuture/PhysicalCoding)
 
 <a id="def-programmable-world-model"></a>
-**Programmable world model.** Programmable world models keep state and transitions in code. The generator or renderer only handles how things look.
+**Code as Engine.** In programmable world models, code computes how an action changes the current state. For example, it determines how far a cabinet door swings when pushed and when a collision stops it. A renderer can then draw the result.
 
 - [⭐️] **Code World Model**: Coding Agent as World Brain. [![arXiv](https://img.shields.io/badge/arXiv-2608.25927-b31b1b.svg)](https://arxiv.org/abs/2608.25927) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://buaacyw.github.io/cwm/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/buaacyw/code-world-model) [![Weights](https://img.shields.io/badge/Weights-HuggingFace-ffcc00)](https://huggingface.co/NTU-yiwen/awm-minimax-h3-new1344-lora-checkpoints)
 
 <a id="def-edit-graph"></a>
-**Edit graph.** An edit graph is a sequence of tool calls, a visual program, or a timeline patch. You can inspect it and roll it back. VisProg is an early example.
+**Code as Creator.** An agent writes a program to create or edit an image, video, diagram or design. The program can be an edit graph of tool calls, an SVG drawing or a timeline patch. Editing a single step and running it again lets the agent refine the result.
 
 - [⭐️] **VisProg**, Visual Programming: Compositional Visual Reasoning Without Training. [![Website](https://img.shields.io/badge/Website-Link-blue)](https://prior.allenai.org/projects/visprog)
 
@@ -856,7 +860,9 @@ Agents encode experience as executable objects and rules, or write and revise pr
 
 - **LatticeWorld**: Language models coordinate scene generation with Unreal Engine 5 to build interactive 3D environments. [![arXiv](https://img.shields.io/badge/arXiv-2509.05263-b31b1b.svg)](https://arxiv.org/abs/2509.05263)
 
-## Programmable World Models
+<a id="programmable-world-models"></a>
+
+## Code as Engine
 
 This section also includes generative rendering components for code-driven worlds. In those systems, the upstream engine or program maintains state and transition rules, while the renderer turns its structural output into video.
 
@@ -980,7 +986,9 @@ This section also includes generative rendering components for code-driven world
 
 - **Leveraging Pre-trained Large Language Models to Construct and Utilize World Models**: An LLM builds a PDDL domain from text and revises it using feedback from validators or people before handing it to a planner. [![arXiv](https://img.shields.io/badge/arXiv-2305.14909-b31b1b.svg)](https://arxiv.org/abs/2305.14909) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/GuanSuns/LLMs-World-Models-for-Planning)
 
-## Edit Graph
+<a id="edit-graph"></a>
+
+## Code as Creator
 
 - [⭐️] **VisProg**, Visual Programming: Compositional Visual Reasoning Without Training. [![Website](https://img.shields.io/badge/Website-Link-blue)](https://prior.allenai.org/projects/visprog)
 

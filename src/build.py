@@ -41,7 +41,14 @@ def parse(path):
 
 
 def build():
-    en, zh = [parse(ROOT / f) for f in ('README.md', 'README.zh.md')]
+    files = [ROOT / f for f in ('README.md', 'README.zh.md')]
+    en, zh = map(parse, files)
+    pattern = re.compile(r'^\*\*(Code as [A-Za-z]+)\.\*\* (.+)$', re.M)
+    definitions = [dict(pattern.findall(f.read_text(encoding='utf8'))) for f in files]
+    topics = {e['section'] for e in en if e['section'].startswith('Code as ')}
+    if any(d.keys() != topics for d in definitions):
+        raise ValueError('Each Code as X section needs a definition in both languages')
+    glossary = json.dumps(definitions, ensure_ascii=False).replace('<', r'\u003c')
     if not en or len(en) != len(zh):
         raise ValueError('Different or empty README lists')
     entries = []
@@ -52,6 +59,7 @@ def build():
         entries.append(dict(row, links=a['links'], star=a['star']))
     data = json.dumps(entries, ensure_ascii=False).replace('<', r'\u003c')
     page = (HERE / 'index.html').read_text(encoding='utf8')
+    page = page.replace('/*DEFINITIONS*/', glossary)
     for marker, source in [('/*STYLE*/','style.css'), ('/*APP*/','app.js')]:
         page = page.replace(marker, (HERE / source).read_text(encoding='utf8'))
     hero = base64.b64encode((HERE / 'assets/hero.png').read_bytes()).decode('ascii')

@@ -327,6 +327,12 @@ input::placeholder {
   line-height: 1.2;
   margin: 0;
 }
+#definition {
+  margin: 0 0 20px;
+  color: var(--muted);
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
 #count {
   font-size: 13px;
   white-space: nowrap;

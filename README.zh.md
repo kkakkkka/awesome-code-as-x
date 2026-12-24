@@ -19,8 +19,8 @@
     - [机器人使用智能体 RUA](#机器人使用智能体-rua)
 - 🧠 [Code as Memory](#code-as-memory)
 - 🗺️ [Code as World](#code-as-world)
-- 🧮 [Programmable World Models](#programmable-world-models)
-- ✂️ [Edit Graph](#edit-graph)
+- ⚙️ [Code as Engine](#code-as-engine)
+- 🎨 [Code as Creator](#code-as-creator)
 - 📊 [Benchmark](#benchmark)
     - [策略程序](#策略程序)
     - [世界程序](#世界程序)
@@ -39,38 +39,42 @@
 - 🔗 [相关资源](#相关资源)
 
 ## 目标
-agent 写出或改好程序、工具图或可检查的世界状态，再交给仿真器、渲染器、机器人或编辑器去跑。应用场景包括：机器人策略、可执行场景、可编程世界模型、图像和视频编辑图，以及评测这些 agent 的 benchmark。没有论文、但是系统、评测或案例合集的，放进 Projects，不塞进论文栏目。
+我们关注智能体如何把代码用作可执行的中间表示。按代码的作用，论文分为五类，分别讨论如何控制机器人、积累经验、构建世界、模拟世界演化和创作视觉内容。我们也收录评测这些能力的基准。尚无论文的系统、评测和案例收在 Projects。
 
 有新论文和项目会继续加。欢迎补充。
 
 ## 定义
 
-- [Policy program](#def-policy-program)
-- [World program](#def-world-program)
-- [Programmable world model](#def-programmable-world-model)
-- [Edit graph](#def-edit-graph)
+- [Code as Policy](#def-policy-program)
+- [Code as Memory](#def-memory)
+- [Code as World](#def-world-program)
+- [Code as Engine](#def-programmable-world-model)
+- [Code as Creator](#def-edit-graph)
 - [Benchmark](#def-benchmark)
 - [Project](#def-project)
 
 <a id="def-policy-program"></a>
-**Policy program.** Code-as-Policy 用 LLM / VLM 当高层 agent，写出可执行的机器人程序，或者一层很薄的语义动作接口，用来替代 VLA 动作 token。这个说法来自 Code as Policies。
+**Code as Policy.** 代码决定机器人下一步做什么。智能体可以编写控制程序，也可以通过机器人接口调用技能、下发位姿指令。名称源自 Code as Policies。
 
 - [⭐️] **Code as Policies**: Language Model Programs for Embodied Control. [![arXiv](https://img.shields.io/badge/arXiv-2209.07753-b31b1b.svg)](https://arxiv.org/abs/2209.07753) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://code-as-policies.github.io)
 
+<a id="def-memory"></a>
+**Code as Memory.** 代码决定智能体保留哪些经验，以及以后如何利用它们。智能体可以把成功的操作流程写成可调用的技能，也可以修改存储和检索观测记录的函数。
+
 <a id="def-world-program"></a>
-**World program.** World program 是可执行的场景或物理程序，比如 Blender、MuJoCo、USD、CadQuery，不是静态 mesh，也不是视频。从语言或布局写出来叫生成；从图像、视频或扫描写回去叫反演。
+**Code as World.** 代码描述仿真器或渲染器载入的场景，包括物体、几何、关节和材质。例如，程序可以根据文字搭建柜子，也可以从视频中重建柜门和铰链。
 
 - [⭐️] **SceneCode**: Executable World Programs for Editable Indoor Scenes with Articulated Objects. [![arXiv](https://img.shields.io/badge/arXiv-2605.19587-b31b1b.svg)](https://arxiv.org/abs/2605.19587) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://scene-code.github.io/)
 
 Physical Coding 来自 Self-Evolving Coding Agents: From Digital Programs to Physical-World Intelligence，也用 Code as World 表示机器人任务状态：对象、关系、约束、观测和进度谓词。这个用法和下面按可执行场景程序归类的 World Program 不同；参见 [Physical Coding / HexaAnything](#code-as-policy)。 [![arXiv](https://img.shields.io/badge/arXiv-2609.35432-b31b1b.svg)](https://arxiv.org/abs/2609.35432) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/HexaFuture/PhysicalCoding)
 
 <a id="def-programmable-world-model"></a>
-**Programmable world model.** 可编程世界模型把状态和转移写在代码里。生成模型或渲染器只管外观。
+**Code as Engine.** 在可编程世界模型（Programmable World Models）中，代码根据当前状态和动作计算下一状态。例如，推一下柜门后，它会转动多远、何时因碰撞停下，都由程序计算。渲染器可据此生成画面。
 
 - [⭐️] **Code World Model**: Coding Agent as World Brain. [![arXiv](https://img.shields.io/badge/arXiv-2608.25927-b31b1b.svg)](https://arxiv.org/abs/2608.25927) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://buaacyw.github.io/cwm/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/buaacyw/code-world-model) [![Weights](https://img.shields.io/badge/Weights-HuggingFace-ffcc00)](https://huggingface.co/NTU-yiwen/awm-minimax-h3-new1344-lora-checkpoints)
 
 <a id="def-edit-graph"></a>
-**Edit graph.** 编辑图是一次可检查、可回滚的修改：工具调用序列、视觉程序，或时间线补丁。VisProg 是比较早的例子。
+**Code as Creator.** 智能体编写程序来创作或修改图像、视频、图表和设计稿。程序可以是由工具调用组成的编辑图（Edit Graph）、SVG 绘图代码或视频时间线补丁。智能体可以修改其中一步，重新执行并检查结果。
 
 - [⭐️] **VisProg**, Visual Programming: Compositional Visual Reasoning Without Training. [![Website](https://img.shields.io/badge/Website-Link-blue)](https://prior.allenai.org/projects/visprog)
 
@@ -856,7 +860,9 @@ agent 将经验编码为可执行的对象与规则，或编写和修订程序�
 
 - **LatticeWorld**：语言模型与虚幻引擎 5 配合，构建可交互的三维环境。 [![arXiv](https://img.shields.io/badge/arXiv-2509.05263-b31b1b.svg)](https://arxiv.org/abs/2509.05263)
 
-## Programmable World Models
+<a id="programmable-world-models"></a>
+
+## Code as Engine
 
 本节也收录代码驱动世界的生成式渲染组件。这类系统由上游引擎或程序维护状态与转移规则，渲染器将其结构输出转为视频。
 
@@ -980,7 +986,9 @@ agent 将经验编码为可执行的对象与规则，或编写和修订程序�
 
 - **Leveraging Pre-trained Large Language Models to Construct and Utilize World Models**：大模型根据文字构建 PDDL 规划域，依据验证器或人的反馈修订后交给规划器。 [![arXiv](https://img.shields.io/badge/arXiv-2305.14909-b31b1b.svg)](https://arxiv.org/abs/2305.14909) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/GuanSuns/LLMs-World-Models-for-Planning)
 
-## Edit Graph
+<a id="edit-graph"></a>
+
+## Code as Creator
 
 - [⭐️] **VisProg**, Visual Programming: Compositional Visual Reasoning Without Training. [![Website](https://img.shields.io/badge/Website-Link-blue)](https://prior.allenai.org/projects/visprog)
 

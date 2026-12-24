@@ -37,6 +37,11 @@ const symbols = [
   "projects",
   "related",
 ];
+// Preserve old topic links, search terms and local bookmark keys.
+const previousNames = new Map([
+  ["Code as Engine", "Programmable World Models"],
+  ["Code as Creator", "Edit Graph"],
+]);
 const params = new URLSearchParams(location.search);
 let lang = +(params.get("lang") === "zh"),
   topic = params.get("topic") || "",
@@ -53,13 +58,14 @@ try {
 const t = (en, zh) => (lang ? zh : en);
 entries.forEach((e, i) => {
   e.id = i;
-  e.key = e.section[0] + "|" + e.title[0];
+  const previous = previousNames.get(e.section[0]);
+  e.key = (previous || e.section[0]) + "|" + e.title[0];
   e.date =
     e.links
       .find(([l]) => l === "arXiv")?.[1]
       .split("/")
       .pop() || "";
-  e.text = [...e.title, ...e.desc, ...e.section, ...e.sub, ...e.links.flat()]
+  e.text = [...e.title, ...e.desc, ...e.section, previous, ...e.sub, ...e.links.flat()]
     .join(" ")
     .toLowerCase();
 });
@@ -70,6 +76,9 @@ const filters = {
   code: (e) => e.links.some(([, u]) => u.startsWith("https://github.com/")),
   saved: (e) => saved.has(e.key),
 };
+for (const [name, previous] of previousNames) {
+  if (topic === previous) topic = name;
+}
 if (!topics.includes(topic)) topic = "";
 if (!Object.hasOwn(filters, filter)) filter = "";
 $("search").value = params.get("q") || "";
@@ -100,8 +109,8 @@ function chrome() {
   $("blog").textContent = t("Blog ↗", "博客 ↗");
   $("kicker").textContent = t("Research library", "研究资料库");
   $("intro").textContent = t(
-    "Code as an executable intermediate representation for building worlds, creating visual content and controlling robots.",
-    "以代码为可执行的中间表示，构建世界、创作视觉内容、控制机器人。",
+    "Code as an executable intermediate representation for robot control, memory, world building, simulation and visual creation.",
+    "智能体以代码为可执行的中间表示，控制机器人、积累经验、构建世界、模拟世界演化并创作视觉内容。",
   );
   $("stats").innerHTML = [
     [entries.length, t("Resources", "资源")],
@@ -238,6 +247,8 @@ function render(reset = true) {
     return b.date.localeCompare(a.date);
   });
   $("heading").textContent = label(topic);
+  $("definition").textContent = definitions[lang][topic] || "";
+  $("definition").hidden = !definitions[lang][topic];
   $("count").textContent = list.length + t(" results", " 条结果");
   $("results").innerHTML =
     list.slice(0, limit).map(card).join("") ||
