@@ -274,7 +274,18 @@ kbd {
   font-size: 13px;
 }
 select {
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 14 14'%3E%3Cpath d='M3 5l4 4 4-4' fill='none' stroke='%2359706c' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
   font-size: 14px;
+}
+#sort {
+  flex: none;
+  padding-right: 38px;
+}
+input::placeholder {
+  text-overflow: ellipsis;
 }
 #filters,
 .meta,
@@ -300,6 +311,7 @@ select {
   border-color: var(--ink);
 }
 #filters select {
+  padding-right: 38px;
   max-width: 100%;
   margin-left: auto;
 }
@@ -529,6 +541,10 @@ h3 {
   }
   input {
     font-size: 16px;
+  }
+  #sort {
+    background-position: right 9px center;
+    padding: 0 30px 0 11px;
   }
   input::placeholder {
     font-size: 12px;

@@ -176,7 +176,7 @@ Physical Coding 来自 Self-Evolving Coding Agents: From Digital Programs to Phy
 
 - **RoboPro**, Robotic Programmer: Video Instructed Policy Code Generation for Robotic Manipulation. [![arXiv](https://img.shields.io/badge/arXiv-2501.04268-b31b1b.svg)](https://arxiv.org/abs/2501.04268) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://video2code.github.io/RoboPro-website/)
 
-- **ProgPrompt**: Generating Situated Robot Task Plans using Large Language Models. [![Website](https://img.shields.io/badge/Website-Link-blue)](https://progprompt.github.io/)
+- **ProgPrompt**: Generating Situated Robot Task Plans using Large Language Models. [![arXiv](https://img.shields.io/badge/arXiv-2209.11302-b31b1b.svg)](https://arxiv.org/abs/2209.11302) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://progprompt.github.io/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/NVlabs/progprompt-vh)
 
 - **VoxPoser**: Composable 3D Value Maps for Robotic Manipulation with Language Models. [![arXiv](https://img.shields.io/badge/arXiv-2307.05973-b31b1b.svg)](https://arxiv.org/abs/2307.05973) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://voxposer.github.io)
 
@@ -418,6 +418,10 @@ Physical Coding 来自 Self-Evolving Coding Agents: From Digital Programs to Phy
 
 - **Encore**：编程智能体从示范中学习，调用固定接口编写策略，通过试运行迭代后冻结策略参加评测。 [![arXiv](https://img.shields.io/badge/arXiv-2609.37359-b31b1b.svg)](https://arxiv.org/abs/2609.37359) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://yifank.github.io/encore/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/YIFANK/encore)
 
+- **PyRUA-Dex**：多个编程智能体并行探索双手操作技能，将成功尝试整合为一个程序，再用随机布局改进程序。 [![arXiv](https://img.shields.io/badge/arXiv-2611.33144-b31b1b.svg)](https://arxiv.org/abs/2611.33144) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://vme0522.github.io/PyRUA-Dex/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/DAGroup-PKU/PyRUA-Lean/tree/dex)
+
+- **RPG**：智能体在仿真中练习任务，根据失败记录编写和改进可复用的符号技能，再部署到真机。 [![arXiv](https://img.shields.io/badge/arXiv-2610.02204-b31b1b.svg)](https://arxiv.org/abs/2610.02204) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://rpg-robot.github.io/)
+
 ### 机器人使用智能体 RUA
 
 这些智能体通过工具调用、动作原语或直接位姿指令控制机器人。其中一些会编写程序，另一些则逐步发出动作指令。
@@ -469,6 +473,26 @@ Physical Coding 来自 Self-Evolving Coding Agents: From Digital Programs to Phy
 - **Uni-MapX**：规划器根据腕部相机图像在线构建带实际尺度的点云，用来测量距离和预览动作。 [![arXiv](https://img.shields.io/badge/arXiv-2612.22483-b31b1b.svg)](https://arxiv.org/abs/2612.22483)
 
 - **Phycoder**：智能体根据实时图像和已核验的动作反馈发出可执行的六自由度运动序列。 [![arXiv](https://img.shields.io/badge/arXiv-2612.15470-b31b1b.svg)](https://arxiv.org/abs/2612.15470) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://manifoldai-research.github.io/phycoder/)
+
+- **SPAR**：模型通过重放验证的轨迹构建多轮对话数据，学习用自身的词元直接发出机器人动作。 [![arXiv](https://img.shields.io/badge/arXiv-2612.22941-b31b1b.svg)](https://arxiv.org/abs/2612.22941) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://manyuan97.github.io/spar/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/manyuan97/spar)
+
+- **EVA**：视觉语言模型根据 RGB-D 测量结果一次下发多个末端位姿和夹爪指令，再检查执行反馈。 [![arXiv](https://img.shields.io/badge/arXiv-2612.09399-b31b1b.svg)](https://arxiv.org/abs/2612.09399)
+
+- **StageCraft**：智能体在重建的三维场景中预演动作，预演失败后可修正场景或修改动作方案。 [![arXiv](https://img.shields.io/badge/arXiv-2612.04330-b31b1b.svg)](https://arxiv.org/abs/2612.04330) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://yy-yi.github.io/StageCraft/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/yy-yi/StageCraft)
+
+- **ForceHarness**：力控原语在满足接触条件时自动停止，并将反馈交给参数固定的模型决定下一步动作。 [![arXiv](https://img.shields.io/badge/arXiv-2611.21099-b31b1b.svg)](https://arxiv.org/abs/2611.21099) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://showlab.github.io/ForceHarness/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/showlab/ForceHarness)
+
+- **AMP1**：通用模型通过同一控制接口直接指挥单臂、双臂和移动操作机器人。 [![arXiv](https://img.shields.io/badge/arXiv-2611.09892-b31b1b.svg)](https://arxiv.org/abs/2611.09892) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://apple-aiml-research.github.io/ml-amp/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/apple-aiml-research/ml-amp)
+
+- **ThinkLocoManip**：智能体交替进行推理和工具调用，结合感知、导航与操作结果调整全身动作。 [![arXiv](https://img.shields.io/badge/arXiv-2610.34370-b31b1b.svg)](https://arxiv.org/abs/2610.34370)
+
+- **FastHarness**：监督模型根据以往结果决定何时检查策略执行，在出现错误时介入并确认任务已恢复。 [![arXiv](https://img.shields.io/badge/arXiv-2610.31427-b31b1b.svg)](https://arxiv.org/abs/2610.31427) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://fastharness.github.io/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/FastHarness/fast-harness)
+
+- **OpenETA**：规划器每次选择一个工具调用，根据返回结果和最新观测核验任务进展。 [![arXiv](https://img.shields.io/badge/arXiv-2608.03924-b31b1b.svg)](https://arxiv.org/abs/2608.03924) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://openmoss.ai/OpenETA/v1.html) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/OpenMOSS/OpenETA)
+
+- **Guava**：研究比较工具调用流程、观测和动作接口，再把大模型的操作行为蒸馏到小型智能体中。 [![arXiv](https://img.shields.io/badge/arXiv-2606.18363-b31b1b.svg)](https://arxiv.org/abs/2606.18363) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://guava-harness.github.io/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/hdacnw/guava-release)
+
+- **FlashRobo**：系统缩短视觉语言策略的推理过程并加速解码，减少相邻机器人动作之间的等待时间。 [![Paper](https://img.shields.io/badge/Paper-Link-b31b1b.svg)](https://xiyuanyang45.github.io/FlashRobo/paper/FlashRobo.pdf) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://xiyuanyang45.github.io/FlashRobo/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/xiyuanyang45/FlashRobo)
 
 ## Code as Memory
 
@@ -794,6 +818,12 @@ agent 写出、跑通或修改机器人控制或学习程序。
 
 - **RUA-Arena**：练习结束后冻结执行框架，测试其在场景、物体、规则、指令和机器人本体变化下的迁移能力。 [![arXiv](https://img.shields.io/badge/arXiv-2612.37516-b31b1b.svg)](https://arxiv.org/abs/2612.37516) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://xwzhang221.github.io/RUA-Arena/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/xwzhang221/RUA-Arena)
 
+- **AgentRoboCritic**：评判模型对照策略声明的意图和每步动作结果，在 12 个操作基准中定位失败环节。 [![arXiv](https://img.shields.io/badge/arXiv-2611.26613-b31b1b.svg)](https://arxiv.org/abs/2611.26613) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://adu2021.github.io/blog/AgentRoboCritic/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/cxcscmu/AgentRoboCritic)
+
+- **GPT-6-Astra on EBench**：研究在相同观测条件下比较直接输出路径点和额外允许调用 VLA 或世界动作模型两种控制方式。 [![arXiv](https://img.shields.io/badge/arXiv-2610.35832-b31b1b.svg)](https://arxiv.org/abs/2610.35832) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://sage-physicalai.github.io/EBench-Astra-Tech-Report/)
+
+- **GPT-GEAR**：研究考察深度信息、示范和触觉反馈对多模态模型闭环操作的影响。 [![arXiv](https://img.shields.io/badge/arXiv-2610.28259-b31b1b.svg)](https://arxiv.org/abs/2610.28259) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://6uooon9.github.io/GPT-GEAR/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/6UOOON9/GPT-GEAR)
+
 ### 世界程序
 
 agent 写出可执行的场景、CAD 或物理程序，再交给渲染器或仿真器去跑。
@@ -928,6 +958,14 @@ agent 写出可执行的场景、CAD 或物理程序，再交给渲染器或仿�
 
 - **A Controlled Study of Models, Skills, Feedback, and Curriculum in Agentic Robotics**：研究分别改变模型、已有技能、反馈形式和训练顺序，考察智能体如何在仿真中改进机器人策略代码。 [![arXiv](https://img.shields.io/badge/arXiv-2611.09030-b31b1b.svg)](https://arxiv.org/abs/2611.09030) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://graph-robots.github.io/agentic-self-learning/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/graph-robots/agentic-self-learning)
 
+- **Cléo**：开发智能体搭建环境、生成训练数据并迭代策略，机器人实时运行训练好的策略。 [![arXiv](https://img.shields.io/badge/arXiv-2612.07934-b31b1b.svg)](https://arxiv.org/abs/2612.07934) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://cleo.blog/)
+
+- **X-Harness**：研究在八个仿真基准中通过对照实验检验接口设计如何影响推理模型与机器人策略的协作。 [![arXiv](https://img.shields.io/badge/arXiv-2611.34778-b31b1b.svg)](https://arxiv.org/abs/2611.34778) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://google-research.github.io/x-as-policies/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/google-research/x-as-policies)
+
+- **Embo-Harness**：研究分别调整提示、规划、动作执行和工具调用，分析哪些设计有助于通用模型控制机器人。 [![arXiv](https://img.shields.io/badge/arXiv-2611.31201-b31b1b.svg)](https://arxiv.org/abs/2611.31201) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://dravenalg.github.io/projects/Embo-Harness/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/DravenALG/Embo-Harness)
+
+- **Has GPT-6-Astra Achieved Embodied Intelligence?**：研究比较直接控制与混合控制，并考察示范获取成本和时间限制对真机部署的影响。 [![arXiv](https://img.shields.io/badge/arXiv-2610.22471-b31b1b.svg)](https://arxiv.org/abs/2610.22471) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://sensenova.ai/has-gpt-6-astra-achieved-embodied-intelligence) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/OpenSenseNova/SenseNova-RoboRSI)
+
 ## Projects
 
 X、小红书、以及只有网页的系统。论文仍留在上面的栏目。案例合集见 [Awesome Astra Embodied AI](https://github.com/zjwzcx/Awesome-Astra-Embodied-AI)。
@@ -938,7 +976,7 @@ X、小红书、以及只有网页的系统。论文仍留在上面的栏目。�
 
 ### 评测报告
 
-- **GPT-as-Policy**，银河通用：公开 benchmark 和报告，把 GPT-6 Astra 当具身策略来打分。 [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/anonymous-report-421/GPT-as-Policy)
+- **GPT-as-Policy**，银河通用：公开 benchmark 和报告，把 GPT-6 Astra 当具身策略来打分。 [![arXiv](https://img.shields.io/badge/arXiv-2609.38537-b31b1b.svg)](https://arxiv.org/abs/2609.38537) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://galaxygeneralrobotics.github.io/astra-policy/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/anonymous-report-421/GPT-as-Policy)
 
 - **RoboCurve GPT-6 Astra evaluation**：YAM 机械臂上的受控对比；报告碗任务 19/20，输出 token 少 80%。 [![Website](https://img.shields.io/badge/Website-Link-blue)](https://openai.robocurve.org/gpt-6-astra/)
 
@@ -1179,6 +1217,8 @@ coding agent 把场景、CAD 或可玩世界写成程序，再交给 Blender、O
 - **Awesome Physical AI**：更宽的 robot-policy VLM、coding agent、policy harness 和 RoboDojo 类 scorecard 阅读列表。 [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/HexaFuture/Awesome-Physical-AI)
 
 - **Awesome Robot Use Agent**：robot-use agent、harness、ROS 工具栈和社交 demo 的总表。这里只收把程序当中间表示的条目。 [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/kairunwen/Awesome-Robot-Use-Agent) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://kairunwen.github.io/Awesome-Robot-Use-Agent/)
+
+- **Awesome RUA & VLA & WAM**：按机器人使用智能体、视觉语言动作模型和世界动作模型等方向整理机器人论文、数据集与评测环境。 [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/DravenALG/awesome-rua-vla-wam)
 
 - **Awesome AI for 3D Modeling & Robotics**：AI 三维建模、CAD 和机器人控制的带来源案例，以及从原文读来的评测数字。社交视频留在那个目录里。 [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/Frank-ZY-Dou/awesome-ai-3d-modeling-robotics) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://frank-zy-dou.github.io/awesome-ai-3d-modeling-robotics/)
 

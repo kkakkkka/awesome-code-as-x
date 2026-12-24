@@ -176,7 +176,7 @@ Physical Coding, from Self-Evolving Coding Agents: From Digital Programs to Phys
 
 - **RoboPro**, Robotic Programmer: Video Instructed Policy Code Generation for Robotic Manipulation. [![arXiv](https://img.shields.io/badge/arXiv-2501.04268-b31b1b.svg)](https://arxiv.org/abs/2501.04268) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://video2code.github.io/RoboPro-website/)
 
-- **ProgPrompt**: Generating Situated Robot Task Plans using Large Language Models. [![Website](https://img.shields.io/badge/Website-Link-blue)](https://progprompt.github.io/)
+- **ProgPrompt**: Generating Situated Robot Task Plans using Large Language Models. [![arXiv](https://img.shields.io/badge/arXiv-2209.11302-b31b1b.svg)](https://arxiv.org/abs/2209.11302) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://progprompt.github.io/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/NVlabs/progprompt-vh)
 
 - **VoxPoser**: Composable 3D Value Maps for Robotic Manipulation with Language Models. [![arXiv](https://img.shields.io/badge/arXiv-2307.05973-b31b1b.svg)](https://arxiv.org/abs/2307.05973) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://voxposer.github.io)
 
@@ -418,6 +418,10 @@ Physical Coding, from Self-Evolving Coding Agents: From Digital Programs to Phys
 
 - **Encore**: A coding agent studies demonstrations, writes policies against a fixed API and revises them through rollouts before freezing them for evaluation. [![arXiv](https://img.shields.io/badge/arXiv-2609.37359-b31b1b.svg)](https://arxiv.org/abs/2609.37359) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://yifank.github.io/encore/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/YIFANK/encore)
 
+- **PyRUA-Dex**: Coding agents explore bimanual skills in parallel, combine successful attempts into one program and refine it across randomized layouts. [![arXiv](https://img.shields.io/badge/arXiv-2611.33144-b31b1b.svg)](https://arxiv.org/abs/2611.33144) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://vme0522.github.io/PyRUA-Dex/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/DAGroup-PKU/PyRUA-Lean/tree/dex)
+
+- **RPG**: The agent rehearses tasks in simulation and uses failure traces to write and refine reusable symbolic skills before real-world deployment. [![arXiv](https://img.shields.io/badge/arXiv-2610.02204-b31b1b.svg)](https://arxiv.org/abs/2610.02204) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://rpg-robot.github.io/)
+
 ### Robot-use agents (RUA)
 
 These agents control robots through tool calls, motion primitives or direct pose commands. Some write programs, while others issue one command at a time.
@@ -469,6 +473,26 @@ These agents control robots through tool calls, motion primitives or direct pose
 - **Uni-MapX**: The planner builds a metric point cloud from wrist-camera images to measure distances and preview actions. [![arXiv](https://img.shields.io/badge/arXiv-2612.22483-b31b1b.svg)](https://arxiv.org/abs/2612.22483)
 
 - **Phycoder**: The agent issues executable sequences of 6-DoF motions using live images and verified feedback from earlier actions. [![arXiv](https://img.shields.io/badge/arXiv-2612.15470-b31b1b.svg)](https://arxiv.org/abs/2612.15470) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://manifoldai-research.github.io/phycoder/)
+
+- **SPAR**: The model learns to issue robot actions in its native token space from multi-turn dialogues built from replay-verified trajectories. [![arXiv](https://img.shields.io/badge/arXiv-2612.22941-b31b1b.svg)](https://arxiv.org/abs/2612.22941) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://manyuan97.github.io/spar/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/manyuan97/spar)
+
+- **EVA**: A vision-language model uses RGB-D measurements to send several end-effector poses and gripper commands at once, then checks execution feedback. [![arXiv](https://img.shields.io/badge/arXiv-2612.09399-b31b1b.svg)](https://arxiv.org/abs/2612.09399)
+
+- **StageCraft**: The agent rehearses motions in a reconstructed 3D scene. A failed rehearsal can trigger a change to the scene or to the proposed motion. [![arXiv](https://img.shields.io/badge/arXiv-2612.04330-b31b1b.svg)](https://arxiv.org/abs/2612.04330) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://yy-yi.github.io/StageCraft/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/yy-yi/StageCraft)
+
+- **ForceHarness**: Force-control primitives stop automatically on contact conditions and return feedback that a frozen model can use for its next decision. [![arXiv](https://img.shields.io/badge/arXiv-2611.21099-b31b1b.svg)](https://arxiv.org/abs/2611.21099) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://showlab.github.io/ForceHarness/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/showlab/ForceHarness)
+
+- **AMP1**: A general-purpose model directly commands single-arm, bimanual and mobile manipulators through the same control interface. [![arXiv](https://img.shields.io/badge/arXiv-2611.09892-b31b1b.svg)](https://arxiv.org/abs/2611.09892) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://apple-aiml-research.github.io/ml-amp/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/apple-aiml-research/ml-amp)
+
+- **ThinkLocoManip**: The agent alternates reasoning with calls to perception, navigation and manipulation tools, adjusting whole-body actions after each observation. [![arXiv](https://img.shields.io/badge/arXiv-2610.34370-b31b1b.svg)](https://arxiv.org/abs/2610.34370)
+
+- **FastHarness**: The supervisor uses past outcomes to decide when to review a running policy, intervenes on failures and checks that execution has recovered. [![arXiv](https://img.shields.io/badge/arXiv-2610.31427-b31b1b.svg)](https://arxiv.org/abs/2610.31427) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://fastharness.github.io/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/FastHarness/fast-harness)
+
+- **OpenETA**: The planner selects one tool call at a time and uses the returned result and a fresh observation to verify progress. [![arXiv](https://img.shields.io/badge/arXiv-2608.03924-b31b1b.svg)](https://arxiv.org/abs/2608.03924) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://openmoss.ai/OpenETA/v1.html) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/OpenMOSS/OpenETA)
+
+- **Guava**: The authors compare tool workflows, observations and action interfaces, then distill a larger model’s manipulation behavior into a smaller agent. [![arXiv](https://img.shields.io/badge/arXiv-2606.18363-b31b1b.svg)](https://arxiv.org/abs/2606.18363) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://guava-harness.github.io/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/hdacnw/guava-release)
+
+- **FlashRobo**: The system shortens a vision-language policy’s reasoning and accelerates decoding to reduce the delay between robot actions. [![Paper](https://img.shields.io/badge/Paper-Link-b31b1b.svg)](https://xiyuanyang45.github.io/FlashRobo/paper/FlashRobo.pdf) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://xiyuanyang45.github.io/FlashRobo/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/xiyuanyang45/FlashRobo)
 
 ## Code as Memory
 
@@ -794,6 +818,12 @@ The agent writes, runs, or revises a robot control or learning program.
 
 - **RUA-Arena**: Freezes robot harnesses after practice and tests their transfer across changes in scenes, objects, rules, instructions and robot bodies. [![arXiv](https://img.shields.io/badge/arXiv-2612.37516-b31b1b.svg)](https://arxiv.org/abs/2612.37516) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://xwzhang221.github.io/RUA-Arena/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/xwzhang221/RUA-Arena)
 
+- **AgentRoboCritic**: A critic compares the outcome of each robot action with the policy’s stated intent to locate failures across 12 manipulation benchmarks. [![arXiv](https://img.shields.io/badge/arXiv-2611.26613-b31b1b.svg)](https://arxiv.org/abs/2611.26613) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://adu2021.github.io/blog/AgentRoboCritic/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/cxcscmu/AgentRoboCritic)
+
+- **GPT-6-Astra on EBench**: The study compares direct waypoint control with an agent that can also call a trained VLA or world action model. [![arXiv](https://img.shields.io/badge/arXiv-2610.35832-b31b1b.svg)](https://arxiv.org/abs/2610.35832) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://sage-physicalai.github.io/EBench-Astra-Tech-Report/)
+
+- **GPT-GEAR**: The study probes how depth, demonstrations and tactile feedback influence closed-loop manipulation by a multimodal model. [![arXiv](https://img.shields.io/badge/arXiv-2610.28259-b31b1b.svg)](https://arxiv.org/abs/2610.28259) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://6uooon9.github.io/GPT-GEAR/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/6UOOON9/GPT-GEAR)
+
 ### World programs
 
 The agent writes an executable scene, CAD model, or physics program. A renderer or simulator then runs it.
@@ -928,6 +958,14 @@ These evaluate robot policies broadly, including learned policies and program or
 
 - **A Controlled Study of Models, Skills, Feedback, and Curriculum in Agentic Robotics**: Controlled experiments vary the model, prior skills, feedback and training order to study how agents improve robot policy code in simulation. [![arXiv](https://img.shields.io/badge/arXiv-2611.09030-b31b1b.svg)](https://arxiv.org/abs/2611.09030) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://graph-robots.github.io/agentic-self-learning/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/graph-robots/agentic-self-learning)
 
+- **Cléo**: A development agent builds the environment, generates training data and iterates on the policy. The robot runs the resulting policy in real time. [![arXiv](https://img.shields.io/badge/arXiv-2612.07934-b31b1b.svg)](https://arxiv.org/abs/2612.07934) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://cleo.blog/)
+
+- **X-Harness**: Controlled studies across eight simulation benchmarks test how interface design affects collaboration between reasoning models and learned robot policies. [![arXiv](https://img.shields.io/badge/arXiv-2611.34778-b31b1b.svg)](https://arxiv.org/abs/2611.34778) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://google-research.github.io/x-as-policies/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/google-research/x-as-policies)
+
+- **Embo-Harness**: The study varies prompting, planning, action execution and tool use to identify which choices help a general-purpose model control a robot. [![arXiv](https://img.shields.io/badge/arXiv-2611.31201-b31b1b.svg)](https://arxiv.org/abs/2611.31201) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://dravenalg.github.io/projects/Embo-Harness/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/DravenALG/Embo-Harness)
+
+- **Has GPT-6-Astra Achieved Embodied Intelligence?**: The study compares direct and hybrid control and examines how demonstration availability and time limits affect real-world deployment. [![arXiv](https://img.shields.io/badge/arXiv-2610.22471-b31b1b.svg)](https://arxiv.org/abs/2610.22471) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://sensenova.ai/has-gpt-6-astra-achieved-embodied-intelligence) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/OpenSenseNova/SenseNova-RoboRSI)
+
 ## Projects
 
 X posts, Xiaohongshu posts, and webpage-only systems. Papers stay in the sections above. Case catalog: [Awesome Astra Embodied AI](https://github.com/zjwzcx/Awesome-Astra-Embodied-AI).
@@ -938,7 +976,7 @@ X posts, Xiaohongshu posts, and webpage-only systems. Papers stay in the section
 
 ### Eval reports
 
-- **GPT-as-Policy**, Galbot: public benchmark and report that scores GPT-6 Astra as an embodied policy. [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/anonymous-report-421/GPT-as-Policy)
+- **GPT-as-Policy**, Galbot: public benchmark and report that scores GPT-6 Astra as an embodied policy. [![arXiv](https://img.shields.io/badge/arXiv-2609.38537-b31b1b.svg)](https://arxiv.org/abs/2609.38537) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://galaxygeneralrobotics.github.io/astra-policy/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/anonymous-report-421/GPT-as-Policy)
 
 - **RoboCurve GPT-6 Astra evaluation**: controlled YAM-arm study; reports 19/20 bowl-task completions and 80% fewer output tokens. [![Website](https://img.shields.io/badge/Website-Link-blue)](https://openai.robocurve.org/gpt-6-astra/)
 
@@ -1179,6 +1217,8 @@ Coding agents write a scene, CAD model, or playable world as code, then Blender,
 - **Awesome Physical AI**: broader curated reading list for robot-policy VLMs, coding agents, policy harnesses, and RoboDojo-style scorecards. [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/HexaFuture/Awesome-Physical-AI)
 
 - **Awesome Robot Use Agent**: catalog of robot-use agents, harnesses, ROS tool stacks, and social demos. Entries here keep only the ones that use a program as the intermediate representation. [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/kairunwen/Awesome-Robot-Use-Agent) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://kairunwen.github.io/Awesome-Robot-Use-Agent/)
+
+- **Awesome RUA & VLA & WAM**: robotics papers, datasets and benchmarks organized by robot-use agents, vision-language-action models, world action models and related topics. [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/DravenALG/awesome-rua-vla-wam)
 
 - **Awesome AI for 3D Modeling & Robotics**: source-linked cases for AI 3D modeling, CAD, and robot control, plus benchmark numbers read from the original reports. Social clips stay in that catalog. [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/Frank-ZY-Dou/awesome-ai-3d-modeling-robotics) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://frank-zy-dou.github.io/awesome-ai-3d-modeling-robotics/)
 

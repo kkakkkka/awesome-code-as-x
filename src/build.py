@@ -25,7 +25,10 @@ def parse(path):
             headings[len(level)-2:] = [name]
         if not line.startswith('- '):
             continue
-        title, desc = line.split('**', 2)[1:]
+        # An escaped star can sit immediately before the closing bold marker.
+        title, desc = re.split(r'(?<!\\)\*\*', line, maxsplit=2)[1:]
+        title = title.replace(r'\*', '*')
+        desc = desc.replace(r'\*', '*')
         links = BADGE.findall(desc)
         desc = BADGE.sub('', desc)
         links.extend((label, url) for label, url in LINK.findall(desc) if url.startswith('https://'))

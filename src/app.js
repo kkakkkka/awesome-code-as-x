@@ -86,6 +86,14 @@ const chip = (key, text, active) =>
   '">' +
   text +
   "</button>";
+const compactSearch = matchMedia("(max-width: 520px)");
+function updateSearchHint() {
+  $("search").placeholder = compactSearch.matches
+    ? t("Search…", "搜索…")
+    : t("Search titles, descriptions or arXiv IDs…", "搜索标题、简介或 arXiv 编号…");
+}
+compactSearch.addEventListener("change", updateSearchHint);
+
 function chrome() {
   document.documentElement.lang = t("en", "zh-CN");
   $("lang").textContent = t("中文", "EN");
@@ -103,10 +111,7 @@ function chrome() {
     .map(([n, l]) => "<span><strong>" + n + "</strong> " + l + "</span>")
     .join("");
   $("topics").textContent = t("Topics", "分类浏览");
-  $("search").placeholder = t(
-    "Search titles, descriptions or arXiv IDs…",
-    "搜索标题、简介或 arXiv 编号…",
-  );
+  updateSearchHint();
   $("search").ariaLabel = t("Search resources", "搜索资源");
   $("sort").ariaLabel = t("Sort", "排序");
   $("sort").innerHTML =
