@@ -201,13 +201,13 @@ Physical Coding 来自 Self-Evolving Coding Agents: From Digital Programs to Phy
 
 - **Agentic Skill Discovery**：语言模型写任务和 reward 代码，RL 训练技能，视觉检查决定能不能进持久技能库。 [![arXiv](https://img.shields.io/badge/arXiv-2405.15019-b31b1b.svg)](https://arxiv.org/abs/2405.15019) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://agentic-skill-discovery.github.io)
 
-- **RAX**：coding agent 在线探索机器人任务，记下成功的前提、动作和效果，再编译出不依赖 agent 也能跑的 Python 控制器。 [![Website](https://img.shields.io/badge/Website-Link-blue)](https://robot-agent-exploration.com/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/robot-agent-exploration/rax)
+- **RAX**：coding agent 在线探索机器人任务，记下成功的前提、动作和效果，再编译出不依赖 agent 也能跑的 Python 控制器。 [![arXiv](https://img.shields.io/badge/arXiv-2610.22496-b31b1b.svg)](https://arxiv.org/abs/2610.22496) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://robot-agent-exploration.com/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/robot-agent-exploration/rax)
 
 - **ASENA**：把 coding agent 接到机器人感知、受监督执行和持久经验上。学出来的导航策略可以作为工具调用。模型权重固定，重复任务会变好。 [![arXiv](https://img.shields.io/badge/arXiv-2609.39207-b31b1b.svg)](https://arxiv.org/abs/2609.39207) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://research.nvidia.com/labs/gear/asena/)
 
 - **EmbodiedEvo**：把 Playground 场景里的交互反馈写成可复用的代码 Skill 和诊断 Lesson，冻结后交给新的 agent 解没见过的场景，不更新模型权重。RoboDojo-Sim 上作者报告平均分 44.48，成功率 37.82%。 [![arXiv](https://img.shields.io/badge/arXiv-2610.18867-b31b1b.svg)](https://arxiv.org/abs/2610.18867) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://lab.einsia.ai/embodiedevo/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/Einsia/EmbodiedEvo)
 
-- **Kinex**：把 coding agent 接到机器人和仿真器的 harness，分设备、工具和技能三层。agent 通过可执行工具访问已经配置好的设备。 [![Website](https://img.shields.io/badge/Website-Link-blue)](https://stacx-lab.github.io/kinex/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/stacx-lab/kinex)
+- **Kinex**：把 coding agent 接到机器人和仿真器的 harness，分设备、工具和技能三层。agent 通过可执行工具访问已经配置好的设备。 [![arXiv](https://img.shields.io/badge/arXiv-2612.12448-b31b1b.svg)](https://arxiv.org/abs/2612.12448) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://stacx-lab.github.io/kinex/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/stacx-lab/kinex)
 
 - **BT-Agent**：机载语言模型做任务决策，行为树技能检查局部执行条件并返回结构化失败反馈。论文报告了四足真机运行，以及 161 个文本任务的评测，其中 39 个在 Habitat 里跑。 [![arXiv](https://img.shields.io/badge/arXiv-2610.13862-b31b1b.svg)](https://arxiv.org/abs/2610.13862) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://goldengait.github.io/bt-agent/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/fabiohuebel/bt-agent)
 
@@ -275,6 +275,116 @@ Physical Coding 来自 Self-Evolving Coding Agents: From Digital Programs to Phy
 
 - **HALO**，Perceptive Humanoid Motion from Simulation：VLM 通过固定技能工具接口编写并修订有序计划，根据视觉反馈检查完成情况、重试或插入步骤，由学习到的动作生成与跟踪模块执行各个子任务。 [![arXiv](https://img.shields.io/badge/arXiv-2611.06908-b31b1b.svg)](https://arxiv.org/abs/2611.06908) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://apple-aiml-research.github.io/ml-halo/)
 
+- **MetaAct**：从执行反馈中提炼带类型的动作规则，编译为确定性的动作检查程序，再通过轨迹回放验证。 [![arXiv](https://img.shields.io/badge/arXiv-2611.20655-b31b1b.svg)](https://arxiv.org/abs/2611.20655) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/BaiCubed/MetaAct)
+
+- **Tripwire (TRIP)**：每次调用策略时，agent 都编写一个有状态的 Python 监控程序，满足条件时中断执行并说明原因，将控制权交还给 agent。 [![arXiv](https://img.shields.io/badge/arXiv-2611.27182-b31b1b.svg)](https://arxiv.org/abs/2611.27182)
+
+- **MARGIN**：根据最慢一次成功执行还剩多少预算，优先修复接近超限的控制程序。 [![arXiv](https://img.shields.io/badge/arXiv-2611.32093-b31b1b.svg)](https://arxiv.org/abs/2611.32093)
+
+- **SEEK**：同时保留可执行的操作流程和实测动作效果，根据当前场景决定每一步动作。 [![arXiv](https://img.shields.io/badge/arXiv-2611.33915-b31b1b.svg)](https://arxiv.org/abs/2611.33915) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://zeyangguan.github.io/SEEK-Agentic-Robot-Manipulation/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/ZeyangGuan/SEEK-Agentic-Robot-Manipulation)
+
+- **Code as Tactile Supervisor (CaTS)**：从一次 RGB-D 示范中提取操作阶段和接触关系，为各阶段生成触觉监控程序。 [![arXiv](https://img.shields.io/badge/arXiv-2611.38632-b31b1b.svg)](https://arxiv.org/abs/2611.38632) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://iairplane.github.io/tactile_agent_page/)
+
+- **Pixel Code Policy**：coding agent 根据示范编写程序，提取 RGB 图像特征，将特征映射到动作并跟踪任务状态。 [![arXiv](https://img.shields.io/badge/arXiv-2611.40331-b31b1b.svg)](https://arxiv.org/abs/2611.40331) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://jianghanxiao.github.io/pixel-code-policy/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/Jianghanxiao/PixelCodePolicy)
+
+- **CaAP**：agent 指定执行期间的观测时机，假设失效时暂停策略，保留场景与程序状态供后续恢复。 [![arXiv](https://img.shields.io/badge/arXiv-2611.40563-b31b1b.svg)](https://arxiv.org/abs/2611.40563) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://hollow2003.github.io/CaAP-ProjectPage/)
+
+- **ORCAs**：coding agent 利用指令和仿真器特权状态构建可复用的任务与运动规划器，用于生成示范。 [![arXiv](https://img.shields.io/badge/arXiv-2612.00846-b31b1b.svg)](https://arxiv.org/abs/2612.00846)
+
+- **SCAR**：为技能登记带类型的接口和状态谓词，切换阶段前检查上一阶段的完成凭据和当前状态是否满足执行条件。 [![arXiv](https://img.shields.io/badge/arXiv-2612.01225-b31b1b.svg)](https://arxiv.org/abs/2612.01225)
+
+- **Code as DAgger**：agent 分析策略执行轨迹，编写可复用的恢复程序，在后续执行中提供纠正动作。 [![arXiv](https://img.shields.io/badge/arXiv-2612.10332-b31b1b.svg)](https://arxiv.org/abs/2612.10332) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://shunkaizhou.github.io/code-as-dagger/)
+
+- **R²SI**：跨任务修订共享 Python 工具、指令和执行配置，推理模型与策略模型的权重保持冻结。 [![arXiv](https://img.shields.io/badge/arXiv-2612.11024-b31b1b.svg)](https://arxiv.org/abs/2612.11024) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/manifoldai-research/R2SI)
+
+- **PyRUA-Coder 1.0**：用可执行代码组合末端控制指令和高层函数调用，通过逐行注释保留推理上下文。 [![arXiv](https://img.shields.io/badge/arXiv-2612.17172-b31b1b.svg)](https://arxiv.org/abs/2612.17172) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://dagroup-pku.github.io/PyRUA-Lean/coder/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Coder)
+
+- **ReCaP**：监控程序跟踪已编译的策略，仅在扰动威胁执行时调用恢复 agent，处理后继续运行原策略。 [![arXiv](https://img.shields.io/badge/arXiv-2612.17848-b31b1b.svg)](https://arxiv.org/abs/2612.17848)
+
+- **AGenCode**：coding agent 编写闭环控制器，在训练实例上运行并根据执行反馈修改脚本，再用于未见实例。 [![arXiv](https://img.shields.io/badge/arXiv-2612.20951-b31b1b.svg)](https://arxiv.org/abs/2612.20951) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://agencodeweb.github.io/)
+
+- **Auto-Insert**：用固定阶段顺序、经标定的视觉到运动映射和分阶段力噪声检查约束插入操作程序。 [![arXiv](https://img.shields.io/badge/arXiv-2612.22108-b31b1b.svg)](https://arxiv.org/abs/2612.22108) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/dexmal/Auto-Insert)
+
+- **RehearseBot**：agent 根据观测重建物理仿真沙箱，在执行前按任务规范排练并修复操作程序。 [![arXiv](https://img.shields.io/badge/arXiv-2612.24939-b31b1b.svg)](https://arxiv.org/abs/2612.24939)
+
+- **Explicit Intelligence**：用嵌套状态图组织可读的任务程序，通过修改参数或代码将技能迁移到新场景。 [![arXiv](https://img.shields.io/badge/arXiv-2612.26639-b31b1b.svg)](https://arxiv.org/abs/2612.26639)
+
+- **LOGIC**：针对不同几何假设生成参数化控制程序，根据执行轨迹调参并筛选程序。 [![arXiv](https://img.shields.io/badge/arXiv-2612.30258-b31b1b.svg)](https://arxiv.org/abs/2612.30258)
+
+- **VSAP**：离线 agent 构建数字孪生、选择视觉参考，将运动限制和阶段逻辑编译为视觉伺服任务规范。 [![arXiv](https://img.shields.io/badge/arXiv-2612.36946-b31b1b.svg)](https://arxiv.org/abs/2612.36946) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://vsap-robot.github.io)
+
+- **MAESTRO**：VLM 调用感知、规划和控制工具编写机器人程序，根据视觉与执行反馈检查结果并重新规划。 [![arXiv](https://img.shields.io/badge/arXiv-2511.00917-b31b1b.svg)](https://arxiv.org/abs/2511.00917) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://maestro-robot.github.io/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/penn-pal-lab/maestro)
+
+- **Skill2Real**：通过仿真与真机共用的 API 学习可执行技能。 [![arXiv](https://img.shields.io/badge/arXiv-2610.02788-b31b1b.svg)](https://arxiv.org/abs/2610.02788)
+
+- **RoboRSI**：将任务拆分为有明确接口的技能，定位出错分支并只修改该分支。 [![arXiv](https://img.shields.io/badge/arXiv-2610.12424-b31b1b.svg)](https://arxiv.org/abs/2610.12424) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://lab.noematrix.ai/blog/2-roborsi/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/nssmd/RoboRSI)
+
+- **Flip Anything**：coding agent 根据物理仿真反馈，将抓取、交接和推动组合为能响应物体状态的双臂翻转程序。 [![arXiv](https://img.shields.io/badge/arXiv-2611.11941-b31b1b.svg)](https://arxiv.org/abs/2611.11941) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://berkeleyautomation.github.io/flipanything/)
+
+- **ACE-CaP-0**：按需请求示范，并通过仿真试验探索和测试可复用的机器人代码策略。 [![arXiv](https://img.shields.io/badge/arXiv-2611.16872-b31b1b.svg)](https://arxiv.org/abs/2611.16872) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://acerobotics2025.github.io/ACE-CaP/)
+
+- **ACAP**：为机器人的不同控制组分配常驻 coding agent，异步执行独立动作，协调相互依赖的动作。 [![arXiv](https://img.shields.io/badge/arXiv-2611.31205-b31b1b.svg)](https://arxiv.org/abs/2611.31205) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://projects.zxhezexin.com/acap)
+
+- **RESET**：从一次示范重建接触操作任务，固定成功判据，根据各节点的失败证据修改任务图与技能代码。 [![arXiv](https://img.shields.io/badge/arXiv-2611.31894-b31b1b.svg)](https://arxiv.org/abs/2611.31894) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://zainzh.github.io/RESET/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/ZainZh/RESET)
+
+- **Skeptic**：用深度与本体感知记录动作效果，在修订技能程序时区分实测结果与推测的失败原因。 [![arXiv](https://img.shields.io/badge/arXiv-2611.33560-b31b1b.svg)](https://arxiv.org/abs/2611.33560) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://wenfangsun.cn/Skeptic/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/lmsdss/Skeptic)
+
+- **RegHarness**：重置场景后回放已通过的程序步骤，新步骤通过两重检查才会保留，再根据失败日志跨轮修改执行框架。 [![arXiv](https://img.shields.io/badge/arXiv-2611.33739-b31b1b.svg)](https://arxiv.org/abs/2611.33739)
+
+- **DemoFoundry**：coding agent 重建任务几何并编写交互程序生成示范，配合由代理画面和真实视频配对训练的渲染器。 [![arXiv](https://img.shields.io/badge/arXiv-2611.34671-b31b1b.svg)](https://arxiv.org/abs/2611.34671) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://robbinw.github.io/DemoFoundry-Web) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/RobbinW/DemoFoundry)
+
+- **RoboEvo²**：coding agent 针对策略失败搜索纯代码或混合解决方案，将验证过的纠正行为转为下一轮策略的训练样本。 [![arXiv](https://img.shields.io/badge/arXiv-2611.34675-b31b1b.svg)](https://arxiv.org/abs/2611.34675) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://kaiknower.github.io/RoboEvo2/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/kaiknower/RoboEvo2)
+
+- **Structuring Robotic Harnesses Through Adversarial and Collaborative Play**：第二个 agent 检查现有策略，提出有挑战性的环境变化或相关任务，供原 agent 改进策略代码。 [![arXiv](https://img.shields.io/badge/arXiv-2611.37676-b31b1b.svg)](https://arxiv.org/abs/2611.37676) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://rally-robot.github.io/)
+
+- **LabApprentice**：实验室 agent 在模型权重固定时跨实验积累可执行工具、技能说明与实测记录。 [![arXiv](https://img.shields.io/badge/arXiv-2611.40568-b31b1b.svg)](https://arxiv.org/abs/2611.40568)
+
+- **Harness²**：coding agent 在仿真中构建分阶段操作框架，为 VLM 编写可调用的视觉运动技能。 [![arXiv](https://img.shields.io/badge/arXiv-2611.41846-b31b1b.svg)](https://arxiv.org/abs/2611.41846) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://galaxygeneralrobotics.github.io/Harness-2/)
+
+- **TouchMem**：将接触信号编码为供代码生成使用的紧凑特征，再检索过往操作经验以复用技能。 [![arXiv](https://img.shields.io/badge/arXiv-2612.01109-b31b1b.svg)](https://arxiv.org/abs/2612.01109) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://flyingc2004.github.io/TouchMem/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/FVL-Repo/TouchMem)
+
+- **KnowinAgent-for-RoboDojo**：agent 在练习中修订指令和 Python 辅助函数，再跨轮检查并去除特定场景假设。 [![arXiv](https://img.shields.io/badge/arXiv-2612.01893-b31b1b.svg)](https://arxiv.org/abs/2612.01893) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/Robo-Harness/KnowinAgent-for-RoboDojo)
+
+- **GigaEvo-Robotics**：结合执行反馈与质量多样性搜索，演化用于长时程移动操作的可执行规划程序。 [![arXiv](https://img.shields.io/badge/arXiv-2612.02290-b31b1b.svg)](https://arxiv.org/abs/2612.02290) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://gigaevo-robotics.github.io/)
+
+- **ToaSt**：触觉解释器把传感器图像转换为物理状态，供生成的机器人程序查询并据此选择执行分支。 [![arXiv](https://img.shields.io/badge/arXiv-2612.10533-b31b1b.svg)](https://arxiv.org/abs/2612.10533) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://jaewony-agilab.github.io/ToaSt/)
+
+- **Robota-RSI**：coding agent 根据执行反馈修订框架指令与可执行工具，底层模型保持冻结。 [![arXiv](https://img.shields.io/badge/arXiv-2612.13193-b31b1b.svg)](https://arxiv.org/abs/2612.13193) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://robota-ai.github.io/robota-rsi/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/robota-ai/robota)
+
+- **PACE**：为 coding agent 提供可执行工具，用来划分操作阶段、依次检验不同解释，并通过成对试验验证修改。 [![arXiv](https://img.shields.io/badge/arXiv-2612.14682-b31b1b.svg)](https://arxiv.org/abs/2612.14682)
+
+- **DemoEvo**：coding agent 在多种仿真布局中修改机器人程序，先使用真值位姿，再改用 RGB-D 观测。 [![arXiv](https://img.shields.io/badge/arXiv-2612.19550-b31b1b.svg)](https://arxiv.org/abs/2612.19550) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://xinchen-stars.github.io/demoevo-website/)
+
+- **RTGR**：只针对失败片段请求人工引导，将实测机器人运动转成可复用的技能代码。 [![arXiv](https://img.shields.io/badge/arXiv-2612.20904-b31b1b.svg)](https://arxiv.org/abs/2612.20904) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://rtgr-robot.github.io/)
+
+- **AGCCD**：追踪仿真失败与机械设计或控制决策的关系，联合修改夹爪和控制代码。 [![arXiv](https://img.shields.io/badge/arXiv-2612.23116-b31b1b.svg)](https://arxiv.org/abs/2612.23116) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://agentic-design.github.io/)
+
+- **SCALPEL**：定位导致失败的动作，只修补对应函数，并明确补丁适用的物理条件。 [![arXiv](https://img.shields.io/badge/arXiv-2612.23648-b31b1b.svg)](https://arxiv.org/abs/2612.23648)
+
+- **Fast Monitor, Slow Agent**：训练能识别操作阶段的监控器，判断何时暂停代码策略并交由 agent 复查。 [![arXiv](https://img.shields.io/badge/arXiv-2612.26338-b31b1b.svg)](https://arxiv.org/abs/2612.26338)
+
+- **Act, Observe, Evolve**：回放实测动作以检查可变形物体模型，从相同仿真状态出发测试和修订可执行操作技能。 [![arXiv](https://img.shields.io/badge/arXiv-2612.28265-b31b1b.svg)](https://arxiv.org/abs/2612.28265) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://tsingqingyun.github.io/AOE-Act-Observe-Evolve/)
+
+- **GrimoDex**：结合不同灵巧手的物理特性和触觉反馈，修订适配各类手型的代码策略。 [![arXiv](https://img.shields.io/badge/arXiv-2612.28344-b31b1b.svg)](https://arxiv.org/abs/2612.28344) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://oscarhuangwind.github.io/GrimoDex/)
+
+- **Native-RUA**：通过后训练让开放权重 VLM 根据 RGB 图像与机器人状态编写可执行的 Python 子任务。 [![arXiv](https://img.shields.io/badge/arXiv-2612.28879-b31b1b.svg)](https://arxiv.org/abs/2612.28879) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://wzdthu.github.io/NativeRUA/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/WZDTHU/NativeRUA)
+
+- **EdgeRunner**：先用程序探索候选子任务，再决定将强化学习预算用于哪些环节。 [![arXiv](https://img.shields.io/badge/arXiv-2612.29497-b31b1b.svg)](https://arxiv.org/abs/2612.29497) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://jaraxxus-me.github.io/EdgeRunner/)
+
+- **InterHarness**：agent 编写全身运动程序，将运动学参考、经物理仿真检验的抓取与可执行检查组合起来生成机器人数据。 [![arXiv](https://img.shields.io/badge/arXiv-2612.29980-b31b1b.svg)](https://arxiv.org/abs/2612.29980) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://zhuyf456.github.io/InterHarness/)
+
+- **ManiCycle**：coding agent 编写任务与复位程序，收集验证过的示范，再训练策略并更新权重。 [![arXiv](https://img.shields.io/badge/arXiv-2612.30834-b31b1b.svg)](https://arxiv.org/abs/2612.30834) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://manicycle.github.io/)
+
+- **CodeMotion**：coding agent 拆分任务、调用人体运动模型，再编写程序，在全身跟踪器上组合运动和接触动作。 [![arXiv](https://img.shields.io/badge/arXiv-2612.32134-b31b1b.svg)](https://arxiv.org/abs/2612.32134)
+
+- **PRIME**：训练 agent 编写 Python 程序，从 RGB-D 观测中测量、计算轨迹并执行动作，训练环境由另一名 coding agent 编写。 [![arXiv](https://img.shields.io/badge/arXiv-2612.33800-b31b1b.svg)](https://arxiv.org/abs/2612.33800) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://umass-embodied-agi.github.io/PRIME/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/UMass-Embodied-AGI/PRIME)
+
+- **A Cross-Embodiment Agent for Humanoid Loco-Manipulation**：根据机载观测直接发出指令或编写响应传感器反馈的程序，用于双足与轮式机器人。 [![arXiv](https://img.shields.io/badge/arXiv-2612.35138-b31b1b.svg)](https://arxiv.org/abs/2612.35138)
+
+- **SIMON**：编写可编辑的全身运动程序，对照运动学参考与实测跟踪结果诊断失败并修订动作。 [![arXiv](https://img.shields.io/badge/arXiv-2612.35514-b31b1b.svg)](https://arxiv.org/abs/2612.35514) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://simon-agentic-humanoid.github.io/)
+
+- **LongRua-Mech**：将单轮任务中编写的 Python 程序与运行时观测和操作进度检查结合起来。 [![arXiv](https://img.shields.io/badge/arXiv-2612.36158-b31b1b.svg)](https://arxiv.org/abs/2612.36158) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/LongShine-AI-Research/LongRua-Mech)
+
 ## Code as Memory
 
 agent 编写和修订记忆构建与证据检索程序，由程序决定经验如何存储和查询。
@@ -310,6 +420,14 @@ agent 编写和修订记忆构建与证据检索程序，由程序决定经验�
 - **CUE**，Closing the Dynamics Gap through Self-Directed Robotic Interaction：构建 MuJoCo 场景和相机球体跟踪器，用观察到的轨迹拟合物理参数，并主动选择可执行仿真预测最不准确的交互继续校准。 [![arXiv](https://img.shields.io/badge/arXiv-2611.02691-b31b1b.svg)](https://arxiv.org/abs/2611.02691) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://cue-dynamics.github.io/)
 
 - **Ortho2CAD**：把正交工程图转成可编辑 CadQuery 程序，修复执行错误，再比较渲染出的正交投影与原图来修改代码。 [![arXiv](https://img.shields.io/badge/arXiv-2607.08891-b31b1b.svg)](https://arxiv.org/abs/2607.08891) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/AdityaJoglekar/Ortho2CAD)
+
+- **ExecWorld**：从操作视频重建仿真代码，通过回放示范和执行额外探测任务获取反馈，修订场景。 [![arXiv](https://img.shields.io/badge/arXiv-2612.31059-b31b1b.svg)](https://arxiv.org/abs/2612.31059) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://execworld.github.io/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/ExecWorld/execworld)
+
+- **Spatial Harness**：在物理引擎的统一坐标系中放置物体与相机，通过执行视角变换回答空间问题。 [![arXiv](https://img.shields.io/badge/arXiv-2611.11344-b31b1b.svg)](https://arxiv.org/abs/2611.11344)
+
+- **Code2RSI**：用世界程序重建动态场景，分别处理单个场景的修复和可复用构建工具的改进。 [![arXiv](https://img.shields.io/badge/arXiv-2611.40749-b31b1b.svg)](https://arxiv.org/abs/2611.40749) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://aigeeksgroup.github.io/Code2RSI/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/AIGeeksGroup/Code2RSI)
+
+- **SimNet++**：将多视角采集结果重建为可编辑的场景程序，分别对齐部件并恢复关节状态。 [![arXiv](https://img.shields.io/badge/arXiv-2612.13621-b31b1b.svg)](https://arxiv.org/abs/2612.13621) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://kaldir.vc.cit.tum.de/simnetpp/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/quan-meng/simnetpp)
 
 ### Generation
 
@@ -358,6 +476,14 @@ agent 编写和修订记忆构建与证据检索程序，由程序决定经验�
 - **BrickWright**：编写并修改 BrickLayer Python 程序，通过连接器装配、碰撞、悬空和连通性检查及渲染反馈生成 LEGO 模型，再导出 LDraw。 [![arXiv](https://img.shields.io/badge/arXiv-2610.31651-b31b1b.svg)](https://arxiv.org/abs/2610.31651) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://avalovelace1.github.io/brickwright/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/AvaLovelace1/brickwright)
 
 - **Gym-Anything for Robotics**：coding agent 编写机器人场景、物理、任务和奖励代码，再通过对抗式创建—审计循环修订。发布的 RoboWorld 包含 25 种仿真和 200 个 RL 环境。 [![arXiv](https://img.shields.io/badge/arXiv-2610.40565-b31b1b.svg)](https://arxiv.org/abs/2610.40565) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://gym-anything.github.io/robotics/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/gym-anything/robotics)
+
+- **BWM-Forge**：coding agent 在可编辑的 Blender 程序中指定物体、机器人运动和相机，用于引导视频生成。 [![arXiv](https://img.shields.io/badge/arXiv-2611.16221-b31b1b.svg)](https://arxiv.org/abs/2611.16221) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://bwm-forge.github.io/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/Lcixs/BWM-Forge)
+
+- **USDCraft v2**：生成显式标注物理类型的物体程序，将仿真失败的修复经验写入后续物体可复用的规则。 [![arXiv](https://img.shields.io/badge/arXiv-2612.03411-b31b1b.svg)](https://arxiv.org/abs/2612.03411) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://nvlabs.github.io/USDCraft/v2/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/NVlabs/USDCraft)
+
+- **RoMA**：coding agent 合成带自动验证机制的可执行仿真环境，用于机器人学习。 [![arXiv](https://img.shields.io/badge/arXiv-2611.41797-b31b1b.svg)](https://arxiv.org/abs/2611.41797) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://vlm-as-policy.github.io/RoMA/)
+
+- **Embodied Studio**：agent 根据任务描述编写场景、物理和评分代码，结合独立评审反馈修订，构建 RoboCha-40 任务集。 [![arXiv](https://img.shields.io/badge/arXiv-2612.33569-b31b1b.svg)](https://arxiv.org/abs/2612.33569) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://ys-imtech.github.io/projects/EmbodiedStudio/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/YS-IMTech/EmbodiedStudio)
 
 ## Programmable World Models
 
@@ -453,6 +579,8 @@ agent 编写和修订记忆构建与证据检索程序，由程序决定经验�
 
 - **EvoBelief**：学习带证据关联的条件—动作—效果规则，执行已验证的规则来预测后果和规划；遇到反例后缩小规则范围或撤销规则，LLM 保持冻结。 [![arXiv](https://img.shields.io/badge/arXiv-2610.12789-b31b1b.svg)](https://arxiv.org/abs/2610.12789)
 
+- **Predictive Code Worlds**：agent 先编写可执行任务世界，再编写技能。通过注入故障检验子目标预测，仅将通过检验的预测用于执行监控。 [![arXiv](https://img.shields.io/badge/arXiv-2611.36808-b31b1b.svg)](https://arxiv.org/abs/2611.36808)
+
 ## Edit Graph
 
 - [⭐️] **VisProg**, Visual Programming: Compositional Visual Reasoning Without Training. [![Website](https://img.shields.io/badge/Website-Link-blue)](https://prior.allenai.org/projects/visprog)
@@ -525,7 +653,17 @@ agent 写出、跑通或修改机器人控制或学习程序。
 
 - **EmbodiedSkillBench**：在 100 个带扰动的 LIBERO-Pro 任务上，比较原生控制、纯技能执行，以及 agent 选择、调用或修改技能的方式，记录成功率和成本。 [![arXiv](https://img.shields.io/badge/arXiv-2610.16238-b31b1b.svg)](https://arxiv.org/abs/2610.16238) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/HanZhi306/EmbodiedSkill-Bench)
 
-- **Embodied First Exam (EFE)**：冻结多个 benchmark 的机器人任务，要求 agent 用可执行程序作答，再在独立 sandbox 中验证程序。 [![Website](https://img.shields.io/badge/Website-Link-blue)](https://www.embodied-first-exam.ai/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/mll-lab-nu/embodied-first-exam)
+- **Embodied First Exam (EFE)**：冻结多个 benchmark 的机器人任务，要求 agent 用可执行程序作答，再在独立 sandbox 中验证程序。 [![arXiv](https://img.shields.io/badge/arXiv-2611.12177-b31b1b.svg)](https://arxiv.org/abs/2611.12177) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://www.embodied-first-exam.ai/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/mll-lab-nu/embodied-first-exam)
+
+- **OpenCaP**：在 CaP-X 上审计 21 个开放权重模型，比较特权状态和传感器输入下的代码策略表现。 [![arXiv](https://img.shields.io/badge/arXiv-2612.02930-b31b1b.svg)](https://arxiv.org/abs/2612.02930) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://forall-labs.github.io/OpenCaP/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/forall-labs/OpenCaP)
+
+- **Body-of-Thought**：通过 BoTBench 和 BoTSys 检验 coding agent 如何使用全身控制接口，并根据真机反馈调整程序。 [![arXiv](https://img.shields.io/badge/arXiv-2612.37604-b31b1b.svg)](https://arxiv.org/abs/2612.37604) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://jaraxxus-me.github.io/BoTBench/)
+
+- **RoboBuilder**：评测 coding agent 能否利用标准组件和定制打印部件联合设计机器人硬件与控制程序。 [![arXiv](https://img.shields.io/badge/arXiv-2611.23855-b31b1b.svg)](https://arxiv.org/abs/2611.23855) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://ghadinehme.com/robobuilder.github.io/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/ghadinehme/RoboBuilder)
+
+- **RoboARC**：在刚性与柔性材料上评测受空间约束的操作，比较特权信息与标准观测两种设置。 [![arXiv](https://img.shields.io/badge/arXiv-2611.33390-b31b1b.svg)](https://arxiv.org/abs/2611.33390) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://roboarc.embodied-first-exam.ai) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/mll-lab-nu/RoboARC)
+
+- **RoboNemesis**：测试 agent 检查机器人程序及其执行轨迹，构造满足任务要求且能暴露隐含假设的测试实例。 [![arXiv](https://img.shields.io/badge/arXiv-2612.35259-b31b1b.svg)](https://arxiv.org/abs/2612.35259) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://research.nvidia.com/labs/agentic-robot-intelligence-lab/projects/robneme/)
 
 ### 世界程序
 
@@ -561,6 +699,10 @@ agent 写出可执行的场景、CAD 或物理程序，再交给渲染器或仿�
 
 - **WorldBench**：一个提示要求做一座有十个生态区、河流、天气和季节的体素浮岛。模型必须交回一个能独立运行的 Three.js HTML 文件，按程序跑起来的结果打分。 [![arXiv](https://img.shields.io/badge/arXiv-2610.10622-b31b1b.svg)](https://arxiv.org/abs/2610.10622) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://worldbench.krishbakshi.com) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/KrishBakshi/worldbench)
 
+- **RIFT**：在三种仿真器中评测 agent 从单张图像重建交互场景的能力，检查外观、结构、交互及能否从代码重新构建。 [![arXiv](https://img.shields.io/badge/arXiv-2611.41314-b31b1b.svg)](https://arxiv.org/abs/2611.41314) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://rift-team.github.io/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/JunhaoWu7/RIFT)
+
+- **Real2SimLab**：提供统一评测流程，跨基准比较从场景记录重建的仿真程序。 [![arXiv](https://img.shields.io/badge/arXiv-2611.34849-b31b1b.svg)](https://arxiv.org/abs/2611.34849) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://real2simhub.github.io/Real2SimLab/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/Real2SimHub/Real2SimLab)
+
 ### 编辑程序
 
 面向图表、SVG 图形、幻灯片等结构化图像的编辑评测，源程序或结构可以提供精确的参照。
@@ -584,6 +726,10 @@ agent 写出可执行的场景、CAD 或物理程序，再交给渲染器或仿�
 - **Robo Use Leaderboard**：汇总已发表试验里 agent harness 和 VLA 策略的成功率，带 95% Wilson 区间。每个任务对每个模型和 harness 只计一次。 [![Website](https://img.shields.io/badge/Website-Link-blue)](https://robouse.ai/hub/leaderboard/)
 
 - **RoboColosseum**：统一策略服务与盲化配对试验，在不同机器人形态和分布式真机上，用共同评测协议比较前沿 agent 与学习策略。 [![arXiv](https://img.shields.io/badge/arXiv-2611.02497-b31b1b.svg)](https://arxiv.org/abs/2611.02497) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/RoboColosseum/robocolosseum-client)
+
+- **RoboRisk / LEASH**：在仿真和真机任务中评测安全性，并用统一的安全策略检查任务、动作和不可逆操作。 [![arXiv](https://img.shields.io/badge/arXiv-2611.14115-b31b1b.svg)](https://arxiv.org/abs/2611.14115) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://zhuqinfeng1999.github.io/LEASH) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/zhuqinfeng1999/LEASH)
+
+- **RoboUniverse-10K**：从视频构建可复位的物理环境，留出 500 个经验证的任务，在隐藏特权状态与评分逻辑的条件下评测零样本执行。 [![arXiv](https://img.shields.io/badge/arXiv-2611.31002-b31b1b.svg)](https://arxiv.org/abs/2611.31002) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://lab.einsia.ai/robo-universe/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/Einsia/RoboUniverse-10K)
 
 ## 综述与经验
 
@@ -612,6 +758,20 @@ agent 写出可执行的场景、CAD 或物理程序，再交给渲染器或仿�
 - **Video Generation Meets Agent Harness: Agentic Video Generation, Agentic World Modeling and Recursive Self-Improvement**：综述视频制作、世界模型交互与自我改进中的 harness，包括由程序维护世界状态、视频模型渲染观测的混合设计。范围比 code-as-IR 方法更宽；链接仓库收集文献与资源。 [![arXiv](https://img.shields.io/badge/arXiv-2610.40191-b31b1b.svg)](https://arxiv.org/abs/2610.40191) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://agentic-videogen.github.io/) [![Resources](https://img.shields.io/badge/Resources-GitHub-black)](https://github.com/agentic-videogen/awesome-agentic-videogen)
 
 - **Recursive Self-Improvement in Physical AI: Mechanisms, Evidence, and Evaluation**：综述策略、记忆、技能与可执行 harness 的持久变化，区分学习器收益与改进程序本身的修订，并讨论归因所需的对照实验。 [![arXiv](https://img.shields.io/badge/arXiv-2610.38266-b31b1b.svg)](https://arxiv.org/abs/2610.38266) [![Resources](https://img.shields.io/badge/Resources-GitHub-black)](https://github.com/nkd-lkz/physical-ai-rsi-survey)
+
+- **Agentic Policies: A Tutorial**：介绍如何将预训练模型接入机器人感知与运动工具，并通过执行反馈形成闭环。 [![arXiv](https://img.shields.io/badge/arXiv-2612.06301-b31b1b.svg)](https://arxiv.org/abs/2612.06301) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://agenticpolicies.org/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/VT-Collab/agentic-tutorial)
+
+- **Thinking Faster**：在仿真人形机器人骑车绕桩任务中比较直接关节指令、模型编写的控制器和 PPO。 [![arXiv](https://img.shields.io/badge/arXiv-2612.06920-b31b1b.svg)](https://arxiv.org/abs/2612.06920) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://by-crux.github.io/thinking-faster/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/By-Crux/thinking-faster)
+
+- **Learning the Task or Learning the Verifier?**：研究公开成功判据会改善预期机器人行为，还是促使 agent 编写迎合检查条件的程序。 [![arXiv](https://img.shields.io/badge/arXiv-2611.08318-b31b1b.svg)](https://arxiv.org/abs/2611.08318) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://dagroup-pku.github.io/PyRUA-Lean/RSIJudge)
+
+- **When the World Is the Test Suite**：讨论哪些软件测试方法适用于 agent 为机器人、实验室和工业控制器编写的程序。 [![arXiv](https://img.shields.io/badge/arXiv-2611.22291-b31b1b.svg)](https://arxiv.org/abs/2611.22291) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://physicalworldagent.github.io) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/PhysicalWorldAgent/Awesome-PhysicalWorldAgent)
+
+- **RoboAgentLab**：从执行、构建与演化三个方面梳理机器人 agent，并提供记录执行过程、记忆复用及软件修订的平台。 [![arXiv](https://img.shields.io/badge/arXiv-2611.39431-b31b1b.svg)](https://arxiv.org/abs/2611.39431) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://roboagentlab.github.io/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/RoboAgentLab/RoboAgentLab)
+
+- **Recursive Self-Improvement in Embodied Agents: What the Robot Experiments Show**：梳理机器人是否会根据经验改变后续学习试验的方式，并考察相同资源投入下的改进证据。 [![arXiv](https://img.shields.io/badge/arXiv-2612.06775-b31b1b.svg)](https://arxiv.org/abs/2612.06775)
+
+- **Where Thought Meets the World**：综述具身 agent 框架如何在实时物理约束下将高层推理接入底层控制。 [![arXiv](https://img.shields.io/badge/arXiv-2612.33998-b31b1b.svg)](https://arxiv.org/abs/2612.33998) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/xiarunyang/awesome-Rua-Harness)
 
 ## Projects
 
@@ -707,7 +867,7 @@ X、小红书、以及只有网页的系统。论文仍留在上面的栏目。�
 
 - **Guan’s Fencing Club**：比赛录像、两名动画击剑手和程序化剑馆放在 UE5 时间轴上，剑尖留一秒轨迹。 [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/samguan2020/guans-fencing-club)
 
-- **AHa-3D**：Astra 加重建工具，把室内视频做成可编辑的 Blender 房间，带接触修正地恢复人体动作，再导出浏览器场景。 [![Website](https://img.shields.io/badge/Website-Link-blue)](https://kevinxu02.github.io/real2sim-indoor-site/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/KevinXu02/aha-3d)
+- **AHa-3D**：Astra 加重建工具，把室内视频做成可编辑的 Blender 房间，带接触修正地恢复人体动作，再导出浏览器场景。 [![arXiv](https://img.shields.io/badge/arXiv-2612.15487-b31b1b.svg)](https://arxiv.org/abs/2612.15487) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://kevinxu02.github.io/real2sim-indoor-site/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/KevinXu02/aha-3d)
 
 - **Real2Gym**：agent 从视频重建 Blender / MuJoCo gym，再用生成的 Python 阶段和视觉反馈跑操作，然后迁移技能。 [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/real2gym/Real2Gym)
 
@@ -753,7 +913,7 @@ X、小红书、以及只有网页的系统。论文仍留在上面的栏目。�
 
 ### 场景程序
 
-coding agent 把场景、CAD 或可玩世界写成程序，再交给 Blender、OpenSCAD、Three.js 或游戏引擎去跑。Astra 图集 [Awesome Astra 3D](https://github.com/carpentry-liu/awesome-astra-3d) 收录 443 个 Astra 案例（[画廊](https://carpentry-liu.github.io/awesome-astra-3d/)）。下面只收有源码或可检查程序的入口，按跑起来的程序分组。只有视频的渲染留在那个图集里。
+coding agent 把场景、CAD 或可玩世界写成程序，再交给 Blender、OpenSCAD、Three.js 或游戏引擎去跑。Astra 图集 [Awesome Astra 3D](https://github.com/carpentry-liu/awesome-astra-3d) 收录 1,105 个 Astra 案例（[画廊](https://carpentry-liu.github.io/awesome-astra-3d/)）。下面只收有源码或可检查程序的入口，按跑起来的程序分组。只有视频的渲染留在那个图集里。
 
 - [⭐️] **Awesome Astra 3D**：Blender、Houdini、Three.js、CAD、VRM 和交互游戏的案例合集。 [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/carpentry-liu/awesome-astra-3d) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://carpentry-liu.github.io/awesome-astra-3d/)
 
