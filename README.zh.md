@@ -460,6 +460,28 @@ Physical Coding 来自 Self-Evolving Coding Agents: From Digital Programs to Phy
 
 - **BISON**：系统从示范中归纳高层符号策略，再配合从示范中学到的神经控制器执行底层动作。 [![arXiv](https://img.shields.io/badge/arXiv-2605.15975-b31b1b.svg)](https://arxiv.org/abs/2605.15975)
 
+- **Cybo-Waiter**：视觉语言模型把指令编译为任务程序。机器人用三维测量结果核验前提和成功条件，再进入下一步。 [![arXiv](https://img.shields.io/badge/arXiv-2603.10675-b31b1b.svg)](https://arxiv.org/abs/2603.10675)
+
+- **PLanAR**：规划器用谓词描述物体，用前提和效果定义技能。执行反馈用于更新符号状态并触发重规划。 [![arXiv](https://img.shields.io/badge/arXiv-2602.01662-b31b1b.svg)](https://arxiv.org/abs/2602.01662) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://planar-robot.github.io/)
+
+- **RoboScript**：系统根据自由表述的需求生成操作代码，结合感知、运动规划和控制，在仿真与真机上测试程序。 [![arXiv](https://img.shields.io/badge/arXiv-2402.14623-b31b1b.svg)](https://arxiv.org/abs/2402.14623)
+
+- **AURA**：智能体将奖励函数、域随机化和训练设置写入 YAML 工作流，训练前通过静态检查发现无效配置。 [![arXiv](https://img.shields.io/badge/arXiv-2506.02507-b31b1b.svg)](https://arxiv.org/abs/2506.02507) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://aura-research.org/)
+
+- **STRIDE**：大模型为人形机器人行走编写奖励代码，并依据强化学习训练反馈修改代码。 [![arXiv](https://img.shields.io/badge/arXiv-2502.04692-b31b1b.svg)](https://arxiv.org/abs/2502.04692)
+
+- **CaStL**：模型把任务约束转为 PDDL 和 Python 脚本，供规划器在长序列操作中执行这些约束。 [![arXiv](https://img.shields.io/badge/arXiv-2410.22225-b31b1b.svg)](https://arxiv.org/abs/2410.22225)
+
+- **ROS-LLM**：语言模型将机器人动作组织成序列、行为树或状态机，再根据人与环境的反馈调整行为。 [![arXiv](https://img.shields.io/badge/arXiv-2406.19741-b31b1b.svg)](https://arxiv.org/abs/2406.19741)
+
+- **Meta-Control**：模型针对不同机器人技能生成状态表示与控制策略，使控制器适应具体任务。 [![arXiv](https://img.shields.io/badge/arXiv-2405.11380-b31b1b.svg)](https://arxiv.org/abs/2405.11380) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://meta-control-paper.github.io/)
+
+- **SMART-LLM**：规划器分解指令，组建机器人团队，再根据各台机器人的能力分配子任务。 [![arXiv](https://img.shields.io/badge/arXiv-2309.10062-b31b1b.svg)](https://arxiv.org/abs/2309.10062) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/SMARTlab-Purdue/SMART-LLM)
+
+- **Plug in the Safety Chip**：系统把自然语言限制转为线性时序逻辑公式，用这些约束检查候选动作。 [![arXiv](https://img.shields.io/badge/arXiv-2309.09919-b31b1b.svg)](https://arxiv.org/abs/2309.09919)
+
+- **LLM+P**：语言模型将规划问题转为 PDDL，调用经典规划器，再用自然语言解释所得计划。 [![arXiv](https://img.shields.io/badge/arXiv-2304.11477-b31b1b.svg)](https://arxiv.org/abs/2304.11477) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/Cranial-XIX/llm-pddl)
+
 ### 机器人使用智能体 RUA
 
 这些智能体通过工具调用、动作原语或直接位姿指令控制机器人。其中一些会编写程序，另一些则逐步发出动作指令。
@@ -600,6 +622,56 @@ Physical Coding 来自 Self-Evolving Coding Agents: From Digital Programs to Phy
 
 - **VIA**：智能体在图像上选点查询信息，移动虚拟末端执行器，为真实机械臂指定目标位姿。 [![arXiv](https://img.shields.io/badge/arXiv-2607.11119-b31b1b.svg)](https://arxiv.org/abs/2607.11119) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://via.hengyuanhu.com/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/hengyuan-hu/via)
 
+- **ABot-Claw**：统一接口描述各台机器人具备的能力，智能体据此在不同类型的机器人之间调度任务。 [![arXiv](https://img.shields.io/badge/arXiv-2604.10096-b31b1b.svg)](https://arxiv.org/abs/2604.10096) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/amap-cvlab/ABot-Claw)
+
+- **RoboClaw**：智能体在数据采集和部署时沿用相同的任务上下文，随长程任务进展选择学到的动作原语。 [![arXiv](https://img.shields.io/badge/arXiv-2603.11558-b31b1b.svg)](https://arxiv.org/abs/2603.11558) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://roboclaw-agibot.github.io/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/RoboClaw-Robotics/RoboClaw)
+
+- **ROSClaw**：ROS 2 控制框架统一观测格式，在执行前检查动作，并记录不同模型与机器人配置下的工具调用。 [![arXiv](https://img.shields.io/badge/arXiv-2603.26997-b31b1b.svg)](https://arxiv.org/abs/2603.26997) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/ros-claw/rosclaw)
+
+- **RoboHarness (Memory-Augmented Policy Harness)**：多模态智能体检索可供对照的经验，在固定的 VLA 遇到困难时调用 MCP 工具介入。 [![arXiv](https://img.shields.io/badge/arXiv-2603.24060-b31b1b.svg)](https://arxiv.org/abs/2603.24060) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://lzy-1021.github.io/RoboHarness/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/LZY-1021/RoboHarness)
+
+- **From Language to Action**：研究测试智能体如何调用感知、导航、抓取和放置工具完成日常任务并从错误中恢复。 [![arXiv](https://img.shields.io/badge/arXiv-2603.03148-b31b1b.svg)](https://arxiv.org/abs/2603.03148) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://shinasshaji.github.io/icra-llm-robot-cognition/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/ShinasShaji/llm-robot-cognition)
+
+- **AgentVLN**：导航智能体从模块化技能库中选择技能，将视觉观测和路线规划转为移动动作。 [![arXiv](https://img.shields.io/badge/arXiv-2603.17670-b31b1b.svg)](https://arxiv.org/abs/2603.17670)
+
+- **FAEA**：研究在无示范条件下测试通用语言智能体的仿真操作能力，并考察读取仿真器状态对表现的影响。 [![arXiv](https://img.shields.io/badge/arXiv-2601.20334-b31b1b.svg)](https://arxiv.org/abs/2601.20334) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/robiemusketeer/faea-sim)
+
+- **RAI**：框架提供与机器人软件和仿真器交互的工具，让多个智能体共用机器人系统。 [![arXiv](https://img.shields.io/badge/arXiv-2505.07532-b31b1b.svg)](https://arxiv.org/abs/2505.07532) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://robotecai.github.io/rai/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/RobotecAI/rai)
+
+- **Being-0**：基础模型解释指令并规划任务，模块化技能库负责执行人形机器人动作。 [![arXiv](https://img.shields.io/badge/arXiv-2503.12533-b31b1b.svg)](https://arxiv.org/abs/2503.12533) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://beingbeyond.github.io/being-0/)
+
+- **EMOS**：智能体读取机器人描述文件并查询运动学工具，判断协作任务中的各部分可由哪台机器人完成。 [![arXiv](https://img.shields.io/badge/arXiv-2410.22662-b31b1b.svg)](https://arxiv.org/abs/2410.22662) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://emos-project.github.io/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/SgtVincent/EMOS)
+
+- **ROSA**：智能体把自然语言请求转为 ROS 工具调用，用于操作机器人和查询运行状态。 [![arXiv](https://img.shields.io/badge/arXiv-2410.06472-b31b1b.svg)](https://arxiv.org/abs/2410.06472) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/nasa-jpl/rosa)
+
+- **Language Models as Zero-Shot Trajectory Generators**：模型根据任务指令直接生成底层轨迹，作者在不提供示例轨迹的条件下测试了 30 项真实任务。 [![arXiv](https://img.shields.io/badge/arXiv-2310.11604-b31b1b.svg)](https://arxiv.org/abs/2310.11604) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://www.robot-learning.uk/language-models-trajectory-generators) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/kwonathan/language-models-trajectory-generators)
+
+- **DoReMi**：规划器在生成计划时一并给出约束，视觉语言模型监测这些约束，发现执行偏差后触发恢复。 [![arXiv](https://img.shields.io/badge/arXiv-2307.00329-b31b1b.svg)](https://arxiv.org/abs/2307.00329)
+
+- **SayPlan**：智能体搜索分层三维场景图，将寻路交给路径规划器，并根据场景反馈修正不可行的步骤。 [![arXiv](https://img.shields.io/badge/arXiv-2307.06135-b31b1b.svg)](https://arxiv.org/abs/2307.06135) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://sayplan.github.io/)
+
+- **RoCo**：多个机器人智能体协商子任务并提出路径点序列，再依据碰撞检查结果修订计划。 [![arXiv](https://img.shields.io/badge/arXiv-2307.04738-b31b1b.svg)](https://arxiv.org/abs/2307.04738) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://project-roco.github.io/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/MandiZhao/robot-collab)
+
+- **NavGPT**：模型根据当前视野、可选路线与导航历史的文字描述选择下一步移动动作。 [![arXiv](https://img.shields.io/badge/arXiv-2305.16986-b31b1b.svg)](https://arxiv.org/abs/2305.16986)
+
+- **LLM-Planner**：智能体将少样本提示生成的计划落实到观测到的物体上，随场景变化调整后续步骤。 [![arXiv](https://img.shields.io/badge/arXiv-2212.04088-b31b1b.svg)](https://arxiv.org/abs/2212.04088) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://dki-lab.github.io/LLM-Planner/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/OSU-NLP-Group/LLM-Planner)
+
+- **Inner Monologue**：规划器结合物体检测结果、动作成败和人的反馈，决定下一步调用哪项技能。 [![arXiv](https://img.shields.io/badge/arXiv-2207.05608-b31b1b.svg)](https://arxiv.org/abs/2207.05608) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://innermonologue.github.io/)
+
+- **SayCan**：语言模型评估各项技能对完成指令的帮助，学习得到的价值函数估计机器人在当前状态下能否执行该技能。 [![arXiv](https://img.shields.io/badge/arXiv-2204.01691-b31b1b.svg)](https://arxiv.org/abs/2204.01691) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://say-can.github.io/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/google-research/google-research/tree/master/saycan)
+
+- **Language Models as Zero-Shot Planners**：系统将语言模型的建议映射为仿真家庭环境允许的动作，并检查生成的计划能否执行。 [![arXiv](https://img.shields.io/badge/arXiv-2201.07207-b31b1b.svg)](https://arxiv.org/abs/2201.07207) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://wenlong.page/language-planner/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/huangwl18/language-planner)
+
+- **AeroDive**：视觉语言智能体规划短程航线，根据深度选择下降位置，抵近观察后决定是否停止。 [![arXiv](https://img.shields.io/badge/arXiv-2612.30655-b31b1b.svg)](https://arxiv.org/abs/2612.30655) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/Admire-ljb/AeroDive)
+
+- **Emerge-ICL**：智能体在执行前对照当前图像上的候选路径、历史动作与实际结果，评估这次运动方案。 [![arXiv](https://img.shields.io/badge/arXiv-2612.22199-b31b1b.svg)](https://arxiv.org/abs/2612.22199) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://emerge-policy.github.io/EMERGE-ICL/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/EMERGE-Policy/EMERGE-ICL)
+
+- **Emerge-Harness**：协调智能体将各阶段交给对应的 VLA 技能专家，专家接口规定可执行的动作范围。 [![arXiv](https://img.shields.io/badge/arXiv-2612.22178-b31b1b.svg)](https://arxiv.org/abs/2612.22178) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://emerge-policy.github.io/EMERGE-Harness/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/EMERGE-Policy/EMERGE-Harness)
+
+- **VoLo**：智能体将学习策略作为可中断的工具，在执行过程中调整策略行为，并按需调用感知工具或运动原语。 [![arXiv](https://img.shields.io/badge/arXiv-2606.07723-b31b1b.svg)](https://arxiv.org/abs/2606.07723) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://chicychen.github.io/VoLo/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/NVlabs/VoLoAgent)
+
+- **Humanoid-CoA**：多模态模型结合空间推理和物体可供性，将指令分解为人形机器人可依次执行的移动与操作原语。 [![arXiv](https://img.shields.io/badge/arXiv-2504.09532-b31b1b.svg)](https://arxiv.org/abs/2504.09532) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://humanoid-coa.github.io/)
+
 ## Code as Memory
 
 agent 将经验编码为可执行的对象与规则，或编写和修订程序来存储、更新和检索证据。
@@ -619,6 +691,8 @@ agent 将经验编码为可执行的对象与规则，或编写和修订程序�
 - **PrisMem**：针对不同能力优化记忆程序，在相同样例上比较执行轨迹，再合并互补的修改。 [![arXiv](https://img.shields.io/badge/arXiv-2610.06361-b31b1b.svg)](https://arxiv.org/abs/2610.06361)
 
 - **Memory as Code (MaC)**：将交互历史组织为可组合的函数与关系，再将问题翻译成在该结构上运行的检索程序。 [![arXiv](https://img.shields.io/badge/arXiv-2610.27700-b31b1b.svg)](https://arxiv.org/abs/2610.27700)
+
+- **Lifelong Robot Library Learning (LRLL)**：智能体从近期操作经验中提炼可复用技能并写入技能库，后续策略程序可调用这些技能完成更复杂的任务。 [![arXiv](https://img.shields.io/badge/arXiv-2406.18746-b31b1b.svg)](https://arxiv.org/abs/2406.18746) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://gtziafas.github.io/LRLL_project)
 
 ## Code as World
 
@@ -685,6 +759,20 @@ agent 将经验编码为可执行的对象与规则，或编写和修订程序�
 - **Real2Worlds2Real**：智能体根据少量观测构建数字孪生，通过试运行修正几何与物理行为，再生成可执行的场景变体。 [![arXiv](https://img.shields.io/badge/arXiv-2611.31098-b31b1b.svg)](https://arxiv.org/abs/2611.31098) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://real2worlds2real.github.io/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/real2worlds2real/real2worlds2real)
 
 - **DexAgent**：智能体根据人类示范视频重建仿真场景，按物体属性选择或开发工具，在训练前检查机器人轨迹。 [![arXiv](https://img.shields.io/badge/arXiv-2609.35318-b31b1b.svg)](https://arxiv.org/abs/2609.35318) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://dexagent123.github.io/)
+
+- **LLMPhy**：语言模型把估计的场景参数写入程序，在物理引擎中执行，再根据重建反馈修正估计。 [![arXiv](https://img.shields.io/badge/arXiv-2411.08027-b31b1b.svg)](https://arxiv.org/abs/2411.08027)
+
+- **RialTo**：系统根据真实工作区扫描结果构建交互式仿真环境，在其中训练操作策略，再迁移回真机。 [![arXiv](https://img.shields.io/badge/arXiv-2403.03949-b31b1b.svg)](https://arxiv.org/abs/2403.03949) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://real-to-sim-to-real.github.io/RialTo/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/real-to-sim-to-real/RialToPolicyLearning)
+
+- **RoboEden**：智能体根据视频重建交互式场景，再构建练习任务图，学习可在该场景中复用的技能。 [![arXiv](https://img.shields.io/badge/arXiv-2612.08837-b31b1b.svg)](https://arxiv.org/abs/2612.08837) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://www.ropl.ai/RoboEden/#real-world-transfer) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/RoboticSJTU/RoboEden)
+
+- **Building Explicit World Model for Zero-Shot Open-World Object Manipulation**：系统重建数字孪生，在物理仿真器中测试操作方案，再将选定方案迁移到机器人上。 [![arXiv](https://img.shields.io/badge/arXiv-2603.13825-b31b1b.svg)](https://arxiv.org/abs/2603.13825)
+
+- **PhysX-Anything**：视觉语言模型从单张图像生成包含几何形状、关节结构和物理属性的仿真资产。 [![arXiv](https://img.shields.io/badge/arXiv-2511.13648-b31b1b.svg)](https://arxiv.org/abs/2511.13648) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/ziangcao0312/PhysX-Anything)
+
+- **Prompting with the Future**：智能体在数字孪生中预演候选运动，将渲染结果与任务指令对照后选择轨迹。 [![arXiv](https://img.shields.io/badge/arXiv-2506.13761-b31b1b.svg)](https://arxiv.org/abs/2506.13761) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/TritiumR/Prompting-with-the-Future)
+
+- **DexSim2Real²**：机器人移动物体的活动部件，根据观测到的运动重建仿真模型，再在模型中搜索灵巧操作轨迹。 [![arXiv](https://img.shields.io/badge/arXiv-2409.08750-b31b1b.svg)](https://arxiv.org/abs/2409.08750) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/jiangtaoran/DexSim2Real2)
 
 ### Generation
 
@@ -757,6 +845,16 @@ agent 将经验编码为可执行的对象与规则，或编写和修订程序�
 - **AI agents can redesign engineering parts**：智能体修改支架的约 1,650 个 CAD 参数。系统为每个方案重建模型、划分网格并运行仿真，智能体检查结果后继续修改设计。 [![arXiv](https://img.shields.io/badge/arXiv-2611.26003-b31b1b.svg)](https://arxiv.org/abs/2611.26003)
 
 - **EmbodiedSmith**：智能体联合生成仿真资产、场景和任务。任务暴露场景问题时，智能体修改相应部分并重新尝试。 [![arXiv](https://img.shields.io/badge/arXiv-2610.07969-b31b1b.svg)](https://arxiv.org/abs/2610.07969)
+
+- **SAGE**：智能体根据任务组合布局和物体生成器来构建仿真环境，评审模块检查场景的语义、视觉和物理合理性。 [![arXiv](https://img.shields.io/badge/arXiv-2602.10116-b31b1b.svg)](https://arxiv.org/abs/2602.10116) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://research.nvidia.com/labs/cosmos-lab/sage/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/NVlabs/sage)
+
+- **Learn2Fold**：系统根据文字描述在折痕图上生成折叠程序，用物理约束检查候选折叠步骤。 [![arXiv](https://img.shields.io/badge/arXiv-2603.29585-b31b1b.svg)](https://arxiv.org/abs/2603.29585)
+
+- **World Craft**：多个智能体将文字描述转为可运行的虚拟小镇，构建可交互的游戏场景。 [![arXiv](https://img.shields.io/badge/arXiv-2601.09150-b31b1b.svg)](https://arxiv.org/abs/2601.09150) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/HerzogFL/World-Craft)
+
+- **SimWorld**：语言驱动的程序化生成器构建环境，智能体可通过不同层级的动作接口与物体及其他智能体交互。 [![arXiv](https://img.shields.io/badge/arXiv-2512.01078-b31b1b.svg)](https://arxiv.org/abs/2512.01078)
+
+- **LatticeWorld**：语言模型与虚幻引擎 5 配合，构建可交互的三维环境。 [![arXiv](https://img.shields.io/badge/arXiv-2509.05263-b31b1b.svg)](https://arxiv.org/abs/2509.05263)
 
 ## Programmable World Models
 
@@ -872,6 +970,16 @@ agent 将经验编码为可执行的对象与规则，或编写和修订程序�
 
 - **Why We Need World Models for AGI**：论文用一个案例说明如何从文字规则推断隐含的动态机制，并将规则编译成显式状态转移模拟器。 [![arXiv](https://img.shields.io/badge/arXiv-2605.23972-b31b1b.svg)](https://arxiv.org/abs/2605.23972)
 
+- **Code World Models for Parameter Control in Evolutionary Algorithms**：模型编写 Python 程序预测优化器在不同变异强度下的行为，据此选择下一步参数。 [![arXiv](https://img.shields.io/badge/arXiv-2602.22260-b31b1b.svg)](https://arxiv.org/abs/2602.22260)
+
+- **DR. WELL**：多个智能体协商角色分工，执行符号计划，并根据动作结果更新共享环境模型。 [![arXiv](https://img.shields.io/badge/arXiv-2511.04646-b31b1b.svg)](https://arxiv.org/abs/2511.04646)
+
+- **ExoPredicator**：系统结合语言模型的提议与贝叶斯推断，学习描述物体随时间变化的因果过程，供机器人规划使用。 [![arXiv](https://img.shields.io/badge/arXiv-2509.26255-b31b1b.svg)](https://arxiv.org/abs/2509.26255) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/BasisResearch/predicators)
+
+- **Generating Symbolic World Models via Test-time Scaling of Large Language Models**：模型采样多个 PDDL 规划域，选出候选后逐项修订，让经典规划器能在所得模型上搜索。 [![arXiv](https://img.shields.io/badge/arXiv-2502.04728-b31b1b.svg)](https://arxiv.org/abs/2502.04728)
+
+- **Leveraging Pre-trained Large Language Models to Construct and Utilize World Models**：大模型根据文字构建 PDDL 规划域，依据验证器或人的反馈修订后交给规划器。 [![arXiv](https://img.shields.io/badge/arXiv-2305.14909-b31b1b.svg)](https://arxiv.org/abs/2305.14909) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/GuanSuns/LLMs-World-Models-for-Planning)
+
 ## Edit Graph
 
 - [⭐️] **VisProg**, Visual Programming: Compositional Visual Reasoning Without Training. [![Website](https://img.shields.io/badge/Website-Link-blue)](https://prior.allenai.org/projects/visprog)
@@ -923,6 +1031,8 @@ agent 将经验编码为可执行的对象与规则，或编写和修订程序�
 - **MaLiang-Harness**：这是生成框架，不是编辑器。视觉程序、构建历史和验证共用一个修订引用；恢复早先内容会生成一个新修订，必须通过验证才算完成。 [![arXiv](https://img.shields.io/badge/arXiv-2609.34309-b31b1b.svg)](https://arxiv.org/abs/2609.34309)
 
 - **WebWorld**：智能体把视觉反馈转为可测试的交互要求，在浏览器中重新执行网页代码，保留满足要求且未破坏原有功能的修改。 [![arXiv](https://img.shields.io/badge/arXiv-2608.30530-b31b1b.svg)](https://arxiv.org/abs/2608.30530)
+
+- **ControlLLM**：系统搜索工具依赖图，执行选中的调用路径来处理图像、音频或视频。 [![arXiv](https://img.shields.io/badge/arXiv-2310.17796-b31b1b.svg)](https://arxiv.org/abs/2310.17796) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/OpenGVLab/ControlLLM)
 
 ## Benchmark
 
@@ -992,6 +1102,18 @@ agent 写出、跑通或修改机器人控制或学习程序。
 
 - **Flex-RSI**：在固定预算内，一个智能体修改解法，另一个改进执行框架，最终通过隐藏测试评估视觉和机器人任务表现。 [![arXiv](https://img.shields.io/badge/arXiv-2611.08946-b31b1b.svg)](https://arxiv.org/abs/2611.08946) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://flex-rsi.github.io) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/flex-rsi/rsi-bench)
 
+- **CodeBotler and RoboEval**：CodeBotler 用嵌入式领域专用语言编写服务机器人程序，RoboEval 检查这些程序能否完成指定任务。 [![arXiv](https://img.shields.io/badge/arXiv-2311.11183-b31b1b.svg)](https://arxiv.org/abs/2311.11183) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://amrl.cs.utexas.edu/codebotler/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/ut-amrl/codebotler)
+
+- **Embodied Agent Interface**：基准分别测试目标解释、子目标分解、动作排序和状态转移建模，以定位规划错误发生的环节。 [![arXiv](https://img.shields.io/badge/arXiv-2410.07166-b31b1b.svg)](https://arxiv.org/abs/2410.07166) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://embodied-agent-interface.github.io/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/embodied-agent-interface/embodied-agent-interface)
+
+- **LoTa-Bench**：基准在 AI2-THOR 和 VirtualHome 中执行家庭任务计划，比较语言模型规划器。 [![arXiv](https://img.shields.io/badge/arXiv-2402.08178-b31b1b.svg)](https://arxiv.org/abs/2402.08178) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://choi-jaewoo.github.io/LoTa-Bench/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/lbaa2022/LLMTaskPlanning)
+
+- **EmbodiedBench**：基准比较多模态智能体的高层规划与底层执行能力，涵盖视觉导航和操作。 [![arXiv](https://img.shields.io/badge/arXiv-2502.09560-b31b1b.svg)](https://arxiv.org/abs/2502.09560) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://embodiedbench.github.io/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/EmbodiedBench/EmbodiedBench)
+
+- **SafeGen-LLM**：作者构建带显式安全约束的 PDDL3 基准，测试机器人规划器能否满足此前未见的限制条件。 [![arXiv](https://img.shields.io/badge/arXiv-2602.24235-b31b1b.svg)](https://arxiv.org/abs/2602.24235)
+
+- **From Reasoning to Action on LIBERO-10**：研究评测模型能否根据图像和机器人状态，通过结构化工具调用发出位姿和夹爪指令。 [![arXiv](https://img.shields.io/badge/arXiv-2610.30051-b31b1b.svg)](https://arxiv.org/abs/2610.30051) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://irvlutd.github.io/LLM-LIBERO/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/IRVLUTD/LLM_LIBERO)
+
 ### 世界程序
 
 agent 写出可执行的场景、CAD 或物理程序，再交给渲染器或仿真器去跑。
@@ -1044,6 +1166,8 @@ agent 写出可执行的场景、CAD 或物理程序，再交给渲染器或仿�
 
 - **BlenderArena**：基准通过 202 项物体、场景和关节角色任务，对 Blender 最终交付物的结构、外观和可用性分别评分。 [![arXiv](https://img.shields.io/badge/arXiv-2612.19785-b31b1b.svg)](https://arxiv.org/abs/2612.19785) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/SeeleAI/BlenderArena)
 
+- **Text2World**：基准通过实际执行检查语言模型能否将规划域描述转为可用的 PDDL 世界模型。 [![arXiv](https://img.shields.io/badge/arXiv-2502.13092-b31b1b.svg)](https://arxiv.org/abs/2502.13092) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/Aaron617/text2world)
+
 ### 编辑程序
 
 面向图表、SVG 图形、幻灯片等结构化图像的编辑评测，源程序或结构可以提供精确的参照。
@@ -1053,6 +1177,8 @@ agent 写出可执行的场景、CAD 或物理程序，再交给渲染器或仿�
 - **ChartSync**：级联图表编辑 benchmark。GPT-5.5 流水线先从图表图片还原绘图代码，改代码后重新渲染，OCR F1 最高（88.76），但评判的背景保真度只有 37.44，Nano Banana Pro 为 89.60。 [![arXiv](https://img.shields.io/badge/arXiv-2607.10301-b31b1b.svg)](https://arxiv.org/abs/2607.10301)
 
 - **VeriEdit-Bench**：对 SVG 图形、图表、网页界面和幻灯片的源码做受控编辑，编译出精确的目标图像和像素级编辑掩码。原图不改时，保持度得 100，保真度、定位和幅度都得 0。 [![arXiv](https://img.shields.io/badge/arXiv-2610.04381-b31b1b.svg)](https://arxiv.org/abs/2610.04381)
+
+- **WebGen-Bench**：基准运行功能测试，检查根据指令生成的网站能否完成指定交互。 [![arXiv](https://img.shields.io/badge/arXiv-2505.03733-b31b1b.svg)](https://arxiv.org/abs/2505.03733) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/mnluzimu/WebGen-Bench)
 
 ### 机器人评测基础设施
 
@@ -1087,6 +1213,8 @@ agent 写出可执行的场景、CAD 或物理程序，再交给渲染器或仿�
 - **Embodied-BenchForge**：智能体把带类型的技能组合成生成具身基准的工作流，通过依赖图追踪检查失败后需要修复的产物。 [![arXiv](https://img.shields.io/badge/arXiv-2609.13082-b31b1b.svg)](https://arxiv.org/abs/2609.13082)
 
 - **γ-Scape**：平台让智能体在持续运行的仿真环境中组合运动工具和学习技能，完成导航与操作，并记录每次动作的后果。 [![arXiv](https://img.shields.io/badge/arXiv-2611.27306-b31b1b.svg)](https://arxiv.org/abs/2611.27306)
+
+- **ToyBlocks**：一份符号化任务规约同时驱动积木接触操作的示范生成、策略训练和评测。 [![arXiv](https://img.shields.io/badge/arXiv-2612.27334-b31b1b.svg)](https://arxiv.org/abs/2612.27334) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://allenai.github.io/ToyBlocks/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/allenai/ToyBlocks)
 
 ## 综述与经验
 
