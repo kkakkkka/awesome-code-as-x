@@ -116,11 +116,10 @@ function chrome() {
   $("sort").ariaLabel = t("Sort", "排序");
   $("sort").innerHTML =
     '<option value="default">' +
-    t("Curated order", "精选排序") +
+    t("Featured first", "精选置顶") +
     '</option><option value="date">' +
-    t("Newest arXiv", "arXiv 最新") +
+    t("Newest first", "最新优先") +
     "</option>";
-  $("sort").value = order;
 }
 function card(e) {
   const mark = saved.has(e.key);
@@ -169,6 +168,9 @@ function card(e) {
 }
 function render(reset = true) {
   if (reset) limit = 24;
+  if (!topic) order = "date";
+  $("sort").hidden = !topic;
+  $("sort").value = order;
   const query = $("search").value.trim().toLowerCase();
   const words = query.split(/\s+/);
   const pool = entries.filter(
@@ -230,7 +232,11 @@ function render(reset = true) {
         "</select>"
       : "");
   const list = group.filter((e) => !sub || e.sub[0] === sub);
-  if (order === "date") list.sort((a, b) => b.date.localeCompare(a.date));
+  // arXiv IDs order submissions by month, then sequence. Empty IDs sort last.
+  list.sort((a, b) => {
+    if (order === "default" && a.star !== b.star) return a.star ? -1 : 1;
+    return b.date.localeCompare(a.date);
+  });
   $("heading").textContent = label(topic);
   $("count").textContent = list.length + t(" results", " 条结果");
   $("results").innerHTML =
@@ -248,7 +254,7 @@ function render(reset = true) {
     topic,
     sub,
     filter,
-    sort: order === "date" ? order : "",
+    sort: topic && order === "date" ? order : "",
     q: $("search").value,
   }))
     if (v) state.set(key, v);
@@ -267,6 +273,7 @@ $("lang").onclick = () => {
 $("menu").onclick = (e) => {
   const b = e.target.closest("button");
   if (!b) return;
+  if (!topic && b.dataset.key) order = "default";
   topic = b.dataset.key;
   sub = "";
   render();
