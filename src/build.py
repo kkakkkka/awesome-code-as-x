@@ -1,4 +1,5 @@
 """Build a self-contained, bilingual catalogue from the two Markdown lists."""
+import base64
 import json
 import re
 from pathlib import Path
@@ -50,6 +51,8 @@ def build():
     page = (HERE / 'index.html').read_text(encoding='utf8')
     for marker, source in [('/*STYLE*/','style.css'), ('/*APP*/','app.js')]:
         page = page.replace(marker, (HERE / source).read_text(encoding='utf8'))
+    hero = base64.b64encode((HERE / 'assets/hero.png').read_bytes()).decode('ascii')
+    page = page.replace('assets/hero.png', 'data:image/png;base64,' + hero)
     OUT.mkdir(exist_ok=True)
     (OUT / 'index.html').write_text(page.replace('/*DATA*/', data), encoding='utf8')
     print(f'Generated {len(entries)} entries in {OUT}')

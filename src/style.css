@@ -45,7 +45,7 @@ a:hover,
 button:hover {
   color: var(--green);
 }
-svg:not(.hero svg) {
+svg {
   width: 18px;
   height: 18px;
   fill: none;
@@ -119,21 +119,27 @@ nav {
   margin: 30px 0 34px;
   position: relative;
   isolation: isolate;
-  border: 1px solid #cce5d9;
+  color: #f4fffa;
   border-radius: 20px;
   overflow: hidden;
-  background: linear-gradient(105deg, #edf8f1 35%, #cdf6df);
+  background: #03231e;
   padding: 33px 42px;
 }
-.hero svg {
+.art {
   position: absolute;
+  width: 56%;
   height: 100%;
-  width: 44%;
+  object-fit: cover;
+  object-position: right center;
   right: 0;
   top: 0;
   z-index: -1;
-  mask-image: linear-gradient(90deg, transparent, #000 27%);
+  mask-image: linear-gradient(90deg, transparent, #000 36%);
 }
+.hero .eyebrow, .hero em {color: #6af0b6}
+.hero p, .hero #stats {color: #c2dcd5}
+.hero #stats strong {color: white}
+.hero #stats span + span {border-color: #39635a}
 .eyebrow,
 aside h2 {
   font:
@@ -167,7 +173,7 @@ p {
   color: #425c56;
 }
 .hero p {
-  max-width: 55%;
+  max-width: 51%;
   font-size: 17px;
   line-height: 1.5;
 }
@@ -448,6 +454,7 @@ h3 {
     padding: 25px;
     margin: 20px 0;
   }
+  .art { object-fit: contain; mask-image: linear-gradient(90deg,transparent,black 36%),linear-gradient(0deg,transparent,black 20%,black 80%,transparent); mask-composite: intersect; }
   .hero p {
     font-size: 15px;
   }
@@ -480,13 +487,13 @@ h3 {
     padding: 21px 17px;
     border-radius: 14px;
   }
-  .hero svg {
-    width: 114px;
-    height: 66px;
-    top: -5px;
-    right: -13px;
-    opacity: 0.72;
-    mask-image: linear-gradient(0deg, transparent, #000 56%);
+  .hero {padding-bottom: 43%}
+  .art {
+    top: auto;
+    bottom: 0;
+    width: 100%;
+    height: auto;
+    mask-image: linear-gradient(0deg, #000 77%, transparent);
   }
   h1 {
     font-size: clamp(24px, 7.4vw, 38px);
