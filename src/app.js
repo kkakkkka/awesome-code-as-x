@@ -92,8 +92,8 @@ function chrome() {
   $("blog").textContent = t("Blog ↗", "博客 ↗");
   $("kicker").textContent = t("Research library", "研究资料库");
   $("intro").textContent = t(
-    "Papers and projects where coding agents use programs to control robots, build worlds and edit visual content.",
-    "探索编程智能体如何用程序控制机器人、构建世界、编辑视觉内容。",
+    "Code as an executable intermediate representation for building worlds, creating visual content and controlling robots.",
+    "以代码为可执行的中间表示，构建世界、创作视觉内容、控制机器人。",
   );
   $("stats").innerHTML = [
     [entries.length, t("Resources", "资源")],

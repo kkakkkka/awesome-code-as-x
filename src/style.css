@@ -129,12 +129,13 @@ nav {
   position: absolute;
   width: 56%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
   object-position: right center;
   right: 0;
   top: 0;
   z-index: -1;
-  mask-image: linear-gradient(90deg, transparent, #000 36%);
+  mask-image: linear-gradient(90deg, transparent, #000 24%), linear-gradient(0deg, transparent, black 17%, black 85%, transparent);
+  mask-composite: intersect;
 }
 .hero .eyebrow, .hero em {color: #6af0b6}
 .hero p, .hero #stats {color: #c2dcd5}
@@ -454,7 +455,7 @@ h3 {
     padding: 25px;
     margin: 20px 0;
   }
-  .art { object-fit: contain; mask-image: linear-gradient(90deg,transparent,black 36%),linear-gradient(0deg,transparent,black 20%,black 80%,transparent); mask-composite: intersect; }
+  .art { object-fit: contain; mask-image: linear-gradient(90deg,transparent,black 24%),linear-gradient(0deg,transparent,black 20%,black 80%,transparent); mask-composite: intersect; }
   .hero p {
     font-size: 15px;
   }
@@ -493,7 +494,7 @@ h3 {
     bottom: 0;
     width: 100%;
     height: auto;
-    mask-image: linear-gradient(0deg, #000 77%, transparent);
+    mask-image: linear-gradient(0deg, #000 86%, transparent);
   }
   h1 {
     font-size: clamp(24px, 7.4vw, 38px);

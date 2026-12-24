@@ -66,7 +66,7 @@ Physical Coding 来自 Self-Evolving Coding Agents: From Digital Programs to Phy
 <a id="def-programmable-world-model"></a>
 **Programmable world model.** 可编程世界模型把状态和转移写在代码里。生成模型或渲染器只管外观。
 
-- [⭐️] **Code World Model**: Coding Agent as World Brain. [![arXiv](https://img.shields.io/badge/arXiv-2608.25927-b31b1b.svg)](https://arxiv.org/abs/2608.25927) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://buaacyw.github.io/cwm/)
+- [⭐️] **Code World Model**: Coding Agent as World Brain. [![arXiv](https://img.shields.io/badge/arXiv-2608.25927-b31b1b.svg)](https://arxiv.org/abs/2608.25927) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://buaacyw.github.io/cwm/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/buaacyw/code-world-model) [![Weights](https://img.shields.io/badge/Weights-HuggingFace-ffcc00)](https://huggingface.co/NTU-yiwen/awm-minimax-h3-new1344-lora-checkpoints)
 
 <a id="def-edit-graph"></a>
 **Edit graph.** 编辑图是一次可检查、可回滚的修改：工具调用序列、视觉程序，或时间线补丁。VisProg 是比较早的例子。
@@ -399,7 +399,7 @@ agent 编写和修订记忆构建与证据检索程序，由程序决定经验�
 
 - [⭐️] **Code as Worlds**: Agentic Discovery of Executable World Representations for Physical Reasoning. [![arXiv](https://img.shields.io/badge/arXiv-2608.27549-b31b1b.svg)](https://arxiv.org/abs/2608.27549) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://mirros-lab.github.io/code-as-world/)
 
-- [⭐️] **Mundo**，Customized World Model：VLM agent 根据上下文图像，通过渲染与复核反复修改场景程序。程序维护对象及物理属性，仿真器计算交互，视频模型结合输入视图将仿真代理帧渲染为视频。代码与权重尚未发布。 [![Paper / Blog](https://img.shields.io/badge/Paper-Blog-blue)](https://huggingface.co/blog/Luo-Yihang/mundo-world-model) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://mundo-world-model.github.io/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/Luo-Yihang/Mundo)
+- [⭐️] **Mundo**，Towards Customizable World Models：VLM agent 根据上下文图像，通过渲染与复核反复修改场景程序。程序维护对象及物理属性，仿真器计算交互，视频模型结合输入视图将仿真代理帧渲染为视频。作者已发布推理代码和适用于 MiniMax-H3 的 LoRA 权重。 [![arXiv](https://img.shields.io/badge/arXiv-2611.37932-b31b1b.svg)](https://arxiv.org/abs/2611.37932) [![Blog](https://img.shields.io/badge/Blog-Link-blue)](https://huggingface.co/blog/Luo-Yihang/mundo-world-model) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://mundo-world-model.github.io/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/Luo-Yihang/Mundo) [![Weights](https://img.shields.io/badge/Weights-HuggingFace-ffcc00)](https://huggingface.co/Luo-Yihang/Mundo)
 
 - [⭐️] **LiteReality-Agent**，An Agentic System for Interactable 3D Indoor Scene Reconstruction：把 RGB-D 扫描重建为可执行的 `Room.py` 场景程序，在观察、编辑、验证循环中收集证据并修改脚本。 [![arXiv](https://img.shields.io/badge/arXiv-2610.01863-b31b1b.svg)](https://arxiv.org/abs/2610.01863) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://litereality.github.io/agent/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/LiteReality/LiteReality-Agent)
 
@@ -489,7 +489,7 @@ agent 编写和修订记忆构建与证据检索程序，由程序决定经验�
 
 本节也收录代码驱动世界的生成式渲染组件。这类系统由上游引擎或程序维护状态与转移规则，渲染器将其结构输出转为视频。
 
-- [⭐️] **Code World Model**: Coding Agent as World Brain. [![arXiv](https://img.shields.io/badge/arXiv-2608.25927-b31b1b.svg)](https://arxiv.org/abs/2608.25927) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://buaacyw.github.io/cwm/)
+- [⭐️] **Code World Model**: Coding Agent as World Brain. [![arXiv](https://img.shields.io/badge/arXiv-2608.25927-b31b1b.svg)](https://arxiv.org/abs/2608.25927) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://buaacyw.github.io/cwm/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/buaacyw/code-world-model) [![Weights](https://img.shields.io/badge/Weights-HuggingFace-ffcc00)](https://huggingface.co/NTU-yiwen/awm-minimax-h3-new1344-lora-checkpoints)
 
 - [⭐️] **Programmable World Model**. [![arXiv](https://img.shields.io/badge/arXiv-2609.10540-b31b1b.svg)](https://arxiv.org/abs/2609.10540) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://alaya-lab.github.io/pwm/)
 
@@ -555,7 +555,7 @@ agent 编写和修订记忆构建与证据检索程序，由程序决定经验�
 
 - **DR-WM**：从机器人动作–响应数据标定地形接触属性，在物理仿真器里执行候选动作，再用仿真轨迹引导视频生成。动力学来自标定后的物理引擎，不是合成的转移代码。 [![arXiv](https://img.shields.io/badge/arXiv-2610.17630-b31b1b.svg)](https://arxiv.org/abs/2610.17630)
 
-- **Streaming Code World Model**：为 CWM 加入因果分块渲染和 diffusion forcing 条件，代理信号来自独立的脚本世界生成器。作者报告四步蒸馏模型在单张 H200 上用 5.1 秒生成 0.71 秒视频，开源版本尚非实时。 [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/TingtingLiao/streaming-code-world-model)
+- **Streaming Code World Model**：为 CWM 加入因果分块渲染和 diffusion forcing 条件，代理信号来自独立的脚本世界生成器。作者报告四步蒸馏模型在单张 H200 上用 5.1 秒生成 0.71 秒视频，开源版本尚非实时。 [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/TingtingLiao/streaming-code-world-model) [![Weights](https://img.shields.io/badge/Weights-HuggingFace-ffcc00)](https://huggingface.co/Luffuly/streaming-code-world-model)
 
 - **CoDeR**：多个 agent 写 Three.js 搭出逻辑空间，扩散模型"画师"负责外观，生成的外观再配准回 3D 几何。 [![arXiv](https://img.shields.io/badge/arXiv-2609.26458-b31b1b.svg)](https://arxiv.org/abs/2609.26458) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://becauseimbatman0.github.io/CoDeR)
 
@@ -569,11 +569,11 @@ agent 编写和修订记忆构建与证据检索程序，由程序决定经验�
 
 - **Code2World**：VLM 把下一屏手机界面预测成 HTML/CSS，由浏览器渲染。和 gWorld 一样，代码描述的是预测出的画面，转移仍在网络内部。 [![arXiv](https://img.shields.io/badge/arXiv-2602.09856-b31b1b.svg)](https://arxiv.org/abs/2602.09856) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/AMAP-ML/Code2World)
 
-- **StreamRender-H3**：地图、物理和交互规则留在代码游戏引擎里，引擎把平涂的语义图流式送给两步的流式扩散渲染器，外观由参考图和提示词决定。8 张 GB200 上每个流式步渲染 218 ms，所有结果都来自同一款赛车游戏。 [![Website](https://img.shields.io/badge/Website-Link-blue)](https://nvlabs.github.io/Sana/Sol-Engine/StreamRender-H3/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/NVlabs/Sana/tree/sol-engine/models/streamrender_h3)
+- **StreamRender-H3**：地图、物理和交互规则留在代码游戏引擎里，引擎把平涂的语义图流式送给两步的流式扩散渲染器，外观由参考图和提示词决定。8 张 GB200 上每个流式步渲染 218 ms，所有结果都来自同一款赛车游戏。 [![Website](https://img.shields.io/badge/Website-Link-blue)](https://nvlabs.github.io/Sana/Sol-Engine/StreamRender-H3/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/NVlabs/Sana/tree/sol-engine/models/streamrender_h3) [![Weights](https://img.shields.io/badge/Weights-HuggingFace-ffcc00)](https://huggingface.co/Efficient-Large-Model/StreamRender-H3)
 
-- **SolarRenderer**：在冻结的 MiniMax-H3 主干上加一个控制 LoRA，逐帧对齐读入结构视频（白模、语义图、深度图），再用加速 LoRA 把采样压到四步。能泛化到训练中没见过的 11 种结构表示，块因果版本可实时流式输出 768p 视频。渲染器本身不维护世界状态，结构来自生成输入视频的引擎或程序。 [![arXiv](https://img.shields.io/badge/arXiv-2610.28630-b31b1b.svg)](https://arxiv.org/abs/2610.28630) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://enderfga.cn/SolarRenderer/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/Enderfga/SolarRenderer)
+- **SolarRenderer**：在冻结的 MiniMax-H3 主干上加一个控制 LoRA，逐帧对齐读入结构视频（白模、语义图、深度图），再用加速 LoRA 把采样压到四步。能泛化到训练中没见过的 11 种结构表示，块因果版本可实时流式输出 768p 视频。渲染器本身不维护世界状态，结构来自生成输入视频的引擎或程序。 [![arXiv](https://img.shields.io/badge/arXiv-2610.28630-b31b1b.svg)](https://arxiv.org/abs/2610.28630) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://enderfga.cn/SolarRenderer/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/Enderfga/SolarRenderer) [![Weights](https://img.shields.io/badge/Weights-HuggingFace-ffcc00)](https://huggingface.co/Enderfga/SolarRenderer)
 
-- **AnyGameRenderer**：重新渲染 agent 编写游戏的粗糙画面，改善实体位置、时序和数量对应性，游戏逻辑与状态仍由源程序维护。配套 benchmark 在 59 段留出片段里对 753 个实体打分；相比基座模型，时间匹配从 50.9% 升到 62.9%。 [![arXiv](https://img.shields.io/badge/arXiv-2610.31466-b31b1b.svg)](https://arxiv.org/abs/2610.31466) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://alaya-lab.github.io/AnyGameRenderer/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/AlayaLab/AnyGameRenderer)
+- **AnyGameRenderer**：重新渲染 agent 编写游戏的粗糙画面，改善实体位置、时序和数量对应性，游戏逻辑与状态仍由源程序维护。配套 benchmark 在 59 段留出片段里对 753 个实体打分；相比基座模型，时间匹配从 50.9% 升到 62.9%。 [![arXiv](https://img.shields.io/badge/arXiv-2610.31466-b31b1b.svg)](https://arxiv.org/abs/2610.31466) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://alaya-lab.github.io/AnyGameRenderer/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/AlayaLab/AnyGameRenderer) [![Weights](https://img.shields.io/badge/Weights-HuggingFace-ffcc00)](https://huggingface.co/AlayaLab/AnyGameRenderer)
 
 - **Trace2World**：从交互轨迹重建带来源证据的应用状态与转移，编译为可执行浏览器环境，再通过独立工作流回放修复实现。 [![arXiv](https://img.shields.io/badge/arXiv-2610.30792-b31b1b.svg)](https://arxiv.org/abs/2610.30792)
 
