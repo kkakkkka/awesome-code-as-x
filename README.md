@@ -8,7 +8,7 @@
   <img src="assets/awesome-code-as-x.png" alt="Awesome Code as X" width="100%" style="border-radius: 15px; box-shadow: 0 4px 24px rgba(0,0,0,.1); margin: 5px 0;">
 </p>
 
-[Website](https://kkakkkka.github.io/awesome-code-as-x/) | [Blog](https://huggingface.co/blog/kkakkkka/from-coding-agents-to-physical-agents) | [SourceMind](assets/sourcemind.jpg) | [公众号文章](https://mp.weixin.qq.com/s/MuOz0KmmQa5CxzjY7WEEvA)
+[Website](https://kkakkkka.github.io/awesome-code-as-x/) | [Blog](https://huggingface.co/blog/kkakkkka/from-coding-agents-to-physical-agents) | [SourceMind](assets/sourcemind.jpg) | [Article](https://mp.weixin.qq.com/s/MuOz0KmmQa5CxzjY7WEEvA)
 
 </div>
 
@@ -494,6 +494,10 @@ These agents control robots through tool calls, motion primitives or direct pose
 
 - **FlashRobo**: The system shortens a vision-language policy’s reasoning and accelerates decoding to reduce the delay between robot actions. [![Paper](https://img.shields.io/badge/Paper-Link-b31b1b.svg)](https://xiyuanyang45.github.io/FlashRobo/paper/FlashRobo.pdf) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://xiyuanyang45.github.io/FlashRobo/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/xiyuanyang45/FlashRobo)
 
+- **The Harness**: The model writes programs that perceive, act and check results. These programs can call learned policies for bounded tasks, while guard rules react on each step without waiting for the model. [![arXiv](https://img.shields.io/badge/arXiv-2612.39739-b31b1b.svg)](https://arxiv.org/abs/2612.39739) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://harness.lmms-lab.com/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/EvolvingLMMs-Lab/the-harness)
+
+- **Robo-Pi**: A persistent Python workspace runs sensor feedback controllers while the model reasons. Before moving, the program can check a path for collisions using saved depth maps and camera calibration. [![arXiv](https://img.shields.io/badge/arXiv-2612.38661-b31b1b.svg)](https://arxiv.org/abs/2612.38661) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://henryliu0405.github.io/robo-pi/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/HenryLiu0405/robo-pi)
+
 ## Code as Memory
 
 Agents encode experience as executable objects and rules, or write and revise programs that store, update and retrieve evidence.
@@ -965,6 +969,8 @@ These evaluate robot policies broadly, including learned policies and program or
 - **Embo-Harness**: The study varies prompting, planning, action execution and tool use to identify which choices help a general-purpose model control a robot. [![arXiv](https://img.shields.io/badge/arXiv-2611.31201-b31b1b.svg)](https://arxiv.org/abs/2611.31201) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://dravenalg.github.io/projects/Embo-Harness/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/DravenALG/Embo-Harness)
 
 - **Has GPT-6-Astra Achieved Embodied Intelligence?**: The study compares direct and hybrid control and examines how demonstration availability and time limits affect real-world deployment. [![arXiv](https://img.shields.io/badge/arXiv-2610.22471-b31b1b.svg)](https://arxiv.org/abs/2610.22471) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://sensenova.ai/has-gpt-6-astra-achieved-embodied-intelligence) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/OpenSenseNova/SenseNova-RoboRSI)
+
+- **No Free Checker**: This survey compares robot policy verifiers, including runtime monitors and temporal logic specifications. It asks when a check can run, what it costs and how reliably its score reflects task success. [![arXiv](https://img.shields.io/badge/arXiv-2609.09250-b31b1b.svg)](https://arxiv.org/abs/2609.09250) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://zjuscl.github.io/Awesome-Robot-Verifier/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/ZJUSCL/Awesome-Robot-Verifier)
 
 ## Projects
 

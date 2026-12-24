@@ -8,7 +8,7 @@
   <img src="assets/awesome-code-as-x.png" alt="Awesome Code as X" width="100%" style="border-radius: 15px; box-shadow: 0 4px 24px rgba(0,0,0,.1); margin: 5px 0;">
 </p>
 
-[在线浏览](https://kkakkkka.github.io/awesome-code-as-x/?lang=zh) | [Blog](https://huggingface.co/blog/kkakkkka/from-coding-agents-to-physical-agents) | [SourceMind](assets/sourcemind.jpg) | [公众号文章](https://mp.weixin.qq.com/s/MuOz0KmmQa5CxzjY7WEEvA)
+[在线浏览](https://kkakkkka.github.io/awesome-code-as-x/?lang=zh) | [博客](https://huggingface.co/blog/kkakkkka/from-coding-agents-to-physical-agents) | [SourceMind](assets/sourcemind.jpg) | [公众号文章](https://mp.weixin.qq.com/s/MuOz0KmmQa5CxzjY7WEEvA)
 
 </div>
 
@@ -494,6 +494,10 @@ Physical Coding 来自 Self-Evolving Coding Agents: From Digital Programs to Phy
 
 - **FlashRobo**：系统缩短视觉语言策略的推理过程并加速解码，减少相邻机器人动作之间的等待时间。 [![Paper](https://img.shields.io/badge/Paper-Link-b31b1b.svg)](https://xiyuanyang45.github.io/FlashRobo/paper/FlashRobo.pdf) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://xiyuanyang45.github.io/FlashRobo/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/xiyuanyang45/FlashRobo)
 
+- **The Harness**：模型编写程序来感知环境、执行动作并核验结果。程序可调用学习策略完成限定任务，监控规则则在每一步即时响应，无需等待模型回复。 [![arXiv](https://img.shields.io/badge/arXiv-2612.39739-b31b1b.svg)](https://arxiv.org/abs/2612.39739) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://harness.lmms-lab.com/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/EvolvingLMMs-Lab/the-harness)
+
+- **Robo-Pi**：模型推理时，常驻的 Python 工作区继续运行控制器，根据传感器反馈调整指令。运动前，程序可用保存的深度图和相机标定参数检查路径碰撞。 [![arXiv](https://img.shields.io/badge/arXiv-2612.38661-b31b1b.svg)](https://arxiv.org/abs/2612.38661) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://henryliu0405.github.io/robo-pi/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/HenryLiu0405/robo-pi)
+
 ## Code as Memory
 
 agent 将经验编码为可执行的对象与规则，或编写和修订程序来存储、更新和检索证据。
@@ -522,7 +526,7 @@ agent 将经验编码为可执行的对象与规则，或编写和修订程序�
 
 - [⭐️] **Code as Worlds**: Agentic Discovery of Executable World Representations for Physical Reasoning. [![arXiv](https://img.shields.io/badge/arXiv-2608.27549-b31b1b.svg)](https://arxiv.org/abs/2608.27549) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://mirros-lab.github.io/code-as-world/)
 
-- [⭐️] **Mundo**，Towards Customizable World Models：VLM agent 根据上下文图像，通过渲染与复核反复修改场景程序。程序维护对象及物理属性，仿真器计算交互，视频模型结合输入视图将仿真代理帧渲染为视频。作者已发布推理代码和适用于 MiniMax-H3 的 LoRA 权重。 [![arXiv](https://img.shields.io/badge/arXiv-2611.37932-b31b1b.svg)](https://arxiv.org/abs/2611.37932) [![Blog](https://img.shields.io/badge/Blog-Link-blue)](https://huggingface.co/blog/Luo-Yihang/mundo-world-model) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://mundo-world-model.github.io/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/Luo-Yihang/Mundo) [![Weights](https://img.shields.io/badge/Weights-HuggingFace-ffcc00)](https://huggingface.co/Luo-Yihang/Mundo)
+- [⭐️] **Mundo**，Towards Customizable World Models：VLM agent 根据上下文图像，通过渲染与复核反复修改场景程序。程序维护对象及物理属性，仿真器计算交互，视频模型结合输入视图将仿真代理帧渲染为视频。作者已发布推理代码和适用于 MiniMax-H3 的 LoRA 权重。 [![arXiv](https://img.shields.io/badge/arXiv-2611.37932-b31b1b.svg)](https://arxiv.org/abs/2611.37932) [![博客](https://img.shields.io/badge/%E5%8D%9A%E5%AE%A2-Link-blue)](https://huggingface.co/blog/Luo-Yihang/mundo-world-model) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://mundo-world-model.github.io/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/Luo-Yihang/Mundo) [![Weights](https://img.shields.io/badge/Weights-HuggingFace-ffcc00)](https://huggingface.co/Luo-Yihang/Mundo)
 
 - [⭐️] **LiteReality-Agent**，An Agentic System for Interactable 3D Indoor Scene Reconstruction：把 RGB-D 扫描重建为可执行的 `Room.py` 场景程序，在观察、编辑、验证循环中收集证据并修改脚本。 [![arXiv](https://img.shields.io/badge/arXiv-2610.01863-b31b1b.svg)](https://arxiv.org/abs/2610.01863) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://litereality.github.io/agent/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/LiteReality/LiteReality-Agent)
 
@@ -965,6 +969,8 @@ agent 写出可执行的场景、CAD 或物理程序，再交给渲染器或仿�
 - **Embo-Harness**：研究分别调整提示、规划、动作执行和工具调用，分析哪些设计有助于通用模型控制机器人。 [![arXiv](https://img.shields.io/badge/arXiv-2611.31201-b31b1b.svg)](https://arxiv.org/abs/2611.31201) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://dravenalg.github.io/projects/Embo-Harness/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/DravenALG/Embo-Harness)
 
 - **Has GPT-6-Astra Achieved Embodied Intelligence?**：研究比较直接控制与混合控制，并考察示范获取成本和时间限制对真机部署的影响。 [![arXiv](https://img.shields.io/badge/arXiv-2610.22471-b31b1b.svg)](https://arxiv.org/abs/2610.22471) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://sensenova.ai/has-gpt-6-astra-achieved-embodied-intelligence) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/OpenSenseNova/SenseNova-RoboRSI)
+
+- **No Free Checker**：综述比较了运行时监测器、时序逻辑规约等机器人策略验证方法，考察何时能检查、检查成本多高，以及评分能否可靠反映任务完成情况。 [![arXiv](https://img.shields.io/badge/arXiv-2609.09250-b31b1b.svg)](https://arxiv.org/abs/2609.09250) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://zjuscl.github.io/Awesome-Robot-Verifier/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/ZJUSCL/Awesome-Robot-Verifier)
 
 ## Projects
 
