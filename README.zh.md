@@ -8,7 +8,7 @@
   <img src="assets/awesome-code-as-x.png" alt="Awesome Code as X" width="100%" style="border-radius: 15px; box-shadow: 0 4px 24px rgba(0,0,0,.1); margin: 5px 0;">
 </p>
 
-[在线浏览](https://kkakkkka.github.io/awesome-code-as-x/?lang=zh) | [English](README.md) | [Blog](https://huggingface.co/blog/kkakkkka/from-coding-agents-to-physical-agents) | [SourceMind](assets/sourcemind.jpg) | [中文](README.zh.md) | [公众号文章](https://mp.weixin.qq.com/s/MuOz0KmmQa5CxzjY7WEEvA)
+[在线浏览](https://kkakkkka.github.io/awesome-code-as-x/?lang=zh) | [Blog](https://huggingface.co/blog/kkakkkka/from-coding-agents-to-physical-agents) | [SourceMind](assets/sourcemind.jpg) | [公众号文章](https://mp.weixin.qq.com/s/MuOz0KmmQa5CxzjY7WEEvA)
 
 </div>
 
@@ -16,6 +16,7 @@
 - 🎯 [目标](#目标)
 - 📚 [定义](#定义)
 - 🦾 [Code as Policy](#code-as-policy)
+    - [机器人使用智能体 RUA](#机器人使用智能体-rua)
 - 🧠 [Code as Memory](#code-as-memory)
 - 🗺️ [Code as World](#code-as-world)
 - 🧮 [Programmable World Models](#programmable-world-models)
@@ -385,11 +386,75 @@ Physical Coding 来自 Self-Evolving Coding Agents: From Digital Programs to Phy
 
 - **LongRua-Mech**：将单轮任务中编写的 Python 程序与运行时观测和操作进度检查结合起来。 [![arXiv](https://img.shields.io/badge/arXiv-2612.36158-b31b1b.svg)](https://arxiv.org/abs/2612.36158) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/LongShine-AI-Research/LongRua-Mech)
 
+- **EmbodyAgent**：将教师模型成功执行时的解释和控制程序蒸馏到 VLM，再用在线强化学习改进学生模型。 [![arXiv](https://img.shields.io/badge/arXiv-2611.26196-b31b1b.svg)](https://arxiv.org/abs/2611.26196)
+
+- **NavRSI**：设计 agent 分析失败轨迹，为冻结的导航模型修改工具和执行框架。只有设计端能看到仿真器的特权诊断信息。 [![arXiv](https://img.shields.io/badge/arXiv-2611.27499-b31b1b.svg)](https://arxiv.org/abs/2611.27499)
+
+- **COHERE**：执行与复位规划器共用一个机器人 agent，将场景复位也用于练习可复用技能。 [![arXiv](https://img.shields.io/badge/arXiv-2612.27471-b31b1b.svg)](https://arxiv.org/abs/2612.27471) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://hydrofoooil.github.io/COHERE/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/PhysicalRSI/COHERE)
+
+- **WorldRUA**：用代码维护机器人、场景和手中物体的几何状态，运动前根据这些状态预检候选轨迹。 [![arXiv](https://img.shields.io/badge/arXiv-2612.29099-b31b1b.svg)](https://arxiv.org/abs/2612.29099)
+
+### 机器人使用智能体 RUA
+
+这些智能体通过工具调用、动作原语或直接位姿指令控制机器人。其中一些会编写程序，另一些则逐步发出动作指令。
+
+- **PEAR**：在仿真中只用任务成功奖励训练推理模型，无需示范。模型根据相机图像和机器人状态直接指定下一步末端位姿。 [![arXiv](https://img.shields.io/badge/arXiv-2611.18562-b31b1b.svg)](https://arxiv.org/abs/2611.18562) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://mit-han-lab.github.io/pear-blog/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/mit-han-lab/pear)
+
+- **Fast-RUA**：将三维计算交给感知工具，先用精简的专家轨迹监督微调 Qwen，再用仿真强化学习降低响应延迟。 [![arXiv](https://img.shields.io/badge/arXiv-2612.06021-b31b1b.svg)](https://arxiv.org/abs/2612.06021) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://roboterax.github.io/Fast-RUA/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/roboterax/Fast-RUA)
+
+- **PEAR-Go**：将示范拆成可验证的子任务，对超出每轮推理预算的部分扣减奖励，推理时移除已完成子任务的图像和推理记录。 [![arXiv](https://img.shields.io/badge/arXiv-2612.29072-b31b1b.svg)](https://arxiv.org/abs/2612.29072) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://czg1225.github.io/PEAR-Go-Project-Page/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/czg1225/PEAR-Go)
+
+- **Neso**：通过树形课程和可验证的进度奖励训练模型输出末端指令，再将成功轨迹蒸馏到小模型。 [![arXiv](https://img.shields.io/badge/arXiv-2612.02557-b31b1b.svg)](https://arxiv.org/abs/2612.02557) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://molinx.com/research/neso/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/molinx-ai/Neso)
+
+- **FlashRUA**：将短动作排入队列，用本体感知和视觉监控判断何时继续或中断，减少逐步重新规划。 [![arXiv](https://img.shields.io/badge/arXiv-2612.13580-b31b1b.svg)](https://arxiv.org/abs/2612.13580)
+
+- **MobileRUA**：结合目标级与运动级原语、可达区域掩码和在线地图，完成跨房间搜索与双臂操作。 [![arXiv](https://img.shields.io/badge/arXiv-2612.14377-b31b1b.svg)](https://arxiv.org/abs/2612.14377) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://kaname-madoka18.github.io/mobilerua-page/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/kaname-madoka18/MobileRUA)
+
+- **SpecRUA**：本地模型在推理时预判只读工具调用，在运动期间准备后续调用，再用最新观测完成调用。 [![arXiv](https://img.shields.io/badge/arXiv-2612.14929-b31b1b.svg)](https://arxiv.org/abs/2612.14929) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://lamda-effml.github.io/blogs/specrua/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/LAMDA-effML/SpecRUA)
+
+- **Lento 1.0**：研究模型控制机器人所需的接口，围绕空间定位、相对运动和闭环纠错训练 agent。 [![arXiv](https://img.shields.io/badge/arXiv-2612.18627-b31b1b.svg)](https://arxiv.org/abs/2612.18627) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://lento-1.github.io/)
+
+- **Nav-RUA**：冻结的 VLM 通过 MCP 工具和持久化场景地图，跨会话完成建图、物体回忆、新目标搜索和路线跟随。 [![arXiv](https://img.shields.io/badge/arXiv-2612.20497-b31b1b.svg)](https://arxiv.org/abs/2612.20497) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/leilegelei1/nav-rua)
+
+- **TurboRUA**：结合多来源轨迹监督、进度与效率奖励和上下文管理，训练无需外部工具就能直接控制机器人的小模型。 [![arXiv](https://img.shields.io/badge/arXiv-2612.21840-b31b1b.svg)](https://arxiv.org/abs/2612.21840) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://littleor.github.io/TurboRUA) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/Littleor/TurboRUA)
+
+- **Bayesian-RUA**：跟踪抓取失败的可能原因，根据不确定性调用腕部相机验证或局部抓取搜索工具。 [![arXiv](https://img.shields.io/badge/arXiv-2612.22791-b31b1b.svg)](https://arxiv.org/abs/2612.22791) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/DataArcTech/Bayesian-RUA)
+
+- **Can Astra Guide a VLA to Solve RoboMME?**：Astra 为冻结的 VLA 分配子目标和执行步数，选择触发提前复查的监控器，并在需要时介入纠错。 [![arXiv](https://img.shields.io/badge/arXiv-2612.26742-b31b1b.svg)](https://arxiv.org/abs/2612.26742) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://legend717.github.io/astra-guide-vla-website/)
+
+- **StreamRUA**：按行接收并执行动作原语，执行前根据实时状态复核队列指令，修正小幅漂移或中断动作流。 [![arXiv](https://img.shields.io/badge/arXiv-2612.26902-b31b1b.svg)](https://arxiv.org/abs/2612.26902) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/synsis/StreamRUA)
+
+- **From Episodic to Continual Robot-Use Agents**：异步协调感知与技能执行，在连续到达的移动操作请求间共享空间状态和观测证据。 [![arXiv](https://img.shields.io/badge/arXiv-2612.31068-b31b1b.svg)](https://arxiv.org/abs/2612.31068)
+
+- **AuroRUA**：提供多种感知与执行工具，利用 agent 从自身错误中恢复的轨迹进行微调。 [![arXiv](https://img.shields.io/badge/arXiv-2612.31345-b31b1b.svg)](https://arxiv.org/abs/2612.31345) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://auro-rua.github.io/)
+
+- **Free-RUA**：冻结的 VLM 选择动作、目标与几何类别，控制器将实测表面点转为三维路径点，并根据执行反馈调整。 [![arXiv](https://img.shields.io/badge/arXiv-2612.32974-b31b1b.svg)](https://arxiv.org/abs/2612.32974)
+
+- **LiveRUA**：在冻结的规划器旁异步运行视觉监控器，必要时中断正在执行的操作并交回控制权，以便重新规划。 [![arXiv](https://img.shields.io/badge/arXiv-2612.34811-b31b1b.svg)](https://arxiv.org/abs/2612.34811) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://boss-server-ops.github.io/LiveRUA-Page/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/boss-server-ops/LiveRUA)
+
+- **Datum**：用仿真器特权状态编写示范脚本进行监督训练，部署时根据图像、机器人状态和指令输出文本命令。 [![arXiv](https://img.shields.io/badge/arXiv-2612.35146-b31b1b.svg)](https://arxiv.org/abs/2612.35146) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://bennidict23.github.io/Datum-4B/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/bennidict23/Datum-4B)
+
+- **AsyncRUA**：在机器人执行当前动作时预拟下一条末端指令，减少动作间的停顿。 [![arXiv](https://img.shields.io/badge/arXiv-2612.35234-b31b1b.svg)](https://arxiv.org/abs/2612.35234) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://suhzhang.github.io/AsyncRUA/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/SuhZhang/AsyncRUA)
+
 ## Code as Memory
 
-agent 编写和修订记忆构建与证据检索程序，由程序决定经验如何存储和查询。
+agent 将经验编码为可执行的对象与规则，或编写和修订程序来存储、更新和检索证据。
 
 - **Spatial Memory by Agents, for Agents**：designer coding agent 针对固定的 query agent 编写并修订空间记忆构建和查询程序，在处理留出历史前冻结实现。 [![arXiv](https://img.shields.io/badge/arXiv-2610.22736-b31b1b.svg)](https://arxiv.org/abs/2610.22736)
+
+- **MemEvolve**：在 agent 积累经验的同时，根据任务反馈修订负责经验编码、存储、检索与管理的程序。 [![arXiv](https://img.shields.io/badge/arXiv-2512.18746-b31b1b.svg)](https://arxiv.org/abs/2512.18746) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/bingreeky/MemEvolve)
+
+- **M★ (Mstar)**：针对具体任务演化 Python 记忆程序，联合优化数据结构、处理逻辑和指令。 [![arXiv](https://img.shields.io/badge/arXiv-2604.11811-b31b1b.svg)](https://arxiv.org/abs/2604.11811) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://mstar.wenbo.io/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/wbopan/mstar)
+
+- **MemPro**：维护可运行记忆系统的版本树，选择分支修改和调试，修复记忆构建与检索中反复出现的错误。 [![arXiv](https://img.shields.io/badge/arXiv-2606.00619-b31b1b.svg)](https://arxiv.org/abs/2606.00619)
+
+- **User as Code**：定期将只追加的交互日志编译为带类型的 Python 对象和函数，分别表示用户状态和执行个性化规则。 [![arXiv](https://img.shields.io/badge/arXiv-2606.16707-b31b1b.svg)](https://arxiv.org/abs/2606.16707) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://01.me/research/user-as-code) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/19PINE-AI/user-as-code)
+
+- **MemCodex**：改写各记忆层的构建、索引和查询程序。检索从摘要逐层深入，必要时回到原始记录。 [![arXiv](https://img.shields.io/badge/arXiv-2609.39765-b31b1b.svg)](https://arxiv.org/abs/2609.39765)
+
+- **PrisMem**：针对不同能力优化记忆程序，在相同样例上比较执行轨迹，再合并互补的修改。 [![arXiv](https://img.shields.io/badge/arXiv-2610.06361-b31b1b.svg)](https://arxiv.org/abs/2610.06361)
+
+- **Memory as Code (MaC)**：将交互历史组织为可组合的函数与关系，再将问题翻译成在该结构上运行的检索程序。 [![arXiv](https://img.shields.io/badge/arXiv-2610.27700-b31b1b.svg)](https://arxiv.org/abs/2610.27700)
 
 ## Code as World
 
@@ -484,6 +549,10 @@ agent 编写和修订记忆构建与证据检索程序，由程序决定经验�
 - **RoMA**：coding agent 合成带自动验证机制的可执行仿真环境，用于机器人学习。 [![arXiv](https://img.shields.io/badge/arXiv-2611.41797-b31b1b.svg)](https://arxiv.org/abs/2611.41797) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://vlm-as-policy.github.io/RoMA/)
 
 - **Embodied Studio**：agent 根据任务描述编写场景、物理和评分代码，结合独立评审反馈修订，构建 RoboCha-40 任务集。 [![arXiv](https://img.shields.io/badge/arXiv-2612.33569-b31b1b.svg)](https://arxiv.org/abs/2612.33569) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://ys-imtech.github.io/projects/EmbodiedStudio/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/YS-IMTech/EmbodiedStudio)
+
+- **PhysHow**：coding agent 将操作指南转成仿真场景、子目标和交互规则，再依据物理执行检查修订程序。 [![arXiv](https://img.shields.io/badge/arXiv-2612.17324-b31b1b.svg)](https://arxiv.org/abs/2612.17324) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://physhow.github.io/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/PhysHow/PhysHow)
+
+- **RoboEscape**：将可复用机关组合成交互式密室，通过符号规划与 Isaac Sim 中的物理执行验证关卡可解性。 [![arXiv](https://img.shields.io/badge/arXiv-2612.02012-b31b1b.svg)](https://arxiv.org/abs/2612.02012) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://fudancvl.github.io/robotics/roboescape/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/FudanCVL/RoboEscape)
 
 ## Programmable World Models
 
@@ -665,6 +734,12 @@ agent 写出、跑通或修改机器人控制或学习程序。
 
 - **RoboNemesis**：测试 agent 检查机器人程序及其执行轨迹，构造满足任务要求且能暴露隐含假设的测试实例。 [![arXiv](https://img.shields.io/badge/arXiv-2612.35259-b31b1b.svg)](https://arxiv.org/abs/2612.35259) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://research.nvidia.com/labs/agentic-robot-intelligence-lab/projects/robneme/)
 
+- **Robot Daily Exam**：在六种工作场所中连续模拟十个工作日，检验 agent 能否将用户反馈转成可复用的工作笔记和控制代码。 [![arXiv](https://img.shields.io/badge/arXiv-2612.15352-b31b1b.svg)](https://arxiv.org/abs/2612.15352) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://www.robot-daily-exam.com/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/tapeo-ai/robot-daily-exam)
+
+- **RoboRSIBench**：通过 30 个任务组成的技能依赖图，区分代码、技能和记忆修改带来的跨任务迁移与重复练习收益。 [![arXiv](https://img.shields.io/badge/arXiv-2612.25122-b31b1b.svg)](https://arxiv.org/abs/2612.25122) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://scalelab-evolve.github.io/roborsibench.github.io/)
+
+- **RUA-Arena**：练习结束后冻结执行框架，测试其在场景、物体、规则、指令和机器人本体变化下的迁移能力。 [![arXiv](https://img.shields.io/badge/arXiv-2612.37516-b31b1b.svg)](https://arxiv.org/abs/2612.37516) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://xwzhang221.github.io/RUA-Arena/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/xwzhang221/RUA-Arena)
+
 ### 世界程序
 
 agent 写出可执行的场景、CAD 或物理程序，再交给渲染器或仿真器去跑。
@@ -731,6 +806,12 @@ agent 写出可执行的场景、CAD 或物理程序，再交给渲染器或仿�
 
 - **RoboUniverse-10K**：从视频构建可复位的物理环境，留出 500 个经验证的任务，在隐藏特权状态与评分逻辑的条件下评测零样本执行。 [![arXiv](https://img.shields.io/badge/arXiv-2611.31002-b31b1b.svg)](https://arxiv.org/abs/2611.31002) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://lab.einsia.ai/robo-universe/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/Einsia/RoboUniverse-10K)
 
+- **RoboLiveMem**：在模型思考时分别暂停和持续运行仿真环境，用同一组记忆任务测量观测过时的影响。 [![arXiv](https://img.shields.io/badge/arXiv-2611.30047-b31b1b.svg)](https://arxiv.org/abs/2611.30047) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://robolivemem.github.io/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/RoboLiveMem/RoboLiveMem)
+
+- **e2RUA**：在 24 个双臂任务的执行过程中穿插视觉问答，区分任务理解与实际控制之间的差距。 [![arXiv](https://img.shields.io/badge/arXiv-2612.10501-b31b1b.svg)](https://arxiv.org/abs/2612.10501) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://bbbbhua1.github.io/e2RUA-page/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/roboquiz/roboquiz)
+
+- **RUABench**：在 73 种动态操作设置下比较四种计时模式，测量推理延迟对执行的影响。 [![arXiv](https://img.shields.io/badge/arXiv-2612.25287-b31b1b.svg)](https://arxiv.org/abs/2612.25287) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://ruabench.github.io/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/RLinf/RUABench)
+
 ## 综述与经验
 
 - **World Models for Embodied Intelligence: From Plausible to Controllable to Actionable**：按预测是否合理、干预是否可控、决策是否因此变好，综述具身世界模型。给可执行和可编程世界模型提供背景，但不要求把代码当中间表示。 [![arXiv](https://img.shields.io/badge/arXiv-2609.16697-b31b1b.svg)](https://arxiv.org/abs/2609.16697)
@@ -772,6 +853,8 @@ agent 写出可执行的场景、CAD 或物理程序，再交给渲染器或仿�
 - **Recursive Self-Improvement in Embodied Agents: What the Robot Experiments Show**：梳理机器人是否会根据经验改变后续学习试验的方式，并考察相同资源投入下的改进证据。 [![arXiv](https://img.shields.io/badge/arXiv-2612.06775-b31b1b.svg)](https://arxiv.org/abs/2612.06775)
 
 - **Where Thought Meets the World**：综述具身 agent 框架如何在实时物理约束下将高层推理接入底层控制。 [![arXiv](https://img.shields.io/badge/arXiv-2612.33998-b31b1b.svg)](https://arxiv.org/abs/2612.33998) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/xiarunyang/awesome-Rua-Harness)
+
+- **JustRUA**：在统一实验框架中分别改变执行框架、动作接口、经验复用方式和场景几何信息，研究它们对直接控制的影响。 [![arXiv](https://img.shields.io/badge/arXiv-2611.16009-b31b1b.svg)](https://arxiv.org/abs/2611.16009) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://zefanw.github.io/JustRUA) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/ZefanW/JustRUA)
 
 ## Projects
 
