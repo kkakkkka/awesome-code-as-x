@@ -1496,6 +1496,8 @@ Coding agents write a scene, CAD model, or playable world as code, then Blender,
 
 - **cad-image-to-3d**: a Claude skill converts orthographic drawings into CadQuery, checks rendered views and named features, then exports STEP and a Unity scene. [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/skykim/cad-image-to-3d)
 
+- **itwalks**: an agent skill for small walking robots. The agent writes the body as JSON or MJCF and the printed parts as Python; a fixed MuJoCo search looks for a gait, and an exam in 100 varied worlds sends the agent back to the body. Simulation only. [![Website](https://img.shields.io/badge/Website-Link-blue)](https://abdumutalipabay0.github.io/itwalks/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/abdumutalipabay0/itwalks)
+
 #### Playable world programs
 
 - **Living Deep**: extends an existing ocean simulation with underwater ecology. [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/emollick/abyssal-living-deep)
