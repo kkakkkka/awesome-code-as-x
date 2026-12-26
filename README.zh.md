@@ -1496,6 +1496,8 @@ coding agent 把场景、CAD 或可玩世界写成程序，再交给 Blender、O
 
 - **cad-image-to-3d**：Claude skill 将正交图转成 CadQuery，检查渲染图与命名特征，再导出 STEP 和 Unity 场景。 [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/skykim/cad-image-to-3d)
 
+- **itwalks**：面向小型步行机器人的 agent skill。agent 用 JSON 或 MJCF 编写机体，用 Python 编写打印零件；固定的 MuJoCo 程序搜索步态，再在 100 个变化的世界中考核，未通过则由 agent 修改机体。目前仅有仿真结果。 [![Website](https://img.shields.io/badge/Website-Link-blue)](https://abdumutalipabay0.github.io/itwalks/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/abdumutalipabay0/itwalks)
+
 #### 可玩的世界程序
 
 - **Living Deep**：在已有海洋仿真上加海底生态。 [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/emollick/abyssal-living-deep)
