@@ -696,6 +696,8 @@ agent 将经验编码为可执行的对象与规则，或编写和修订程序�
 
 - **Memory as Code (MaC)**：将交互历史组织为可组合的函数与关系，再将问题翻译成在该结构上运行的检索程序。 [![arXiv](https://img.shields.io/badge/arXiv-2610.27700-b31b1b.svg)](https://arxiv.org/abs/2610.27700)
 
+- **Memory as Program (MemAP)**：将交互轨迹编译为可执行程序，检索可迁移经验，根据回报计算动作价值，并过滤不可接纳的动作。反馈会更新程序状态，程序定义保持不变。 [![arXiv](https://img.shields.io/badge/arXiv-2612.38570-b31b1b.svg)](https://arxiv.org/abs/2612.38570) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://haorentang.github.io/MemAP/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/MemoryAsProgram/MemAP-code)
+
 - **Lifelong Robot Library Learning (LRLL)**：智能体从近期操作经验中提炼可复用技能并写入技能库，后续策略程序可调用这些技能完成更复杂的任务。 [![arXiv](https://img.shields.io/badge/arXiv-2406.18746-b31b1b.svg)](https://arxiv.org/abs/2406.18746) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://gtziafas.github.io/LRLL_project)
 
 ## Code as World
