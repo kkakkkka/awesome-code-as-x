@@ -696,6 +696,8 @@ Agents encode experience as executable objects and rules, or write and revise pr
 
 - **Memory as Code (MaC)**: Organizes interaction history into composable functions and relations, then translates questions into retrieval programs over that structure. [![arXiv](https://img.shields.io/badge/arXiv-2610.27700-b31b1b.svg)](https://arxiv.org/abs/2610.27700)
 
+- **Memory as Program (MemAP)**: Compiles interaction traces into executable programs that retrieve transferable experience, compute return-grounded action values, and filter inadmissible actions. Feedback updates program state while leaving the program definitions fixed. [![arXiv](https://img.shields.io/badge/arXiv-2612.38570-b31b1b.svg)](https://arxiv.org/abs/2612.38570) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://haorentang.github.io/MemAP/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/MemoryAsProgram/MemAP-code)
+
 - **Lifelong Robot Library Learning (LRLL)**: The agent turns recent manipulation experience into reusable library skills. Future policy programs can call these skills as the robot takes on more complex tasks. [![arXiv](https://img.shields.io/badge/arXiv-2406.18746-b31b1b.svg)](https://arxiv.org/abs/2406.18746) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://gtziafas.github.io/LRLL_project)
 
 ## Code as World
