@@ -28,6 +28,7 @@
     - [Robot evaluation infrastructure](#robot-evaluation-infrastructure)
 - 📚 [Surveys and Lessons](#surveys-and-lessons)
 - 🛠️ [Projects](#projects)
+    - [Agent memory tools](#agent-memory-tools)
     - [Eval reports](#eval-reports)
     - [Policy programs in simulation](#policy-programs-in-simulation)
     - [Policy programs on a real robot](#policy-programs-on-a-real-robot)
@@ -396,7 +397,7 @@ Physical Coding, from Self-Evolving Coding Agents: From Digital Programs to Phys
 
 - **COHERE**: Separate planners direct task execution and scene resets through a shared robot agent, turning resets into additional practice for reusable skills. [![arXiv](https://img.shields.io/badge/arXiv-2612.27471-b31b1b.svg)](https://arxiv.org/abs/2612.27471) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://hydrofoooil.github.io/COHERE/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/PhysicalRSI/COHERE)
 
-- **WorldRUA**: Maintains robot geometry, scene geometry and grasped objects in code, then checks candidate trajectories against that state before moving. [![arXiv](https://img.shields.io/badge/arXiv-2612.29099-b31b1b.svg)](https://arxiv.org/abs/2612.29099)
+- **HERON-WorldRUA-Preview**: Maintains robot geometry, scene geometry and grasped objects in code, then checks candidate trajectories against that state before moving. [![arXiv](https://img.shields.io/badge/arXiv-2612.29099-b31b1b.svg)](https://arxiv.org/abs/2612.29099)
 
 - **WBC-Agent**: Skill programs specify targets for selected body parts. A real-time whole-body controller coordinates the remaining joints. [![arXiv](https://img.shields.io/badge/arXiv-2612.32725-b31b1b.svg)](https://arxiv.org/abs/2612.32725)
 
@@ -485,6 +486,30 @@ Physical Coding, from Self-Evolving Coding Agents: From Digital Programs to Phys
 - **Plug in the Safety Chip**: The system translates natural-language restrictions into linear temporal logic and checks proposed robot actions against those constraints. [![arXiv](https://img.shields.io/badge/arXiv-2309.09919-b31b1b.svg)](https://arxiv.org/abs/2309.09919)
 
 - **LLM+P**: The language model translates a planning problem into PDDL, invokes a classical planner and explains the resulting plan in natural language. [![arXiv](https://img.shields.io/badge/arXiv-2304.11477-b31b1b.svg)](https://arxiv.org/abs/2304.11477) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/Cranial-XIX/llm-pddl)
+
+- **PodeRUA**: Writes Python one cell at a time, turning image points and 3D offsets into robot commands. [![arXiv](https://img.shields.io/badge/arXiv-2612.45377-b31b1b.svg)](https://arxiv.org/abs/2612.45377) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://chongyu-fan.netlify.app/posts/poderua/)
+
+- **ActBridge Agent**: Combines segmentation, calibrated 3D projection and inverse kinematics checks in Python programs for two arms. [![arXiv](https://img.shields.io/badge/arXiv-2612.44558-b31b1b.svg)](https://arxiv.org/abs/2612.44558) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/yaowu-ai/actbridge-robodojo-submission)
+
+- **SAGE-PhyRUA**: Programs robots and measuring instruments together, using physical feedback to refine force control. [![arXiv](https://img.shields.io/badge/arXiv-2612.43622-b31b1b.svg)](https://arxiv.org/abs/2612.43622)
+
+- **MidRobo**: Compiles robot trajectories into executable Python loops for training embodied coding agents. [![arXiv](https://img.shields.io/badge/arXiv-2612.43021-b31b1b.svg)](https://arxiv.org/abs/2612.43021) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://humyushi.github.io/MidRobo/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/HumyuShi/MidRobo)
+
+- **LazyRUA**: Runs local programs on fresh measurements and calls the planner again when none pass their checks. [![arXiv](https://img.shields.io/badge/arXiv-2612.42814-b31b1b.svg)](https://arxiv.org/abs/2612.42814)
+
+- **ProDigi**: Prepares and tests motion tools against a robot model and camera calibration before commanding 57 joints. [![arXiv](https://img.shields.io/badge/arXiv-2612.41434-b31b1b.svg)](https://arxiv.org/abs/2612.41434) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/Proception-AI/pro-digi)
+
+- **Manicraft**: Uses asset geometry to choose contacts, then tests and revises manipulation programs in simulation. [![arXiv](https://img.shields.io/badge/arXiv-2612.41040-b31b1b.svg)](https://arxiv.org/abs/2612.41040) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://manicraft-agent.github.io)
+
+- **Coding Agents as Task Compilers**: Compiles task specifications into controllers that separate visual estimates, persistent state and action logic. [![arXiv](https://img.shields.io/badge/arXiv-2612.40577-b31b1b.svg)](https://arxiv.org/abs/2612.40577)
+
+- **LoopRUA**: Tests dressing strategies on a simulated manikin and revises the programs, tools and memory after each attempt. [![arXiv](https://img.shields.io/badge/arXiv-2612.40549-b31b1b.svg)](https://arxiv.org/abs/2612.40549) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://jiaming.im/looprua/)
+
+- **STARS\***: Builds and revises a library of disassembly routines through repeated practice on a physical motherboard. [![arXiv](https://img.shields.io/badge/arXiv-2612.40330-b31b1b.svg)](https://arxiv.org/abs/2612.40330) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://stars-disassembly.github.io) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/STARS-Disassembly/STARS)
+
+- **Code of Conduct**: Writes social navigation rules offline and runs them as constraints on a continuous planner during deployment. [![arXiv](https://img.shields.io/badge/arXiv-2612.38342-b31b1b.svg)](https://arxiv.org/abs/2612.38342) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://sii-esilab.github.io/coco/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/SII-ESILab/CoCo)
+
+- **AgenDexGrasp**: Generates closed-loop grasp programs in simulation for different robotic hands and objects. [![arXiv](https://img.shields.io/badge/arXiv-2612.37328-b31b1b.svg)](https://arxiv.org/abs/2612.37328) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://nus-lins-lab.github.io/AgenDexGraspWeb/)
 
 ### Robot-use agents (RUA)
 
@@ -676,6 +701,44 @@ These agents control robots through tool calls, motion primitives or direct pose
 
 - **Humanoid-CoA**: A multimodal model uses spatial reasoning and object affordances to turn instructions into ordered locomotion and manipulation primitives for humanoid robots. [![arXiv](https://img.shields.io/badge/arXiv-2504.09532-b31b1b.svg)](https://arxiv.org/abs/2504.09532) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://humanoid-coa.github.io/)
 
+- **η₀-RL**: Trains robot-use agents in simulation with verifiable rewards across coding environments. [![arXiv](https://img.shields.io/badge/arXiv-2612.45317-b31b1b.svg)](https://arxiv.org/abs/2612.45317) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://openmoss.ai/OpenETA-RL/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/OpenMOSS/OpenETA-RL)
+
+- **OmniRUA**: Combines full-duplex speech and robot action in one model so conversation can continue during motion. [![arXiv](https://img.shields.io/badge/arXiv-2612.45239-b31b1b.svg)](https://arxiv.org/abs/2612.45239) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://boss-server-ops.github.io/OmniRUA-Page/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/boss-server-ops/OmniRUA)
+
+- **GoodRUA**: Adjusts the number of training rollouts per layout based on which layouts the agent has mastered. [![arXiv](https://img.shields.io/badge/arXiv-2612.44628-b31b1b.svg)](https://arxiv.org/abs/2612.44628)
+
+- **E5prit**: Uses a 4D world-action model to forecast physical outcomes and evaluates actions before and after execution. [![arXiv](https://img.shields.io/badge/arXiv-2612.43366-b31b1b.svg)](https://arxiv.org/abs/2612.43366) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://e5prit.github.io)
+
+- **Giving LLM Agents a Body**: Exposes whole-body commands, on-demand images and distance queries, with a report after each motion. [![arXiv](https://img.shields.io/badge/arXiv-2612.43096-b31b1b.svg)](https://arxiv.org/abs/2612.43096)
+
+- **CRANE**: Pairs high-level manipulation functions with geometric computation and visual feedback from the gripper. [![arXiv](https://img.shields.io/badge/arXiv-2612.42946-b31b1b.svg)](https://arxiv.org/abs/2612.42946) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/sunnyraj10411/CRANE)
+
+- **Dive2Sky**: Lets an agent request aerial manipulation while onboard control checks rotor clearance and restores hover. [![arXiv](https://img.shields.io/badge/arXiv-2612.42826-b31b1b.svg)](https://arxiv.org/abs/2612.42826)
+
+- **Narua-0**: Plans routes, requests observations and recovers from errors inside a navigation harness. [![arXiv](https://img.shields.io/badge/arXiv-2612.42510-b31b1b.svg)](https://arxiv.org/abs/2612.42510)
+
+- **DexHarness**: Develops reusable dexterous manipulation tools and combines strategies learned in parallel. [![arXiv](https://img.shields.io/badge/arXiv-2612.42300-b31b1b.svg)](https://arxiv.org/abs/2612.42300) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/krafton-ai/DexHarness)
+
+- **RUA-R1**: Trains across seven simulators using a shared 3D coordinate system and grouped action commands. [![arXiv](https://img.shields.io/badge/arXiv-2612.41437-b31b1b.svg)](https://arxiv.org/abs/2612.41437) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://rua-r1.github.io) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/RLinf/RLinf/tree/reproduce/rua-r1)
+
+- **GroundedRUA**: Checks proposed motions against local geometry and the current robot state. [![arXiv](https://img.shields.io/badge/arXiv-2612.41331-b31b1b.svg)](https://arxiv.org/abs/2612.41331) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://ingram78910.github.io/GroundedRUA/)
+
+- **η₀ (ETA0)**: Operates simulated and physical robots through the same OpenETA interface. [![arXiv](https://img.shields.io/badge/arXiv-2612.40976-b31b1b.svg)](https://arxiv.org/abs/2612.40976) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://openmoss.ai/OpenETA/index.html) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/OpenMOSS/OpenETA)
+
+- **Open-Ended Capability Expansion**: Lets agents acquire and reuse skills after receiving a robot model and a goal. [![arXiv](https://img.shields.io/badge/arXiv-2612.40243-b31b1b.svg)](https://arxiv.org/abs/2612.40243)
+
+- **JevBot**: Answers eight multiple-choice questions to specify an arm keyframe for a motion planner. [![arXiv](https://img.shields.io/badge/arXiv-2612.38446-b31b1b.svg)](https://arxiv.org/abs/2612.38446) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://aigeeksgroup.github.io/JevBot/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/AIGeeksGroup/JevBot)
+
+- **WorldRUA**: Builds a world model during the task and rehearses action programs before executing them on the robot. [![arXiv](https://img.shields.io/badge/arXiv-2612.38306-b31b1b.svg)](https://arxiv.org/abs/2612.38306) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://wuro-ai.github.io/WorldRUA/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/WURO-AI/WorldRUA)
+
+- **Frontier Models are Strong Closed-Loop Drivers**: Turns observations into geometric paths and speed commands for closed-loop driving. [![arXiv](https://img.shields.io/badge/arXiv-2612.37685-b31b1b.svg)](https://arxiv.org/abs/2612.37685)
+
+- **SKIM**: Selects cues from past interactions to build a compact decision state for a frozen robot-use agent. [![arXiv](https://img.shields.io/badge/arXiv-2612.39037-b31b1b.svg)](https://arxiv.org/abs/2612.39037) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://rpent-skim.github.io/)
+
+- **StreamingRUA**: Studies how moving while waiting for a model response limits which future requests a robot can still satisfy. [![arXiv](https://img.shields.io/badge/arXiv-2612.37232-b31b1b.svg)](https://arxiv.org/abs/2612.37232) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/mikamikasuki/StreamingRUA)
+
+- **TouchICL**: Uses tactile transitions to select examples and interrupts ongoing actions when local contact checks detect anomalies. [![arXiv](https://img.shields.io/badge/arXiv-2612.37035-b31b1b.svg)](https://arxiv.org/abs/2612.37035) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://jeffry-wen.github.io/TouchICL-Project-Page/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/Jeffry-wen/TouchICL)
+
 ## Code as Memory
 
 Agents encode experience as executable objects and rules, or write and revise programs that store, update and retrieve evidence.
@@ -699,6 +762,12 @@ Agents encode experience as executable objects and rules, or write and revise pr
 - **Memory as Program (MemAP)**: Compiles interaction traces into executable programs that retrieve transferable experience, compute return-grounded action values, and filter inadmissible actions. Feedback updates program state while leaving the program definitions fixed. [![arXiv](https://img.shields.io/badge/arXiv-2612.38570-b31b1b.svg)](https://arxiv.org/abs/2612.38570) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://haorentang.github.io/MemAP/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/MemoryAsProgram/MemAP-code)
 
 - **Lifelong Robot Library Learning (LRLL)**: The agent turns recent manipulation experience into reusable library skills. Future policy programs can call these skills as the robot takes on more complex tasks. [![arXiv](https://img.shields.io/badge/arXiv-2406.18746-b31b1b.svg)](https://arxiv.org/abs/2406.18746) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://gtziafas.github.io/LRLL_project)
+
+- **Uni-MemRSI**: Retains successful Python workflows and failure diagnoses separately, rebinding tool arguments to new observations. [![arXiv](https://img.shields.io/badge/arXiv-2612.41662-b31b1b.svg)](https://arxiv.org/abs/2612.41662) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://upstream001.github.io/Uni-MemRSI-page/)
+
+- **Obs2Act**: Stores strategy in text and perceptual routines in executable tools that check their own results. [![arXiv](https://img.shields.io/badge/arXiv-2612.40783-b31b1b.svg)](https://arxiv.org/abs/2612.40783)
+
+- **EvoPMG-Nav**: Combines a persistent 3D map and a record of failed attempts with reusable navigation recovery rules. [![arXiv](https://img.shields.io/badge/arXiv-2612.42242-b31b1b.svg)](https://arxiv.org/abs/2612.42242)
 
 ## Code as World
 
@@ -779,6 +848,12 @@ Agents encode experience as executable objects and rules, or write and revise pr
 - **Prompting with the Future**: The agent simulates candidate motions in a digital twin and compares rendered outcomes to the task instruction before choosing a trajectory. [![arXiv](https://img.shields.io/badge/arXiv-2506.13761-b31b1b.svg)](https://arxiv.org/abs/2506.13761) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/TritiumR/Prompting-with-the-Future)
 
 - **DexSim2Real²**: The robot moves an articulated part, reconstructs a simulation model from the observed motion and searches for dexterous manipulation trajectories in that model. [![arXiv](https://img.shields.io/badge/arXiv-2409.08750-b31b1b.svg)](https://arxiv.org/abs/2409.08750) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/jiangtaoran/DexSim2Real2)
+
+- **RUA-RSI**: Reconstructs a simulator from initial views, rehearses under perturbations and records steps, checks and repairs. [![arXiv](https://img.shields.io/badge/arXiv-2612.43061-b31b1b.svg)](https://arxiv.org/abs/2612.43061) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://RUA-RSI.github.io) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/RUA-RSI/RUA-RSI)
+
+- **Scaling Physical Intelligence through Verifiable Experience**: Reconstructs simulation environments for parallel exploration and turns verified experience into local policies. [![arXiv](https://img.shields.io/badge/arXiv-2612.41881-b31b1b.svg)](https://arxiv.org/abs/2612.41881) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://www.synthoid.cn/verifiable-experience-rsi/)
+
+- **WareVerse**: Reconstructs metric warehouse scenes and calibrates asset physics through differentiable contact. [![arXiv](https://img.shields.io/badge/arXiv-2612.41737-b31b1b.svg)](https://arxiv.org/abs/2612.41737)
 
 ### Generation
 
@@ -988,6 +1063,10 @@ This section also includes generative rendering components for code-driven world
 
 - **Leveraging Pre-trained Large Language Models to Construct and Utilize World Models**: An LLM builds a PDDL domain from text and revises it using feedback from validators or people before handing it to a planner. [![arXiv](https://img.shields.io/badge/arXiv-2305.14909-b31b1b.svg)](https://arxiv.org/abs/2305.14909) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/GuanSuns/LLMs-World-Models-for-Planning)
 
+- **LitchiCore**: Assembles task-specific simulations by reusing physics solvers and adding missing dynamics. [![arXiv](https://img.shields.io/badge/arXiv-2612.40699-b31b1b.svg)](https://arxiv.org/abs/2612.40699) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/Litchi-AI/LitchiCore)
+
+- **Litchi**: Selects the simulation scale for each task, from urban travel to fine contact. [![arXiv](https://img.shields.io/badge/arXiv-2612.38163-b31b1b.svg)](https://arxiv.org/abs/2612.38163)
+
 <a id="edit-graph"></a>
 
 ## Code as Creator
@@ -1043,6 +1122,12 @@ This section also includes generative rendering components for code-driven world
 - **WebWorld**: The agent translates visual critiques into testable interaction requirements and keeps web code revisions that pass browser tests without breaking existing behavior. [![arXiv](https://img.shields.io/badge/arXiv-2608.30530-b31b1b.svg)](https://arxiv.org/abs/2608.30530)
 
 - **ControlLLM**: The system searches a graph of tool dependencies and executes the chosen path to process images, audio or video. [![arXiv](https://img.shields.io/badge/arXiv-2310.17796-b31b1b.svg)](https://arxiv.org/abs/2310.17796) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/OpenGVLab/ControlLLM)
+
+- **InvDSP**: Synthesizes editable signal-processing graphs and tunes their parameters in a separate optimization loop. [![arXiv](https://img.shields.io/badge/arXiv-2612.38842-b31b1b.svg)](https://arxiv.org/abs/2612.38842) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/zmk5566/InvDSP)
+
+- **CodeV**: Revises spatiotemporal proxy programs using execution feedback before rendering video with diffusion. [![arXiv](https://img.shields.io/badge/arXiv-2612.07890-b31b1b.svg)](https://arxiv.org/abs/2612.07890)
+
+- **PCBRouteAgent**: Specifies routing order, corridors and layer changes for a detailed PCB router to execute. [![arXiv](https://img.shields.io/badge/arXiv-2611.08175-b31b1b.svg)](https://arxiv.org/abs/2611.08175) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/chip-ai-agent/PCBRouteAgent)
 
 ## Benchmark
 
@@ -1124,6 +1209,20 @@ The agent writes, runs, or revises a robot control or learning program.
 
 - **From Reasoning to Action on LIBERO-10**: The study evaluates models that inspect images and robot state, then issue pose and gripper commands through structured tool calls. [![arXiv](https://img.shields.io/badge/arXiv-2610.30051-b31b1b.svg)](https://arxiv.org/abs/2610.30051) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://irvlutd.github.io/LLM-LIBERO/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/IRVLUTD/LLM_LIBERO)
 
+- **Masonry Dojo**: Tests how language models use observations and instructions to lay bricks in simulation. [![arXiv](https://img.shields.io/badge/arXiv-2612.42551-b31b1b.svg)](https://arxiv.org/abs/2612.42551) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://choikichang.github.io/masonry-dojo/)
+
+- **WEDex**: Tests frontier models on coordinated manipulation with two physical dexterous hands. [![arXiv](https://img.shields.io/badge/arXiv-2612.40532-b31b1b.svg)](https://arxiv.org/abs/2612.40532) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://worldengine.ai/wedex/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/worldEngineDev/WEDex-Harness)
+
+- **SkydivetoLab**: Compares label-based commands and screen clicks for controlling laboratory robots. [![arXiv](https://img.shields.io/badge/arXiv-2612.40507-b31b1b.svg)](https://arxiv.org/abs/2612.40507) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://haochengwang23.github.io/SkydivetoLab/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/SII-ESILab/SkydivetoLab)
+
+- **LabAtlas**: Evaluates agents on 45 simulated experiments with working instruments across eight disciplines. [![arXiv](https://img.shields.io/badge/arXiv-2612.35038-b31b1b.svg)](https://arxiv.org/abs/2612.35038)
+
+- **CoMeBench**: Composes skill contracts into task graphs to distinguish memory errors from execution failures in humanoid manipulation. [![arXiv](https://img.shields.io/badge/arXiv-2612.36576-b31b1b.svg)](https://arxiv.org/abs/2612.36576) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://ltjcherry.github.io/comebench/)
+
+- **RoamBench**: Tests route submission and revisiting from agent records across 90 reconstructed scenes. [![arXiv](https://img.shields.io/badge/arXiv-2612.36406-b31b1b.svg)](https://arxiv.org/abs/2612.36406) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://zyt-aim.github.io/ZYT-RoamBench)
+
+- **RoboRookie**: Tests whether agents using a six-degree-of-freedom interface can search for hidden objects and decide when to stop. [![arXiv](https://img.shields.io/badge/arXiv-2612.26252-b31b1b.svg)](https://arxiv.org/abs/2612.26252) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/Elvin-yk/RoboRookie)
+
 ### World programs
 
 The agent writes an executable scene, CAD model, or physics program. A renderer or simulator then runs it.
@@ -1178,6 +1277,12 @@ The agent writes an executable scene, CAD model, or physics program. A renderer 
 
 - **Text2World**: Execution-based tests check whether language models translate domain descriptions into working PDDL world models. [![arXiv](https://img.shields.io/badge/arXiv-2502.13092-b31b1b.svg)](https://arxiv.org/abs/2502.13092) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/Aaron617/text2world)
 
+- **Code2Object**: Tests code-based 3D object reconstruction from single or multiple views. [![arXiv](https://img.shields.io/badge/arXiv-2612.39734-b31b1b.svg)](https://arxiv.org/abs/2612.39734) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://larryshaw0079.github.io/code2object/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/larryshaw0079/code2object)
+
+- **4DCodeArena**: Tests executable scene reconstruction on 158 tasks starting from an image or a video prefix. [![arXiv](https://img.shields.io/badge/arXiv-2612.22564-b31b1b.svg)](https://arxiv.org/abs/2612.22564)
+
+- **ScanRepair**: Tests whether agents can recover missing LiDAR surfaces in eight real scenes using geometric and visual feedback. [![arXiv](https://img.shields.io/badge/arXiv-2612.10299-b31b1b.svg)](https://arxiv.org/abs/2612.10299) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://chjx395.github.io/ScanRepair/)
+
 ### Edit programs
 
 Editing benchmarks for structured visuals such as charts, SVG graphics, and slides, where the source program or structure can supply exact references.
@@ -1189,6 +1294,14 @@ Editing benchmarks for structured visuals such as charts, SVG graphics, and slid
 - **VeriEdit-Bench**, Beyond Plausibility: Verifiable Fine-Grained Image Editing on Structured Assets: compiles controlled edits to the source of SVG graphics, charts, web interfaces, and slides into exact target images and pixel-level edit masks. The unchanged input scores 100 on preservation and 0 on fidelity, localization, and magnitude. [![arXiv](https://img.shields.io/badge/arXiv-2610.04381-b31b1b.svg)](https://arxiv.org/abs/2610.04381)
 
 - **WebGen-Bench**: Functional tests check whether websites generated from instructions support the requested user interactions. [![arXiv](https://img.shields.io/badge/arXiv-2505.03733-b31b1b.svg)](https://arxiv.org/abs/2505.03733) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/mnluzimu/WebGen-Bench)
+
+- **VS-Code Bench**: Evaluates visual problem solving with code using SVG, Pillow and Blender. [![arXiv](https://img.shields.io/badge/arXiv-2612.34255-b31b1b.svg)](https://arxiv.org/abs/2612.34255) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/Zed-deZ/VS-Code-Bench)
+
+- **FrontierAnimation**: Evaluates editable 2D and 3D animations produced through iterative coding and rendering. [![arXiv](https://img.shields.io/badge/arXiv-2612.33372-b31b1b.svg)](https://arxiv.org/abs/2612.33372)
+
+- **FrontierCutBench**: Tests professional video editing tasks that require agents to deliver editable projects. [![arXiv](https://img.shields.io/badge/arXiv-2612.29424-b31b1b.svg)](https://arxiv.org/abs/2612.29424) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://lab.einsia.ai/frontiercutbench)
+
+- **PrevisWorld**: Evaluates 3D previsualization programs separately from the final video renderer. [![arXiv](https://img.shields.io/badge/arXiv-2612.02018-b31b1b.svg)](https://arxiv.org/abs/2612.02018) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://previsworld.github.io/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/PrevisWorld/PrevisWorld)
 
 ### Robot evaluation infrastructure
 
@@ -1225,6 +1338,10 @@ These evaluate robot policies broadly, including learned policies and program or
 - **γ-Scape**: The platform lets agents combine motion tools with learned skills for navigation and manipulation in a persistent simulation that records the consequences of each action. [![arXiv](https://img.shields.io/badge/arXiv-2611.27306-b31b1b.svg)](https://arxiv.org/abs/2611.27306)
 
 - **ToyBlocks**: A single symbolic task specification drives demonstration generation, training and evaluation for contact-rich block manipulation. [![arXiv](https://img.shields.io/badge/arXiv-2612.27334-b31b1b.svg)](https://arxiv.org/abs/2612.27334) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://allenai.github.io/ToyBlocks/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/allenai/ToyBlocks)
+
+- **InteractionGym**: Separates model inference time from simulated action time for closed-loop agent evaluation. [![arXiv](https://img.shields.io/badge/arXiv-2612.40251-b31b1b.svg)](https://arxiv.org/abs/2612.40251) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://yinhongliu.com/InteractionGym/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/williamLyh/InteractionGym)
+
+- **Project MoMaInf**: Builds mobile manipulation tests from scene interactions and replays skills across layouts. [![arXiv](https://img.shields.io/badge/arXiv-2612.35350-b31b1b.svg)](https://arxiv.org/abs/2612.35350)
 
 ## Surveys and Lessons
 
@@ -1288,6 +1405,10 @@ These evaluate robot policies broadly, including learned policies and program or
 
 - **From Pixels to States**: The survey examines interactive world models through the game engine loop in which rules update persistent state and a renderer turns that state into observations. [![arXiv](https://img.shields.io/badge/arXiv-2607.14076-b31b1b.svg)](https://arxiv.org/abs/2607.14076)
 
+- **ORA**: Compares robot action interfaces, including short programs, under controlled conditions. [![arXiv](https://img.shields.io/badge/arXiv-2612.45193-b31b1b.svg)](https://arxiv.org/abs/2612.45193) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://fastrua.ai/ora/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/fast-rua/ORA)
+
+- **When Should Robot-Use Agents Forget?**: Studies when resetting conversation history helps robot-use agents complete tasks. [![arXiv](https://img.shields.io/badge/arXiv-2612.41181-b31b1b.svg)](https://arxiv.org/abs/2612.41181)
+
 ## Projects
 
 X posts, Xiaohongshu posts, and webpage-only systems. Papers stay in the sections above. Case catalog: [Awesome Astra Embodied AI](https://github.com/zjwzcx/Awesome-Astra-Embodied-AI).
@@ -1295,6 +1416,10 @@ X posts, Xiaohongshu posts, and webpage-only systems. Papers stay in the section
 - [⭐️] **Awesome Astra Embodied AI**: GPT-6 Astra case catalog for embodied workflows. [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/zjwzcx/Awesome-Astra-Embodied-AI)
 
 - **GPT-6 Astra** (OpenAI): coding agent used here as a robot policy, world programmer, and RL environment engineer. [![Website](https://img.shields.io/badge/Website-Link-blue)](https://openai.com/index/gpt-6-astra/)
+
+### Agent memory tools
+
+- **ReMynd**: Available on macOS and Windows. Stores screen history and call transcripts locally by default. Agents can search past activity, view screenshots and read transcripts through the desktop app’s built-in read-only MCP server. [![Website](https://img.shields.io/badge/Website-Link-blue)](https://remyndai.com/) [![GitHub](https://img.shields.io/badge/GitHub-MCP_Server-black)](https://github.com/move37-com/remynd-mcp)
 
 ### Eval reports
 
