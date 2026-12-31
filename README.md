@@ -511,6 +511,10 @@ Physical Coding, from Self-Evolving Coding Agents: From Digital Programs to Phys
 
 - **AgenDexGrasp**: Generates closed-loop grasp programs in simulation for different robotic hands and objects. [![arXiv](https://img.shields.io/badge/arXiv-2612.37328-b31b1b.svg)](https://arxiv.org/abs/2612.37328) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://nus-lins-lab.github.io/AgenDexGraspWeb/)
 
+- **A2G**: Compiles navigation experience into an executable policy graph. Agents revise skill interfaces, completion checks and recovery branches offline. [![arXiv](https://img.shields.io/badge/arXiv-2612.49133-b31b1b.svg)](https://arxiv.org/abs/2612.49133) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://Liwei-Zhu.github.io/A2G) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/Liwei-Zhu/A2G)
+
+- **Code-Guided Policy Learning**: Coding agents write closed-loop teachers that use privileged simulation state to guide neural policy training. [![arXiv](https://img.shields.io/badge/arXiv-2612.46251-b31b1b.svg)](https://arxiv.org/abs/2612.46251) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://yutong021.github.io/CGPL)
+
 ### Robot-use agents (RUA)
 
 These agents control robots through tool calls, motion primitives or direct pose commands. Some write programs, while others issue one command at a time.
@@ -739,6 +743,28 @@ These agents control robots through tool calls, motion primitives or direct pose
 
 - **TouchICL**: Uses tactile transitions to select examples and interrupts ongoing actions when local contact checks detect anomalies. [![arXiv](https://img.shields.io/badge/arXiv-2612.37035-b31b1b.svg)](https://arxiv.org/abs/2612.37035) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://jeffry-wen.github.io/TouchICL-Project-Page/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/Jeffry-wen/TouchICL)
 
+- **PhaseRUA**: Uses a phase plan to delegate routine motions to controllers and return decisions such as object release to a vision-language model. [![arXiv](https://img.shields.io/badge/arXiv-2612.48877-b31b1b.svg)](https://arxiv.org/abs/2612.48877)
+
+- **Reflex-RUA**: Switches from a fast world-action model to a 3D-aware vision-language controller for stalls, recovery and precision work. [![arXiv](https://img.shields.io/badge/arXiv-2612.47935-b31b1b.svg)](https://arxiv.org/abs/2612.47935)
+
+- **RoGeTA**: Plans and monitors tasks using a library that combines navigation and motion planning with learned manipulation skills. [![arXiv](https://img.shields.io/badge/arXiv-2612.47917-b31b1b.svg)](https://arxiv.org/abs/2612.47917)
+
+- **CellRUA**: Coordinates job dispatch, optional sensing and acceptance of operation reports across a shared robot workcell. [![arXiv](https://img.shields.io/badge/arXiv-2612.47752-b31b1b.svg)](https://arxiv.org/abs/2612.47752)
+
+- **Second Nature**: Trains a fast mode on successful episodes and resumes explicit reasoning when a monitor detects signs of failure. [![arXiv](https://img.shields.io/badge/arXiv-2612.47702-b31b1b.svg)](https://arxiv.org/abs/2612.47702)
+
+- **One Trajectory, Whole-Body Control**: An agent specifies a timed 3D path for one wrist or ankle and leaves gait and whole-body coordination to a tracking policy. [![arXiv](https://img.shields.io/badge/arXiv-2612.47406-b31b1b.svg)](https://arxiv.org/abs/2612.47406)
+
+- **WoRV-0**: Uses text keypose commands to specify both the next motion and when the robot should request feedback. [![arXiv](https://img.shields.io/badge/arXiv-2612.47164-b31b1b.svg)](https://arxiv.org/abs/2612.47164) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://worv-ai.github.io/worv-0/)
+
+- **RoboX**: Combines batched geometry tools, closed-loop planning and skill feedback in a single trainable vision-language agent. [![arXiv](https://img.shields.io/badge/arXiv-2612.46910-b31b1b.svg)](https://arxiv.org/abs/2612.46910)
+
+- **DuoRUA**: Announces upcoming steps while moving and revises steps that are still reversible when a person intervenes. [![arXiv](https://img.shields.io/badge/arXiv-2612.46803-b31b1b.svg)](https://arxiv.org/abs/2612.46803)
+
+- **Robota-PD**: Uses a teacher with privileged information during reinforcement learning to shorten a robot-use agent’s reasoning at each turn. [![arXiv](https://img.shields.io/badge/arXiv-2612.46308-b31b1b.svg)](https://arxiv.org/abs/2612.46308) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://robota-ai.github.io/robota-pd/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/robota-ai/robota/tree/main/robota-pd)
+
+- **VLMotion**: Builds an editable 3D trajectory from calibrated RGB-D observations and selects close-up views to refine contact actions. [![arXiv](https://img.shields.io/badge/arXiv-2612.44968-b31b1b.svg)](https://arxiv.org/abs/2612.44968)
+
 ## Code as Memory
 
 Agents encode experience as executable objects and rules, or write and revise programs that store, update and retrieve evidence.
@@ -768,6 +794,10 @@ Agents encode experience as executable objects and rules, or write and revise pr
 - **Obs2Act**: Stores strategy in text and perceptual routines in executable tools that check their own results. [![arXiv](https://img.shields.io/badge/arXiv-2612.40783-b31b1b.svg)](https://arxiv.org/abs/2612.40783)
 
 - **EvoPMG-Nav**: Combines a persistent 3D map and a record of failed attempts with reusable navigation recovery rules. [![arXiv](https://img.shields.io/badge/arXiv-2612.42242-b31b1b.svg)](https://arxiv.org/abs/2612.42242)
+
+- **Instant-RUA**: Reuses successful programs by aligning each contact separately and calls a language model when transfer or local repair fails. [![arXiv](https://img.shields.io/badge/arXiv-2612.46283-b31b1b.svg)](https://arxiv.org/abs/2612.46283) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://chenkangjie1123.github.io/Instant-RUA/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/chenkangjie1123/Instant-RUA)
+
+- **SchemaRUA**: Saves motor programs, tests them on short calibration walks and rewrites gait logic when previous programs fail. [![arXiv](https://img.shields.io/badge/arXiv-2612.45878-b31b1b.svg)](https://arxiv.org/abs/2612.45878)
 
 ## Code as World
 
@@ -855,6 +885,8 @@ Agents encode experience as executable objects and rules, or write and revise pr
 
 - **WareVerse**: Reconstructs metric warehouse scenes and calibrates asset physics through differentiable contact. [![arXiv](https://img.shields.io/badge/arXiv-2612.41737-b31b1b.svg)](https://arxiv.org/abs/2612.41737)
 
+- **ActMirror**: A coding agent designs a reconstruction procedure for each monocular manipulation video and revises geometry, solvers and tests from feedback. [![arXiv](https://img.shields.io/badge/arXiv-2612.48047-b31b1b.svg)](https://arxiv.org/abs/2612.48047) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://bear-ty.github.io/ActMirror_page/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/bear-ty/ActMirror)
+
 ### Generation
 
 - [⭐️] **SceneCode**: Executable World Programs for Editable Indoor Scenes with Articulated Objects. [![arXiv](https://img.shields.io/badge/arXiv-2605.19587-b31b1b.svg)](https://arxiv.org/abs/2605.19587) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://scene-code.github.io/)
@@ -936,6 +968,8 @@ Agents encode experience as executable objects and rules, or write and revise pr
 - **SimWorld**: Language-driven procedural generation creates environments where agents can interact with objects and other agents at different levels of control. [![arXiv](https://img.shields.io/badge/arXiv-2512.01078-b31b1b.svg)](https://arxiv.org/abs/2512.01078)
 
 - **LatticeWorld**: Language models coordinate scene generation with Unreal Engine 5 to build interactive 3D environments. [![arXiv](https://img.shields.io/badge/arXiv-2509.05263-b31b1b.svg)](https://arxiv.org/abs/2509.05263)
+
+- **AVeG**: Generates task-specific simulation scenes and checks geometry, visual semantics and task feasibility while layouts are still editable. [![arXiv](https://img.shields.io/badge/arXiv-2612.48312-b31b1b.svg)](https://arxiv.org/abs/2612.48312)
 
 <a id="programmable-world-models"></a>
 
@@ -1223,6 +1257,12 @@ The agent writes, runs, or revises a robot control or learning program.
 
 - **RoboRookie**: Tests whether agents using a six-degree-of-freedom interface can search for hidden objects and decide when to stop. [![arXiv](https://img.shields.io/badge/arXiv-2612.26252-b31b1b.svg)](https://arxiv.org/abs/2612.26252) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/Elvin-yk/RoboRookie)
 
+- **ThinkTime-Bench**: Keeps simulation running during inference to measure how reasoning latency affects embodied decisions. [![arXiv](https://img.shields.io/badge/arXiv-2612.48092-b31b1b.svg)](https://arxiv.org/abs/2612.48092)
+
+- **RG-VLN**: Varies the detail in navigation requests and tests whether agents can use observations to guide a navigation policy. [![arXiv](https://img.shields.io/badge/arXiv-2612.47997-b31b1b.svg)](https://arxiv.org/abs/2612.47997)
+
+- **RoboMurphy**: Pairs manipulation tasks with and without chains of obstacles to test how robot-use agents recover through low-level tool calls. [![arXiv](https://img.shields.io/badge/arXiv-2612.47970-b31b1b.svg)](https://arxiv.org/abs/2612.47970)
+
 ### World programs
 
 The agent writes an executable scene, CAD model, or physics program. A renderer or simulator then runs it.
@@ -1342,6 +1382,16 @@ These evaluate robot policies broadly, including learned policies and program or
 - **InteractionGym**: Separates model inference time from simulated action time for closed-loop agent evaluation. [![arXiv](https://img.shields.io/badge/arXiv-2612.40251-b31b1b.svg)](https://arxiv.org/abs/2612.40251) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://yinhongliu.com/InteractionGym/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/williamLyh/InteractionGym)
 
 - **Project MoMaInf**: Builds mobile manipulation tests from scene interactions and replays skills across layouts. [![arXiv](https://img.shields.io/badge/arXiv-2612.35350-b31b1b.svg)](https://arxiv.org/abs/2612.35350)
+
+- **Interject**: Compares an intervention with uninterrupted execution from the same state and under the same deadline to isolate its effect. [![arXiv](https://img.shields.io/badge/arXiv-2612.48327-b31b1b.svg)](https://arxiv.org/abs/2612.48327) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://modaxiansheng.github.io/Interject-Project/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/modaxiansheng/Interject)
+
+- **OpenMotion**: Standardizes controller inputs and outputs to compare legged controllers from matched starting states. [![arXiv](https://img.shields.io/badge/arXiv-2612.47947-b31b1b.svg)](https://arxiv.org/abs/2612.47947) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/Philip-Niu/OpenMotion)
+
+- **TOWER**: Pairs real and simulated bimanual tasks to measure partial progress and disturbances during sustained contact. [![arXiv](https://img.shields.io/badge/arXiv-2612.47800-b31b1b.svg)](https://arxiv.org/abs/2612.47800) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://tower-benchmark.com/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/tower-benchmark/TOWER)
+
+- **AirDive**: Compares policy rollouts with and without corrections from identical starts to identify when intervention helps each policy. [![arXiv](https://img.shields.io/badge/arXiv-2612.47757-b31b1b.svg)](https://arxiv.org/abs/2612.47757) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://modaxiansheng.github.io/AirDive/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/modaxiansheng/AirDive)
+
+- **BAAI REAL**: Evaluates physical AI across embodied reasoning, world models and simulated and real manipulation, including reliability and deployment costs. [![arXiv](https://img.shields.io/badge/arXiv-2612.46224-b31b1b.svg)](https://arxiv.org/abs/2612.46224)
 
 ## Surveys and Lessons
 

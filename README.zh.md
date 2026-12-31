@@ -511,6 +511,10 @@ Physical Coding 来自 Self-Evolving Coding Agents: From Digital Programs to Phy
 
 - **AgenDexGrasp**：在仿真中为不同灵巧手与物体生成闭环抓取程序。 [![arXiv](https://img.shields.io/badge/arXiv-2612.37328-b31b1b.svg)](https://arxiv.org/abs/2612.37328) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://nus-lins-lab.github.io/AgenDexGraspWeb/)
 
+- **A2G**：将导航经验编译为可执行策略图，智能体离线修改技能接口、完成条件和恢复分支。 [![arXiv](https://img.shields.io/badge/arXiv-2612.49133-b31b1b.svg)](https://arxiv.org/abs/2612.49133) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://Liwei-Zhu.github.io/A2G) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/Liwei-Zhu/A2G)
+
+- **Code-Guided Policy Learning**：编程智能体编写闭环教师程序，利用仿真器的特权状态指导神经策略训练。 [![arXiv](https://img.shields.io/badge/arXiv-2612.46251-b31b1b.svg)](https://arxiv.org/abs/2612.46251) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://yutong021.github.io/CGPL)
+
 ### 机器人使用智能体 RUA
 
 这些智能体通过工具调用、动作原语或直接位姿指令控制机器人。其中一些会编写程序，另一些则逐步发出动作指令。
@@ -739,6 +743,28 @@ Physical Coding 来自 Self-Evolving Coding Agents: From Digital Programs to Phy
 
 - **TouchICL**：根据触觉变化选择示例，在本地接触检查发现异常时中断当前动作。 [![arXiv](https://img.shields.io/badge/arXiv-2612.37035-b31b1b.svg)](https://arxiv.org/abs/2612.37035) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://jeffry-wen.github.io/TouchICL-Project-Page/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/Jeffry-wen/TouchICL)
 
+- **PhaseRUA**：按阶段计划把常规运动交给控制器，在是否松开物体等关键节点交还视觉语言模型决策。 [![arXiv](https://img.shields.io/badge/arXiv-2612.48877-b31b1b.svg)](https://arxiv.org/abs/2612.48877)
+
+- **Reflex-RUA**：遇到停滞、错误恢复或精细操作时，从快速世界动作模型切换到利用三维信息的视觉语言控制器。 [![arXiv](https://img.shields.io/badge/arXiv-2612.47935-b31b1b.svg)](https://arxiv.org/abs/2612.47935)
+
+- **RoGeTA**：通过技能库规划并监控任务，组合导航、运动规划和学习得到的操作技能。 [![arXiv](https://img.shields.io/badge/arXiv-2612.47917-b31b1b.svg)](https://arxiv.org/abs/2612.47917)
+
+- **CellRUA**：在共享机器人工作站中协调任务调度、按需感知和各工序的执行报告验收。 [![arXiv](https://img.shields.io/badge/arXiv-2612.47752-b31b1b.svg)](https://arxiv.org/abs/2612.47752)
+
+- **Second Nature**：用成功回合训练快速执行模式，监测到失败迹象时恢复显式推理。 [![arXiv](https://img.shields.io/badge/arXiv-2612.47702-b31b1b.svg)](https://arxiv.org/abs/2612.47702)
+
+- **One Trajectory, Whole-Body Control**：智能体只需指定单个手腕或脚踝的带时间三维路径，跟踪策略负责步态和全身协调。 [![arXiv](https://img.shields.io/badge/arXiv-2612.47406-b31b1b.svg)](https://arxiv.org/abs/2612.47406)
+
+- **WoRV-0**：通过文本关键位姿指令指定下一步运动和请求反馈的时机。 [![arXiv](https://img.shields.io/badge/arXiv-2612.47164-b31b1b.svg)](https://arxiv.org/abs/2612.47164) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://worv-ai.github.io/worv-0/)
+
+- **RoboX**：在同一个可训练的视觉语言智能体中结合批量几何工具、闭环规划和技能反馈。 [![arXiv](https://img.shields.io/badge/arXiv-2612.46910-b31b1b.svg)](https://arxiv.org/abs/2612.46910)
+
+- **DuoRUA**：边运动边告知用户下一步计划，收到干预后修改仍可撤回的步骤。 [![arXiv](https://img.shields.io/badge/arXiv-2612.46803-b31b1b.svg)](https://arxiv.org/abs/2612.46803)
+
+- **Robota-PD**：在强化学习中利用拥有额外信息的教师模型，缩短机器人使用智能体每轮的推理过程。 [![arXiv](https://img.shields.io/badge/arXiv-2612.46308-b31b1b.svg)](https://arxiv.org/abs/2612.46308) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://robota-ai.github.io/robota-pd/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/robota-ai/robota/tree/main/robota-pd)
+
+- **VLMotion**：根据标定后的 RGB-D 观测生成可编辑三维轨迹，选择局部特写来细化接触动作。 [![arXiv](https://img.shields.io/badge/arXiv-2612.44968-b31b1b.svg)](https://arxiv.org/abs/2612.44968)
+
 ## Code as Memory
 
 agent 将经验编码为可执行的对象与规则，或编写和修订程序来存储、更新和检索证据。
@@ -768,6 +794,10 @@ agent 将经验编码为可执行的对象与规则，或编写和修订程序�
 - **Obs2Act**：用文本保存策略，把感知经验写成可检查自身输出的工具。 [![arXiv](https://img.shields.io/badge/arXiv-2612.40783-b31b1b.svg)](https://arxiv.org/abs/2612.40783)
 
 - **EvoPMG-Nav**：结合持久三维地图和失败尝试记录，提炼可跨场景复用的导航恢复规则。 [![arXiv](https://img.shields.io/badge/arXiv-2612.42242-b31b1b.svg)](https://arxiv.org/abs/2612.42242)
+
+- **Instant-RUA**：逐个对齐接触点以复用成功程序，迁移或局部修复失败时再调用语言模型。 [![arXiv](https://img.shields.io/badge/arXiv-2612.46283-b31b1b.svg)](https://arxiv.org/abs/2612.46283) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://chenkangjie1123.github.io/Instant-RUA/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/chenkangjie1123/Instant-RUA)
+
+- **SchemaRUA**：保存运动程序，通过短距离试走检验旧程序，失效时重写步态逻辑。 [![arXiv](https://img.shields.io/badge/arXiv-2612.45878-b31b1b.svg)](https://arxiv.org/abs/2612.45878)
 
 ## Code as World
 
@@ -855,6 +885,8 @@ agent 将经验编码为可执行的对象与规则，或编写和修订程序�
 
 - **WareVerse**：重建具有真实尺度的仓库场景，通过可微接触模型标定资产的物理参数。 [![arXiv](https://img.shields.io/badge/arXiv-2612.41737-b31b1b.svg)](https://arxiv.org/abs/2612.41737)
 
+- **ActMirror**：编程智能体为每段单目操作视频设计重建流程，根据反馈修订几何、求解器和测试。 [![arXiv](https://img.shields.io/badge/arXiv-2612.48047-b31b1b.svg)](https://arxiv.org/abs/2612.48047) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://bear-ty.github.io/ActMirror_page/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/bear-ty/ActMirror)
+
 ### Generation
 
 - [⭐️] **SceneCode**: Executable World Programs for Editable Indoor Scenes with Articulated Objects. [![arXiv](https://img.shields.io/badge/arXiv-2605.19587-b31b1b.svg)](https://arxiv.org/abs/2605.19587) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://scene-code.github.io/)
@@ -936,6 +968,8 @@ agent 将经验编码为可执行的对象与规则，或编写和修订程序�
 - **SimWorld**：语言驱动的程序化生成器构建环境，智能体可通过不同层级的动作接口与物体及其他智能体交互。 [![arXiv](https://img.shields.io/badge/arXiv-2512.01078-b31b1b.svg)](https://arxiv.org/abs/2512.01078)
 
 - **LatticeWorld**：语言模型与虚幻引擎 5 配合，构建可交互的三维环境。 [![arXiv](https://img.shields.io/badge/arXiv-2509.05263-b31b1b.svg)](https://arxiv.org/abs/2509.05263)
+
+- **AVeG**：生成面向任务的仿真场景，在布局仍可调整时检查几何、视觉语义和任务可行性。 [![arXiv](https://img.shields.io/badge/arXiv-2612.48312-b31b1b.svg)](https://arxiv.org/abs/2612.48312)
 
 <a id="programmable-world-models"></a>
 
@@ -1223,6 +1257,12 @@ agent 写出、跑通或修改机器人控制或学习程序。
 
 - **RoboRookie**：评测智能体通过六自由度接口搜寻隐藏物体并自主决定何时停止的能力。 [![arXiv](https://img.shields.io/badge/arXiv-2612.26252-b31b1b.svg)](https://arxiv.org/abs/2612.26252) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/Elvin-yk/RoboRookie)
 
+- **ThinkTime-Bench**：模型推理时仿真继续运行，用于衡量推理延迟对具身决策的影响。 [![arXiv](https://img.shields.io/badge/arXiv-2612.48092-b31b1b.svg)](https://arxiv.org/abs/2612.48092)
+
+- **RG-VLN**：改变导航请求的详细程度，评测智能体能否依据观测引导导航策略。 [![arXiv](https://img.shields.io/badge/arXiv-2612.47997-b31b1b.svg)](https://arxiv.org/abs/2612.47997)
+
+- **RoboMurphy**：对照设置有无连环障碍的操作任务，评测机器人使用智能体通过底层工具调用恢复执行的能力。 [![arXiv](https://img.shields.io/badge/arXiv-2612.47970-b31b1b.svg)](https://arxiv.org/abs/2612.47970)
+
 ### 世界程序
 
 agent 写出可执行的场景、CAD 或物理程序，再交给渲染器或仿真器去跑。
@@ -1342,6 +1382,16 @@ agent 写出可执行的场景、CAD 或物理程序，再交给渲染器或仿�
 - **InteractionGym**：将模型推理时间与仿真动作时间分开计量，用于闭环智能体评测。 [![arXiv](https://img.shields.io/badge/arXiv-2612.40251-b31b1b.svg)](https://arxiv.org/abs/2612.40251) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://yinhongliu.com/InteractionGym/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/williamLyh/InteractionGym)
 
 - **Project MoMaInf**：从场景交互构建移动操作测试，在不同布局中回放技能。 [![arXiv](https://img.shields.io/badge/arXiv-2612.35350-b31b1b.svg)](https://arxiv.org/abs/2612.35350)
+
+- **Interject**：从同一状态出发，在同一时限内对比干预与继续执行，衡量干预本身的效果。 [![arXiv](https://img.shields.io/badge/arXiv-2612.48327-b31b1b.svg)](https://arxiv.org/abs/2612.48327) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://modaxiansheng.github.io/Interject-Project/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/modaxiansheng/Interject)
+
+- **OpenMotion**：统一控制器的输入输出接口，从相同初始状态比较足式机器人控制器。 [![arXiv](https://img.shields.io/badge/arXiv-2612.47947-b31b1b.svg)](https://arxiv.org/abs/2612.47947) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/Philip-Niu/OpenMotion)
+
+- **TOWER**：配对真实与仿真双臂任务，衡量持续接触过程中的阶段进展和扰动。 [![arXiv](https://img.shields.io/badge/arXiv-2612.47800-b31b1b.svg)](https://arxiv.org/abs/2612.47800) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://tower-benchmark.com/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/tower-benchmark/TOWER)
+
+- **AirDive**：从相同起点对比有无纠正的执行结果，判断干预在何种条件下对各策略有效。 [![arXiv](https://img.shields.io/badge/arXiv-2612.47757-b31b1b.svg)](https://arxiv.org/abs/2612.47757) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://modaxiansheng.github.io/AirDive/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-black)](https://github.com/modaxiansheng/AirDive)
+
+- **BAAI REAL**：覆盖具身推理、世界模型、仿真与真实操作，同时评估可靠性和部署成本。 [![arXiv](https://img.shields.io/badge/arXiv-2612.46224-b31b1b.svg)](https://arxiv.org/abs/2612.46224)
 
 ## 综述与经验
 
